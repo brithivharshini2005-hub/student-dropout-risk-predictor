@@ -1,0 +1,2001 @@
+Student_ID,School_Name,Age,Gender,Attendance_Percentage,Academic_Score,Distance_to_School_km,Mid_Day_Meal_Enrolled,Parent_Income_Level,Historical_Dropout
+TR10000,"Govt. Girls HSS, Thuraiyur",17,Male,74.0,60.1,4.4,Yes,Medium,0
+TR10001,"Govt. ADW HSS, Thuvakudi",15,Male,71.1,53.6,14.6,Yes,Medium,1
+TR10002,"Govt. Boys HSS, Manapparai",14,Female,77.0,61.0,2.3,Yes,Low,0
+TR10003,"Govt. Syed Murthuza HSS, Town Hall",16,Male,97.8,64.9,3.8,Yes,Low,1
+TR10004,"Govt. HSS, Srirangam",17,Male,80.4,47.8,4.3,No,Medium,0
+TR10005,"Govt. Boys HSS, Manapparai",15,Female,76.5,74.3,4.4,No,High,0
+TR10006,"Govt. Girls HSS, Thuraiyur",17,Male,100.0,91.1,14.5,No,Medium,0
+TR10007,"Govt. HSS, Lalgudi",16,Male,90.0,78.7,3.0,No,High,0
+TR10008,"Govt. Syed Murthuza HSS, Town Hall",16,Male,83.0,84.0,5.6,No,Medium,0
+TR10009,"Govt. HSS, Lalgudi",16,Female,67.8,64.3,10.3,Yes,Medium,0
+TR10010,"Govt. Girls HSS, Mela Chinthamani",16,Male,78.2,49.6,1.9,Yes,Low,0
+TR10011,"Govt. HSS, Lalgudi",17,Female,70.6,48.5,13.8,Yes,Low,1
+TR10012,"Govt. ADW HSS, Thuvakudi",16,Female,75.7,48.5,13.4,Yes,Medium,0
+TR10013,"Govt. HSS, Thottiyam",15,Male,55.2,46.7,13.6,Yes,Low,0
+TR10014,"Govt. Syed Murthuza HSS, Town Hall",16,Male,71.8,74.6,1.4,Yes,Medium,0
+TR10015,"Govt. HSS, Thottiyam",14,Female,78.8,64.1,6.7,No,High,0
+TR10016,"Govt. Syed Murthuza HSS, Town Hall",17,Male,84.0,63.4,2.0,No,High,0
+TR10017,"Govt. Girls HSS, Mela Chinthamani",17,Female,97.8,85.8,1.8,No,Medium,0
+TR10018,"Govt. HSS, Srirangam",15,Female,85.3,49.7,2.7,No,High,0
+TR10019,"Govt. HSS, Srirangam",16,Female,85.2,75.6,3.3,Yes,Low,0
+TR10020,"Govt. Girls HSS, Mela Chinthamani",17,Male,100.0,80.9,4.2,Yes,Medium,0
+TR10021,"Govt. HSS, Srirangam",17,Male,73.7,65.7,1.8,Yes,Low,1
+TR10022,"Govt. ADW HSS, Thuvakudi",16,Female,87.2,95.4,13.0,Yes,Medium,0
+TR10023,"Govt. Girls HSS, Mela Chinthamani",17,Female,83.0,77.5,3.5,No,Medium,0
+TR10024,"Govt. HSS, Lalgudi",17,Female,90.0,41.7,6.8,No,Medium,1
+TR10025,"Govt. Boys HSS, Manapparai",15,Female,86.8,68.6,7.1,No,Medium,0
+TR10026,"Govt. HSS, Thottiyam",14,Male,79.9,67.8,5.0,Yes,Low,0
+TR10027,"Govt. HSS, Lalgudi",17,Male,80.8,58.6,7.6,No,High,0
+TR10028,"Govt. Girls HSS, Thuraiyur",14,Female,58.2,74.9,8.3,Yes,Low,1
+TR10029,"Govt. HSS, Thottiyam",14,Male,59.7,62.6,11.1,Yes,Low,0
+TR10030,"Govt. HSS, Lalgudi",17,Female,83.0,56.2,2.1,Yes,Medium,0
+TR10031,"Govt. Girls HSS, Thuraiyur",15,Male,67.1,52.3,8.1,Yes,Low,1
+TR10032,"Govt. Boys HSS, Manapparai",16,Female,86.5,66.0,9.0,Yes,Low,0
+TR10033,"Govt. HSS, Thottiyam",17,Female,56.5,43.3,14.7,Yes,Low,1
+TR10034,"Govt. Girls HSS, Thuraiyur",15,Male,75.6,65.2,4.4,Yes,Low,0
+TR10035,"Govt. Boys HSS, Manapparai",17,Male,82.0,71.7,10.6,No,Low,0
+TR10036,"Govt. Girls HSS, Thuraiyur",16,Female,63.8,52.9,9.4,Yes,Low,0
+TR10037,"Govt. HSS, Lalgudi",17,Female,72.8,57.6,3.3,Yes,Low,0
+TR10038,"Govt. Girls HSS, Mela Chinthamani",15,Male,80.0,76.3,5.4,Yes,Low,0
+TR10039,"Govt. HSS, Thottiyam",16,Female,85.0,39.0,2.3,No,Low,0
+TR10040,"Govt. Syed Murthuza HSS, Town Hall",14,Male,71.3,69.5,5.0,No,Medium,0
+TR10041,"Govt. HSS, Lalgudi",16,Female,63.6,48.0,10.9,Yes,Low,1
+TR10042,"Govt. HSS, Lalgudi",15,Male,72.6,68.7,14.2,Yes,Low,1
+TR10043,"Govt. ADW HSS, Thuvakudi",17,Female,62.5,79.5,6.8,Yes,Medium,0
+TR10044,"Govt. Syed Murthuza HSS, Town Hall",15,Male,77.9,59.5,3.4,Yes,Medium,0
+TR10045,"Govt. Girls HSS, Thuraiyur",17,Female,88.8,54.3,9.5,Yes,Medium,0
+TR10046,"Govt. HSS, Srirangam",14,Male,100.0,81.1,4.8,No,Low,0
+TR10047,"Govt. Boys HSS, Manapparai",14,Female,86.0,85.3,2.9,No,Medium,0
+TR10048,"Govt. Syed Murthuza HSS, Town Hall",14,Female,100.0,61.8,2.4,Yes,Medium,0
+TR10049,"Govt. HSS, Lalgudi",14,Female,57.9,58.8,8.1,Yes,Low,0
+TR10050,"Govt. HSS, Lalgudi",17,Female,49.2,66.7,7.2,Yes,Low,1
+TR10051,"Govt. HSS, Lalgudi",16,Female,87.2,100.0,3.0,No,Low,0
+TR10052,"Govt. Girls HSS, Thuraiyur",14,Male,70.3,51.1,11.1,Yes,Low,1
+TR10053,"Govt. HSS, Srirangam",15,Female,76.2,68.2,2.4,Yes,Medium,0
+TR10054,"Govt. HSS, Srirangam",14,Female,78.5,74.0,2.0,Yes,Low,1
+TR10055,"Govt. Boys HSS, Manapparai",15,Male,81.8,70.3,2.6,Yes,Low,0
+TR10056,"Govt. Boys HSS, Manapparai",16,Male,74.6,55.0,9.4,Yes,Low,0
+TR10057,"Govt. Girls HSS, Thuraiyur",14,Male,79.7,48.8,14.3,Yes,Medium,0
+TR10058,"Govt. HSS, Lalgudi",17,Female,40.0,41.0,13.4,Yes,Medium,0
+TR10059,"Govt. HSS, Srirangam",14,Female,95.7,95.2,5.3,Yes,Medium,0
+TR10060,"Govt. Boys HSS, Manapparai",17,Female,66.6,60.0,14.7,No,Medium,0
+TR10061,"Govt. Girls HSS, Thuraiyur",17,Female,97.6,48.2,10.1,No,Medium,0
+TR10062,"Govt. Girls HSS, Mela Chinthamani",15,Male,85.8,37.0,2.4,Yes,Low,1
+TR10063,"Govt. HSS, Thottiyam",17,Female,66.8,89.2,4.4,Yes,Low,1
+TR10064,"Govt. Girls HSS, Mela Chinthamani",16,Male,80.6,58.0,5.0,Yes,Low,0
+TR10065,"Govt. Syed Murthuza HSS, Town Hall",15,Female,86.2,57.6,4.3,Yes,Low,0
+TR10066,"Govt. Girls HSS, Thuraiyur",17,Male,87.1,69.1,2.0,Yes,Medium,0
+TR10067,"Govt. HSS, Srirangam",16,Female,85.8,80.7,3.0,Yes,Medium,0
+TR10068,"Govt. Boys HSS, Manapparai",16,Male,74.5,58.8,2.4,Yes,Medium,0
+TR10069,"Govt. Syed Murthuza HSS, Town Hall",16,Female,86.9,93.8,2.3,Yes,Low,0
+TR10070,"Govt. HSS, Lalgudi",15,Male,94.8,100.0,9.6,Yes,Medium,0
+TR10071,"Govt. HSS, Thottiyam",15,Male,71.4,55.3,6.6,No,High,1
+TR10072,"Govt. Girls HSS, Thuraiyur",17,Female,74.1,75.7,13.1,Yes,Low,0
+TR10073,"Govt. Boys HSS, Manapparai",14,Female,77.4,53.8,9.2,Yes,Low,0
+TR10074,"Govt. ADW HSS, Thuvakudi",17,Male,69.4,61.8,11.6,Yes,Low,1
+TR10075,"Govt. ADW HSS, Thuvakudi",14,Female,80.1,56.0,6.4,Yes,Low,0
+TR10076,"Govt. Syed Murthuza HSS, Town Hall",14,Male,78.3,86.7,3.1,No,Medium,0
+TR10077,"Govt. HSS, Thottiyam",15,Female,57.1,46.2,12.9,Yes,Low,1
+TR10078,"Govt. HSS, Lalgudi",16,Male,97.5,86.1,10.2,No,High,0
+TR10079,"Govt. HSS, Lalgudi",15,Male,67.2,55.0,11.7,Yes,Low,1
+TR10080,"Govt. HSS, Thottiyam",17,Male,83.0,82.9,9.1,Yes,Low,0
+TR10081,"Govt. HSS, Lalgudi",15,Male,79.6,65.9,6.1,Yes,Low,0
+TR10082,"Govt. ADW HSS, Thuvakudi",15,Male,100.0,61.0,3.3,Yes,Low,1
+TR10083,"Govt. HSS, Srirangam",17,Male,87.2,44.1,4.5,No,Medium,0
+TR10084,"Govt. ADW HSS, Thuvakudi",15,Female,89.8,47.4,6.5,Yes,Low,0
+TR10085,"Govt. ADW HSS, Thuvakudi",17,Female,71.7,49.0,9.3,No,Medium,0
+TR10086,"Govt. Girls HSS, Mela Chinthamani",14,Female,72.5,53.8,0.9,Yes,Low,1
+TR10087,"Govt. Boys HSS, Manapparai",16,Male,67.3,74.7,9.7,Yes,Low,1
+TR10088,"Govt. Syed Murthuza HSS, Town Hall",16,Male,66.3,16.4,2.8,No,High,1
+TR10089,"Govt. ADW HSS, Thuvakudi",16,Female,89.3,66.2,4.3,Yes,Low,0
+TR10090,"Govt. Boys HSS, Manapparai",15,Female,100.0,50.6,4.8,No,Low,1
+TR10091,"Govt. Girls HSS, Thuraiyur",14,Female,98.6,72.6,2.9,Yes,Medium,0
+TR10092,"Govt. HSS, Lalgudi",14,Female,74.8,89.7,12.9,Yes,Low,0
+TR10093,"Govt. ADW HSS, Thuvakudi",16,Female,100.0,53.9,4.4,No,Medium,0
+TR10094,"Govt. HSS, Srirangam",14,Male,99.7,42.2,5.9,No,High,0
+TR10095,"Govt. HSS, Thottiyam",15,Male,64.5,52.0,12.4,Yes,Low,1
+TR10096,"Govt. Boys HSS, Manapparai",17,Female,73.7,46.0,12.5,No,High,0
+TR10097,"Govt. Syed Murthuza HSS, Town Hall",16,Male,76.9,77.3,0.6,Yes,Low,0
+TR10098,"Govt. HSS, Srirangam",16,Female,74.3,77.4,5.0,Yes,Low,0
+TR10099,"Govt. ADW HSS, Thuvakudi",17,Female,87.0,83.1,11.9,Yes,Low,0
+TR10100,"Govt. Syed Murthuza HSS, Town Hall",15,Male,68.7,52.3,3.3,No,Medium,0
+TR10101,"Govt. HSS, Lalgudi",14,Female,100.0,77.9,5.5,No,Low,0
+TR10102,"Govt. Syed Murthuza HSS, Town Hall",14,Male,79.9,55.3,3.2,Yes,Medium,0
+TR10103,"Govt. HSS, Lalgudi",14,Male,74.0,67.8,4.3,No,High,0
+TR10104,"Govt. HSS, Srirangam",15,Male,89.9,68.1,1.5,Yes,Low,0
+TR10105,"Govt. Girls HSS, Thuraiyur",16,Female,95.0,63.9,14.2,Yes,Medium,0
+TR10106,"Govt. HSS, Lalgudi",16,Female,59.4,28.0,10.1,Yes,Low,1
+TR10107,"Govt. ADW HSS, Thuvakudi",16,Female,96.2,46.7,12.4,Yes,Medium,1
+TR10108,"Govt. ADW HSS, Thuvakudi",14,Male,85.3,86.9,12.3,Yes,Medium,0
+TR10109,"Govt. HSS, Thottiyam",14,Female,83.2,73.0,8.4,No,Low,1
+TR10110,"Govt. HSS, Lalgudi",15,Female,77.7,61.5,6.1,Yes,Low,0
+TR10111,"Govt. HSS, Srirangam",16,Male,80.7,44.3,2.3,Yes,High,1
+TR10112,"Govt. Girls HSS, Mela Chinthamani",16,Male,100.0,79.8,3.4,Yes,Medium,0
+TR10113,"Govt. Syed Murthuza HSS, Town Hall",17,Male,85.8,69.1,3.9,Yes,Low,0
+TR10114,"Govt. ADW HSS, Thuvakudi",16,Male,79.7,56.5,2.1,Yes,Low,0
+TR10115,"Govt. Boys HSS, Manapparai",14,Male,91.8,66.4,7.5,Yes,Medium,0
+TR10116,"Govt. HSS, Srirangam",15,Female,68.6,55.2,3.7,No,Low,0
+TR10117,"Govt. Girls HSS, Thuraiyur",15,Female,58.6,56.8,8.1,Yes,Medium,0
+TR10118,"Govt. HSS, Lalgudi",15,Female,86.2,86.0,2.6,Yes,Low,0
+TR10119,"Govt. Syed Murthuza HSS, Town Hall",14,Male,67.0,63.7,2.7,No,Medium,0
+TR10120,"Govt. HSS, Thottiyam",14,Male,58.1,40.9,2.5,No,Medium,1
+TR10121,"Govt. Girls HSS, Mela Chinthamani",17,Female,63.9,54.3,5.0,Yes,Medium,0
+TR10122,"Govt. HSS, Thottiyam",16,Male,80.5,80.7,2.6,No,Low,0
+TR10123,"Govt. HSS, Thottiyam",16,Male,95.4,86.7,5.5,No,Medium,0
+TR10124,"Govt. Syed Murthuza HSS, Town Hall",14,Male,73.9,70.9,1.8,Yes,High,1
+TR10125,"Govt. HSS, Thottiyam",16,Male,70.9,60.9,11.7,Yes,Low,1
+TR10126,"Govt. HSS, Thottiyam",14,Female,77.3,66.5,6.2,Yes,Low,0
+TR10127,"Govt. Girls HSS, Thuraiyur",15,Male,82.2,63.3,3.3,No,High,0
+TR10128,"Govt. Boys HSS, Manapparai",14,Female,65.0,86.2,8.2,Yes,Low,1
+TR10129,"Govt. HSS, Lalgudi",16,Male,100.0,66.7,6.2,Yes,Low,1
+TR10130,"Govt. HSS, Lalgudi",17,Male,78.5,77.4,3.3,Yes,Medium,0
+TR10131,"Govt. ADW HSS, Thuvakudi",16,Male,78.9,62.7,14.4,Yes,Low,0
+TR10132,"Govt. Boys HSS, Manapparai",16,Male,91.3,83.6,7.7,Yes,Low,0
+TR10133,"Govt. Girls HSS, Mela Chinthamani",16,Female,81.5,70.9,3.1,Yes,High,0
+TR10134,"Govt. Boys HSS, Manapparai",15,Female,83.1,46.4,2.2,Yes,Medium,0
+TR10135,"Govt. HSS, Thottiyam",14,Female,87.3,59.1,2.8,Yes,Low,0
+TR10136,"Govt. HSS, Thottiyam",14,Female,82.8,85.5,10.8,No,Low,0
+TR10137,"Govt. Syed Murthuza HSS, Town Hall",14,Female,85.6,90.4,5.9,Yes,Low,0
+TR10138,"Govt. HSS, Thottiyam",15,Female,63.4,40.1,2.9,Yes,Low,1
+TR10139,"Govt. HSS, Srirangam",14,Female,91.6,98.0,4.0,Yes,Medium,0
+TR10140,"Govt. Girls HSS, Mela Chinthamani",17,Female,92.8,100.0,4.8,Yes,Medium,0
+TR10141,"Govt. Girls HSS, Thuraiyur",14,Female,77.6,54.0,11.5,Yes,Low,0
+TR10142,"Govt. Girls HSS, Mela Chinthamani",16,Male,78.2,62.9,3.1,No,Medium,0
+TR10143,"Govt. ADW HSS, Thuvakudi",16,Female,99.4,91.1,4.6,Yes,Medium,0
+TR10144,"Govt. HSS, Lalgudi",17,Female,100.0,80.2,10.2,No,Medium,1
+TR10145,"Govt. Girls HSS, Mela Chinthamani",17,Female,89.9,79.7,5.3,No,High,0
+TR10146,"Govt. HSS, Srirangam",16,Male,79.3,85.5,3.1,No,High,0
+TR10147,"Govt. Girls HSS, Mela Chinthamani",16,Male,100.0,72.6,5.2,Yes,Medium,0
+TR10148,"Govt. Syed Murthuza HSS, Town Hall",17,Female,97.6,69.4,1.0,Yes,Medium,0
+TR10149,"Govt. HSS, Srirangam",14,Male,78.9,65.6,3.0,Yes,Low,0
+TR10150,"Govt. Boys HSS, Manapparai",14,Male,71.1,41.0,7.8,No,Low,1
+TR10151,"Govt. HSS, Srirangam",14,Male,65.7,53.3,5.1,No,High,1
+TR10152,"Govt. Girls HSS, Mela Chinthamani",15,Female,65.2,67.0,1.2,Yes,Low,0
+TR10153,"Govt. HSS, Srirangam",14,Female,69.3,73.4,5.8,No,Low,0
+TR10154,"Govt. Girls HSS, Thuraiyur",16,Female,80.8,67.2,6.5,Yes,Low,0
+TR10155,"Govt. HSS, Lalgudi",17,Female,66.9,58.0,13.3,Yes,Low,1
+TR10156,"Govt. HSS, Thottiyam",16,Female,74.2,73.4,12.0,Yes,Low,1
+TR10157,"Govt. Girls HSS, Mela Chinthamani",15,Female,100.0,79.8,0.8,No,High,0
+TR10158,"Govt. Syed Murthuza HSS, Town Hall",16,Female,95.8,70.8,4.1,No,Medium,0
+TR10159,"Govt. Syed Murthuza HSS, Town Hall",17,Female,89.0,50.3,3.5,Yes,Low,0
+TR10160,"Govt. HSS, Srirangam",14,Male,85.5,64.3,3.8,Yes,Medium,0
+TR10161,"Govt. Syed Murthuza HSS, Town Hall",16,Male,72.4,40.4,5.2,Yes,Medium,0
+TR10162,"Govt. HSS, Srirangam",17,Male,87.2,95.9,2.7,No,Medium,0
+TR10163,"Govt. HSS, Lalgudi",17,Male,100.0,72.2,5.2,Yes,High,0
+TR10164,"Govt. HSS, Lalgudi",17,Female,100.0,89.7,8.8,No,Medium,0
+TR10165,"Govt. HSS, Lalgudi",17,Female,74.2,63.7,3.6,Yes,Low,0
+TR10166,"Govt. HSS, Thottiyam",14,Female,90.7,36.2,4.4,No,High,0
+TR10167,"Govt. Girls HSS, Mela Chinthamani",14,Male,100.0,70.9,3.9,No,Medium,0
+TR10168,"Govt. HSS, Lalgudi",17,Female,84.0,77.2,11.5,No,Medium,1
+TR10169,"Govt. Syed Murthuza HSS, Town Hall",16,Female,66.5,58.9,5.2,Yes,Low,0
+TR10170,"Govt. HSS, Thottiyam",16,Female,79.8,54.5,5.3,Yes,Medium,0
+TR10171,"Govt. HSS, Lalgudi",16,Male,88.1,73.6,11.0,Yes,High,0
+TR10172,"Govt. Girls HSS, Thuraiyur",14,Female,64.8,38.6,5.4,Yes,Medium,1
+TR10173,"Govt. HSS, Srirangam",15,Female,61.4,60.7,4.9,Yes,Low,1
+TR10174,"Govt. HSS, Lalgudi",15,Male,56.6,43.9,4.5,Yes,Low,0
+TR10175,"Govt. HSS, Lalgudi",16,Male,81.9,89.7,4.6,Yes,Low,0
+TR10176,"Govt. HSS, Srirangam",17,Female,90.4,81.7,3.1,Yes,Low,1
+TR10177,"Govt. Boys HSS, Manapparai",15,Female,58.1,64.7,11.8,Yes,Low,1
+TR10178,"Govt. Syed Murthuza HSS, Town Hall",16,Female,80.7,41.2,2.4,Yes,Low,0
+TR10179,"Govt. Girls HSS, Mela Chinthamani",16,Female,94.8,66.6,5.6,No,Medium,0
+TR10180,"Govt. Girls HSS, Mela Chinthamani",15,Female,76.6,69.8,4.0,Yes,Medium,0
+TR10181,"Govt. ADW HSS, Thuvakudi",15,Male,65.7,74.1,11.0,No,Low,1
+TR10182,"Govt. Boys HSS, Manapparai",14,Female,65.8,71.9,9.9,Yes,Low,0
+TR10183,"Govt. HSS, Srirangam",14,Male,89.2,42.6,5.8,No,Medium,0
+TR10184,"Govt. Girls HSS, Mela Chinthamani",14,Female,60.1,73.9,5.2,Yes,Low,1
+TR10185,"Govt. Syed Murthuza HSS, Town Hall",15,Female,55.8,43.7,6.0,Yes,Low,0
+TR10186,"Govt. HSS, Srirangam",14,Female,72.9,53.8,4.0,Yes,Low,0
+TR10187,"Govt. HSS, Lalgudi",17,Male,85.1,85.7,7.8,Yes,Low,0
+TR10188,"Govt. Boys HSS, Manapparai",14,Female,84.6,87.8,5.2,Yes,Low,0
+TR10189,"Govt. HSS, Lalgudi",14,Female,92.0,70.8,5.1,No,High,0
+TR10190,"Govt. HSS, Srirangam",16,Male,88.8,50.8,3.2,Yes,Low,0
+TR10191,"Govt. Girls HSS, Mela Chinthamani",14,Female,99.5,91.9,5.4,No,High,0
+TR10192,"Govt. HSS, Lalgudi",14,Female,71.8,80.6,14.1,Yes,Low,1
+TR10193,"Govt. Syed Murthuza HSS, Town Hall",17,Male,54.1,82.3,3.4,Yes,Low,1
+TR10194,"Govt. Syed Murthuza HSS, Town Hall",16,Male,85.1,59.4,4.1,Yes,High,0
+TR10195,"Govt. HSS, Srirangam",16,Male,52.7,55.6,4.1,Yes,Low,0
+TR10196,"Govt. HSS, Thottiyam",15,Female,71.8,71.5,3.1,Yes,Low,0
+TR10197,"Govt. Girls HSS, Thuraiyur",15,Male,75.6,63.7,14.6,Yes,Medium,0
+TR10198,"Govt. Girls HSS, Thuraiyur",17,Female,74.8,48.8,10.0,Yes,Low,0
+TR10199,"Govt. Girls HSS, Mela Chinthamani",14,Female,70.7,63.5,5.7,Yes,Low,0
+TR10200,"Govt. ADW HSS, Thuvakudi",15,Female,100.0,85.3,6.1,Yes,Medium,0
+TR10201,"Govt. HSS, Thottiyam",16,Female,96.2,79.1,9.1,No,High,0
+TR10202,"Govt. Girls HSS, Thuraiyur",16,Male,89.6,82.6,4.0,Yes,Low,0
+TR10203,"Govt. Boys HSS, Manapparai",16,Female,79.9,61.2,10.3,Yes,Medium,0
+TR10204,"Govt. HSS, Lalgudi",16,Male,64.5,73.4,5.6,Yes,Low,1
+TR10205,"Govt. Girls HSS, Mela Chinthamani",14,Female,92.0,59.2,4.8,Yes,Medium,0
+TR10206,"Govt. Syed Murthuza HSS, Town Hall",17,Male,72.1,61.1,4.7,No,High,0
+TR10207,"Govt. Boys HSS, Manapparai",16,Female,65.0,75.0,7.1,Yes,Low,1
+TR10208,"Govt. Girls HSS, Thuraiyur",16,Female,85.8,53.0,8.6,Yes,Medium,0
+TR10209,"Govt. ADW HSS, Thuvakudi",16,Female,64.0,54.4,12.7,Yes,Low,0
+TR10210,"Govt. Boys HSS, Manapparai",14,Male,76.3,54.5,12.7,Yes,Low,1
+TR10211,"Govt. HSS, Srirangam",16,Male,69.3,87.6,6.0,No,High,0
+TR10212,"Govt. ADW HSS, Thuvakudi",16,Female,81.3,66.4,14.9,No,Medium,0
+TR10213,"Govt. Boys HSS, Manapparai",14,Female,61.7,48.9,8.7,No,Low,0
+TR10214,"Govt. HSS, Lalgudi",17,Male,82.9,87.9,8.3,No,Low,1
+TR10215,"Govt. Syed Murthuza HSS, Town Hall",15,Female,81.8,71.2,3.9,Yes,Low,1
+TR10216,"Govt. HSS, Srirangam",15,Female,67.2,29.6,0.7,Yes,Low,1
+TR10217,"Govt. HSS, Srirangam",17,Male,93.6,35.4,0.8,Yes,High,1
+TR10218,"Govt. Girls HSS, Thuraiyur",16,Female,68.9,73.4,11.5,Yes,Low,1
+TR10219,"Govt. HSS, Lalgudi",15,Male,91.7,50.9,5.3,Yes,Medium,0
+TR10220,"Govt. HSS, Thottiyam",17,Male,70.1,57.6,4.4,Yes,Low,0
+TR10221,"Govt. HSS, Lalgudi",15,Female,95.0,60.1,11.4,Yes,Low,0
+TR10222,"Govt. Syed Murthuza HSS, Town Hall",15,Male,100.0,71.1,1.3,Yes,Medium,0
+TR10223,"Govt. ADW HSS, Thuvakudi",15,Male,76.7,52.7,2.7,Yes,Medium,0
+TR10224,"Govt. Boys HSS, Manapparai",17,Female,74.0,51.7,2.2,Yes,Low,0
+TR10225,"Govt. Syed Murthuza HSS, Town Hall",16,Female,92.7,68.6,0.9,No,Medium,1
+TR10226,"Govt. HSS, Srirangam",16,Male,73.7,54.2,2.7,Yes,Low,0
+TR10227,"Govt. HSS, Lalgudi",14,Female,63.2,38.3,12.4,No,Low,1
+TR10228,"Govt. HSS, Srirangam",15,Male,80.3,45.9,3.9,Yes,Low,0
+TR10229,"Govt. HSS, Thottiyam",17,Female,81.1,65.9,4.0,Yes,Low,0
+TR10230,"Govt. Girls HSS, Thuraiyur",14,Male,74.7,67.8,3.6,Yes,Medium,1
+TR10231,"Govt. HSS, Srirangam",15,Female,88.3,73.2,0.9,Yes,Medium,0
+TR10232,"Govt. ADW HSS, Thuvakudi",17,Female,63.7,44.3,14.8,No,High,1
+TR10233,"Govt. HSS, Thottiyam",14,Female,73.4,55.8,12.7,Yes,Low,1
+TR10234,"Govt. Girls HSS, Mela Chinthamani",16,Male,90.2,75.8,2.9,No,Medium,0
+TR10235,"Govt. HSS, Thottiyam",17,Male,88.6,61.7,4.3,Yes,Medium,0
+TR10236,"Govt. HSS, Srirangam",15,Male,74.0,83.7,1.7,Yes,Low,1
+TR10237,"Govt. Syed Murthuza HSS, Town Hall",16,Female,82.6,76.4,4.2,No,Low,1
+TR10238,"Govt. HSS, Thottiyam",15,Female,95.7,67.2,4.9,Yes,Low,0
+TR10239,"Govt. Boys HSS, Manapparai",15,Female,84.8,70.3,5.6,Yes,Medium,0
+TR10240,"Govt. HSS, Srirangam",14,Male,100.0,83.0,3.9,No,Medium,0
+TR10241,"Govt. HSS, Srirangam",17,Male,76.9,75.4,1.8,Yes,Low,0
+TR10242,"Govt. ADW HSS, Thuvakudi",15,Female,67.7,70.8,9.8,Yes,Low,0
+TR10243,"Govt. HSS, Thottiyam",15,Female,100.0,64.0,9.6,No,High,0
+TR10244,"Govt. ADW HSS, Thuvakudi",17,Male,65.8,61.5,11.6,Yes,Low,1
+TR10245,"Govt. ADW HSS, Thuvakudi",15,Female,95.5,97.3,7.8,No,Medium,0
+TR10246,"Govt. Girls HSS, Thuraiyur",17,Female,74.2,48.1,5.0,No,Medium,1
+TR10247,"Govt. Boys HSS, Manapparai",15,Female,79.8,61.6,5.3,Yes,Low,0
+TR10248,"Govt. ADW HSS, Thuvakudi",17,Male,75.6,67.1,8.2,Yes,Low,0
+TR10249,"Govt. HSS, Thottiyam",15,Female,63.5,59.9,5.8,No,High,1
+TR10250,"Govt. ADW HSS, Thuvakudi",16,Male,71.2,51.7,9.5,Yes,Low,0
+TR10251,"Govt. HSS, Lalgudi",14,Male,63.5,58.9,9.9,Yes,Low,0
+TR10252,"Govt. Girls HSS, Mela Chinthamani",17,Female,98.6,100.0,4.9,Yes,Medium,0
+TR10253,"Govt. Syed Murthuza HSS, Town Hall",16,Female,95.3,71.2,4.2,Yes,Medium,0
+TR10254,"Govt. Boys HSS, Manapparai",14,Male,82.5,91.5,4.0,Yes,Low,0
+TR10255,"Govt. ADW HSS, Thuvakudi",14,Male,83.0,37.1,9.5,Yes,Low,0
+TR10256,"Govt. Syed Murthuza HSS, Town Hall",15,Female,86.0,55.9,2.6,No,High,0
+TR10257,"Govt. HSS, Thottiyam",16,Male,89.6,81.7,13.1,No,High,0
+TR10258,"Govt. Syed Murthuza HSS, Town Hall",15,Female,90.4,54.8,2.7,Yes,Medium,0
+TR10259,"Govt. Girls HSS, Mela Chinthamani",17,Male,85.2,84.3,2.4,Yes,Low,0
+TR10260,"Govt. Girls HSS, Mela Chinthamani",17,Female,71.6,62.3,3.7,Yes,Medium,0
+TR10261,"Govt. ADW HSS, Thuvakudi",15,Male,83.1,75.0,2.3,Yes,Medium,0
+TR10262,"Govt. Girls HSS, Mela Chinthamani",17,Male,74.7,63.8,3.1,No,Medium,1
+TR10263,"Govt. HSS, Thottiyam",17,Female,76.0,86.6,9.0,Yes,Low,0
+TR10264,"Govt. ADW HSS, Thuvakudi",16,Female,100.0,76.3,12.7,Yes,Medium,0
+TR10265,"Govt. Syed Murthuza HSS, Town Hall",17,Male,78.9,26.5,1.3,No,Medium,0
+TR10266,"Govt. HSS, Srirangam",15,Female,76.7,70.2,2.3,Yes,Medium,0
+TR10267,"Govt. Girls HSS, Thuraiyur",17,Male,86.1,62.6,13.8,Yes,Medium,0
+TR10268,"Govt. HSS, Srirangam",14,Female,74.1,62.5,0.7,No,High,0
+TR10269,"Govt. HSS, Srirangam",15,Male,100.0,43.0,1.6,Yes,Medium,0
+TR10270,"Govt. ADW HSS, Thuvakudi",14,Female,95.4,78.4,7.9,Yes,Low,1
+TR10271,"Govt. HSS, Lalgudi",14,Male,76.9,61.4,13.0,Yes,Medium,0
+TR10272,"Govt. Boys HSS, Manapparai",14,Male,100.0,81.9,11.5,No,Medium,0
+TR10273,"Govt. ADW HSS, Thuvakudi",17,Female,77.9,78.2,14.4,No,Low,1
+TR10274,"Govt. Girls HSS, Thuraiyur",16,Male,90.6,77.6,6.4,Yes,Medium,0
+TR10275,"Govt. Girls HSS, Thuraiyur",14,Female,88.1,66.2,3.0,Yes,Low,1
+TR10276,"Govt. HSS, Srirangam",14,Male,84.7,79.2,4.3,Yes,Low,1
+TR10277,"Govt. Girls HSS, Mela Chinthamani",14,Female,60.6,67.7,2.1,Yes,Low,1
+TR10278,"Govt. HSS, Lalgudi",16,Male,67.1,37.8,9.1,Yes,Low,0
+TR10279,"Govt. HSS, Thottiyam",15,Female,84.0,50.4,9.6,Yes,Medium,0
+TR10280,"Govt. HSS, Srirangam",14,Female,87.7,75.3,2.1,Yes,Medium,0
+TR10281,"Govt. HSS, Thottiyam",15,Male,81.1,65.6,2.7,Yes,Medium,0
+TR10282,"Govt. HSS, Thottiyam",15,Female,77.8,61.3,13.6,Yes,Low,0
+TR10283,"Govt. Girls HSS, Mela Chinthamani",17,Female,86.8,65.0,4.8,No,High,0
+TR10284,"Govt. HSS, Lalgudi",14,Female,85.5,81.3,2.5,No,Low,0
+TR10285,"Govt. HSS, Lalgudi",14,Female,69.7,50.6,11.9,No,High,0
+TR10286,"Govt. HSS, Srirangam",14,Female,84.1,83.7,1.1,Yes,Medium,0
+TR10287,"Govt. Syed Murthuza HSS, Town Hall",17,Male,75.0,56.6,4.7,No,Medium,0
+TR10288,"Govt. ADW HSS, Thuvakudi",15,Female,75.8,56.4,10.4,No,Medium,0
+TR10289,"Govt. Syed Murthuza HSS, Town Hall",17,Male,75.9,63.6,2.1,Yes,Low,0
+TR10290,"Govt. HSS, Lalgudi",15,Female,87.1,69.8,5.1,No,High,0
+TR10291,"Govt. HSS, Lalgudi",16,Male,68.7,75.2,14.5,Yes,Low,0
+TR10292,"Govt. HSS, Thottiyam",17,Female,53.7,31.5,13.1,Yes,Low,1
+TR10293,"Govt. Syed Murthuza HSS, Town Hall",14,Male,64.5,59.7,3.3,Yes,Low,0
+TR10294,"Govt. Syed Murthuza HSS, Town Hall",17,Male,79.3,58.7,5.1,Yes,Medium,0
+TR10295,"Govt. Girls HSS, Mela Chinthamani",17,Male,91.8,79.0,4.6,Yes,Medium,0
+TR10296,"Govt. Syed Murthuza HSS, Town Hall",14,Male,79.5,77.7,4.5,No,Medium,0
+TR10297,"Govt. ADW HSS, Thuvakudi",16,Male,85.7,82.7,6.5,No,High,0
+TR10298,"Govt. Girls HSS, Mela Chinthamani",15,Male,83.8,58.7,5.6,Yes,Medium,0
+TR10299,"Govt. Girls HSS, Mela Chinthamani",14,Female,70.6,93.1,0.9,Yes,Low,0
+TR10300,"Govt. Boys HSS, Manapparai",16,Female,61.9,62.0,13.2,Yes,Low,1
+TR10301,"Govt. HSS, Srirangam",15,Male,87.2,44.6,1.6,No,High,0
+TR10302,"Govt. ADW HSS, Thuvakudi",16,Male,86.4,79.6,4.8,Yes,Low,0
+TR10303,"Govt. HSS, Thottiyam",15,Female,60.1,40.6,11.8,Yes,Low,1
+TR10304,"Govt. Girls HSS, Thuraiyur",14,Male,90.7,75.6,14.5,No,Medium,0
+TR10305,"Govt. Girls HSS, Thuraiyur",16,Male,95.2,65.5,4.9,Yes,Low,0
+TR10306,"Govt. Syed Murthuza HSS, Town Hall",14,Male,79.9,74.2,5.4,No,Low,0
+TR10307,"Govt. HSS, Srirangam",14,Female,100.0,92.9,5.6,No,High,0
+TR10308,"Govt. HSS, Srirangam",14,Male,75.4,73.9,2.8,No,High,0
+TR10309,"Govt. HSS, Thottiyam",16,Female,80.5,51.8,9.5,Yes,Low,0
+TR10310,"Govt. Girls HSS, Thuraiyur",15,Female,86.4,82.9,7.2,No,Medium,0
+TR10311,"Govt. HSS, Thottiyam",16,Female,70.5,60.4,4.7,Yes,Low,1
+TR10312,"Govt. HSS, Thottiyam",16,Female,97.7,66.6,2.6,No,Medium,0
+TR10313,"Govt. HSS, Srirangam",16,Male,95.0,62.4,0.7,Yes,Low,0
+TR10314,"Govt. Girls HSS, Thuraiyur",16,Female,93.3,58.0,2.1,Yes,Low,0
+TR10315,"Govt. Girls HSS, Mela Chinthamani",15,Female,100.0,68.1,2.3,No,Medium,0
+TR10316,"Govt. Boys HSS, Manapparai",17,Male,80.8,49.8,4.9,Yes,Medium,1
+TR10317,"Govt. Girls HSS, Mela Chinthamani",16,Female,78.9,74.2,3.7,Yes,High,0
+TR10318,"Govt. Syed Murthuza HSS, Town Hall",16,Male,70.5,57.5,3.6,No,Medium,1
+TR10319,"Govt. HSS, Lalgudi",15,Male,87.6,49.3,5.6,Yes,Medium,0
+TR10320,"Govt. ADW HSS, Thuvakudi",14,Male,54.4,59.6,11.9,Yes,Medium,1
+TR10321,"Govt. HSS, Srirangam",15,Male,44.4,24.4,0.6,Yes,High,0
+TR10322,"Govt. ADW HSS, Thuvakudi",15,Male,69.8,30.7,8.9,Yes,Low,0
+TR10323,"Govt. Girls HSS, Thuraiyur",17,Female,81.4,56.0,5.8,No,Medium,0
+TR10324,"Govt. ADW HSS, Thuvakudi",15,Female,72.3,54.8,14.8,Yes,Medium,1
+TR10325,"Govt. HSS, Srirangam",14,Female,82.1,58.0,2.3,Yes,Medium,0
+TR10326,"Govt. HSS, Lalgudi",16,Female,88.4,82.0,4.7,No,Low,0
+TR10327,"Govt. HSS, Lalgudi",17,Female,75.7,42.9,5.6,Yes,Low,0
+TR10328,"Govt. HSS, Lalgudi",17,Female,73.2,39.9,9.2,Yes,Low,1
+TR10329,"Govt. ADW HSS, Thuvakudi",17,Female,76.6,52.5,5.7,No,Medium,0
+TR10330,"Govt. Boys HSS, Manapparai",17,Male,86.4,55.1,7.6,Yes,Medium,0
+TR10331,"Govt. ADW HSS, Thuvakudi",15,Male,88.5,79.1,11.2,Yes,Medium,0
+TR10332,"Govt. Syed Murthuza HSS, Town Hall",16,Female,92.2,90.6,3.0,Yes,Medium,0
+TR10333,"Govt. HSS, Lalgudi",17,Male,78.3,81.0,5.3,No,Low,0
+TR10334,"Govt. HSS, Thottiyam",15,Female,80.7,60.5,10.6,Yes,Low,0
+TR10335,"Govt. ADW HSS, Thuvakudi",15,Male,80.6,77.4,9.7,No,Medium,0
+TR10336,"Govt. Syed Murthuza HSS, Town Hall",14,Male,73.3,33.5,0.8,Yes,High,0
+TR10337,"Govt. Boys HSS, Manapparai",17,Male,60.8,56.5,12.9,No,Medium,1
+TR10338,"Govt. Girls HSS, Mela Chinthamani",15,Male,80.3,87.2,1.9,No,High,0
+TR10339,"Govt. HSS, Srirangam",17,Male,78.0,96.1,5.4,No,Medium,0
+TR10340,"Govt. HSS, Srirangam",15,Female,80.2,86.0,3.2,Yes,Medium,0
+TR10341,"Govt. HSS, Lalgudi",17,Female,72.0,53.6,8.5,Yes,Low,0
+TR10342,"Govt. Syed Murthuza HSS, Town Hall",15,Female,94.7,80.5,1.1,No,Medium,1
+TR10343,"Govt. HSS, Srirangam",17,Male,82.1,81.8,3.3,Yes,Medium,0
+TR10344,"Govt. Girls HSS, Thuraiyur",15,Female,60.1,43.3,12.5,No,Medium,0
+TR10345,"Govt. Boys HSS, Manapparai",16,Male,58.9,68.3,8.5,Yes,Low,0
+TR10346,"Govt. ADW HSS, Thuvakudi",15,Male,99.1,65.0,2.2,Yes,Low,0
+TR10347,"Govt. Girls HSS, Thuraiyur",17,Male,48.1,44.8,11.3,Yes,Medium,1
+TR10348,"Govt. HSS, Srirangam",16,Female,73.9,52.0,1.2,Yes,Low,0
+TR10349,"Govt. HSS, Thottiyam",17,Male,57.3,81.7,9.2,Yes,Low,0
+TR10350,"Govt. Syed Murthuza HSS, Town Hall",14,Female,84.5,96.2,2.3,Yes,Medium,0
+TR10351,"Govt. Syed Murthuza HSS, Town Hall",16,Male,93.7,31.6,2.7,No,High,1
+TR10352,"Govt. Syed Murthuza HSS, Town Hall",16,Male,93.7,57.7,4.2,No,Medium,0
+TR10353,"Govt. HSS, Thottiyam",14,Male,83.9,83.4,12.7,Yes,Medium,0
+TR10354,"Govt. ADW HSS, Thuvakudi",16,Female,100.0,58.9,7.3,Yes,Low,0
+TR10355,"Govt. Girls HSS, Thuraiyur",17,Female,71.0,56.1,10.4,Yes,Low,0
+TR10356,"Govt. ADW HSS, Thuvakudi",15,Male,98.6,86.5,7.8,Yes,Low,1
+TR10357,"Govt. Girls HSS, Thuraiyur",16,Female,63.2,53.6,2.1,Yes,Low,0
+TR10358,"Govt. HSS, Lalgudi",17,Male,94.5,100.0,2.6,Yes,Low,0
+TR10359,"Govt. ADW HSS, Thuvakudi",14,Male,63.4,59.0,10.1,Yes,Medium,0
+TR10360,"Govt. Syed Murthuza HSS, Town Hall",17,Male,86.6,85.7,3.8,No,Medium,0
+TR10361,"Govt. ADW HSS, Thuvakudi",15,Female,92.7,65.8,4.6,Yes,Low,0
+TR10362,"Govt. HSS, Srirangam",16,Male,63.2,25.5,3.6,Yes,Medium,1
+TR10363,"Govt. Syed Murthuza HSS, Town Hall",16,Male,91.5,58.5,5.7,Yes,Medium,0
+TR10364,"Govt. HSS, Lalgudi",16,Female,70.1,79.7,12.7,Yes,Low,1
+TR10365,"Govt. HSS, Thottiyam",14,Male,89.8,75.1,5.4,Yes,Low,1
+TR10366,"Govt. Girls HSS, Mela Chinthamani",17,Female,74.7,86.8,2.9,Yes,Low,0
+TR10367,"Govt. Syed Murthuza HSS, Town Hall",15,Male,83.3,84.1,0.9,No,Low,0
+TR10368,"Govt. Girls HSS, Mela Chinthamani",16,Male,87.1,67.5,3.1,Yes,Medium,0
+TR10369,"Govt. HSS, Lalgudi",16,Female,84.6,73.1,2.2,No,Medium,0
+TR10370,"Govt. HSS, Thottiyam",14,Male,96.2,85.1,7.2,Yes,Low,0
+TR10371,"Govt. HSS, Thottiyam",16,Male,81.9,43.9,14.1,No,High,0
+TR10372,"Govt. HSS, Srirangam",15,Female,92.9,71.5,5.2,No,Medium,0
+TR10373,"Govt. HSS, Thottiyam",16,Male,92.7,86.5,4.2,Yes,Low,1
+TR10374,"Govt. ADW HSS, Thuvakudi",14,Female,73.1,53.5,12.5,Yes,Low,1
+TR10375,"Govt. Girls HSS, Mela Chinthamani",17,Male,84.2,52.4,3.9,No,Medium,0
+TR10376,"Govt. HSS, Lalgudi",15,Male,72.0,64.7,12.8,Yes,Medium,1
+TR10377,"Govt. Girls HSS, Mela Chinthamani",15,Male,94.1,55.1,3.8,No,High,0
+TR10378,"Govt. Girls HSS, Thuraiyur",17,Female,82.0,61.2,6.9,No,Medium,0
+TR10379,"Govt. Syed Murthuza HSS, Town Hall",17,Male,67.7,64.0,5.2,Yes,Low,0
+TR10380,"Govt. ADW HSS, Thuvakudi",15,Male,63.9,56.4,12.3,Yes,Low,0
+TR10381,"Govt. Syed Murthuza HSS, Town Hall",17,Female,49.6,31.8,2.9,Yes,Low,1
+TR10382,"Govt. HSS, Srirangam",15,Male,82.4,70.5,2.5,Yes,Low,0
+TR10383,"Govt. ADW HSS, Thuvakudi",17,Female,68.7,41.9,12.4,Yes,Low,1
+TR10384,"Govt. HSS, Thottiyam",17,Female,90.5,59.0,13.4,No,Low,1
+TR10385,"Govt. Syed Murthuza HSS, Town Hall",17,Female,68.4,65.1,4.2,No,Medium,0
+TR10386,"Govt. Syed Murthuza HSS, Town Hall",17,Male,100.0,69.1,5.7,Yes,Low,0
+TR10387,"Govt. Syed Murthuza HSS, Town Hall",16,Female,87.0,61.1,2.7,Yes,Low,1
+TR10388,"Govt. Syed Murthuza HSS, Town Hall",14,Male,81.8,80.9,3.3,Yes,Medium,0
+TR10389,"Govt. HSS, Thottiyam",17,Male,91.5,62.5,5.6,Yes,Low,0
+TR10390,"Govt. HSS, Thottiyam",16,Female,99.9,61.8,6.8,Yes,Medium,0
+TR10391,"Govt. Girls HSS, Thuraiyur",14,Male,95.0,76.9,4.8,Yes,Medium,0
+TR10392,"Govt. HSS, Lalgudi",14,Female,68.0,47.2,5.4,Yes,Low,0
+TR10393,"Govt. HSS, Lalgudi",16,Male,79.2,23.4,8.1,Yes,Medium,0
+TR10394,"Govt. Girls HSS, Thuraiyur",14,Female,98.6,85.6,6.9,Yes,Medium,0
+TR10395,"Govt. Girls HSS, Thuraiyur",14,Female,67.1,59.4,8.6,Yes,Low,0
+TR10396,"Govt. Boys HSS, Manapparai",16,Male,71.9,30.2,12.3,Yes,Medium,1
+TR10397,"Govt. ADW HSS, Thuvakudi",15,Female,86.0,60.0,6.9,Yes,Medium,0
+TR10398,"Govt. HSS, Thottiyam",15,Male,59.8,39.0,13.1,No,Medium,1
+TR10399,"Govt. Syed Murthuza HSS, Town Hall",16,Male,98.8,82.0,2.4,No,Low,0
+TR10400,"Govt. Syed Murthuza HSS, Town Hall",15,Male,81.9,100.0,1.6,Yes,Low,0
+TR10401,"Govt. HSS, Lalgudi",17,Female,74.1,53.0,11.3,No,Medium,0
+TR10402,"Govt. Syed Murthuza HSS, Town Hall",15,Female,84.1,77.6,6.0,No,Medium,0
+TR10403,"Govt. HSS, Thottiyam",17,Male,79.8,40.2,4.0,No,High,0
+TR10404,"Govt. Girls HSS, Mela Chinthamani",14,Female,72.2,55.9,4.1,Yes,Low,1
+TR10405,"Govt. Girls HSS, Thuraiyur",15,Male,75.6,79.8,13.5,No,Medium,0
+TR10406,"Govt. Syed Murthuza HSS, Town Hall",15,Female,80.0,71.2,5.7,No,Medium,0
+TR10407,"Govt. Girls HSS, Mela Chinthamani",15,Female,84.5,69.1,3.8,Yes,Medium,0
+TR10408,"Govt. HSS, Thottiyam",17,Male,80.8,81.6,2.2,Yes,Low,0
+TR10409,"Govt. HSS, Srirangam",14,Female,100.0,58.0,5.0,Yes,High,1
+TR10410,"Govt. HSS, Lalgudi",15,Male,95.6,95.5,4.9,No,Medium,0
+TR10411,"Govt. HSS, Lalgudi",16,Female,90.7,69.4,5.9,No,High,0
+TR10412,"Govt. Girls HSS, Thuraiyur",16,Female,80.4,68.2,2.4,Yes,Low,0
+TR10413,"Govt. Girls HSS, Thuraiyur",14,Female,62.4,47.4,8.2,Yes,Low,1
+TR10414,"Govt. Syed Murthuza HSS, Town Hall",15,Male,81.4,61.7,2.5,No,High,0
+TR10415,"Govt. Girls HSS, Thuraiyur",14,Female,77.2,68.6,14.1,No,Low,1
+TR10416,"Govt. HSS, Lalgudi",15,Female,91.5,67.6,5.2,No,Medium,0
+TR10417,"Govt. Girls HSS, Thuraiyur",16,Male,83.6,77.5,14.2,Yes,Medium,0
+TR10418,"Govt. HSS, Thottiyam",17,Female,79.2,72.5,6.2,Yes,Low,0
+TR10419,"Govt. HSS, Lalgudi",17,Male,99.7,56.9,7.1,Yes,Low,0
+TR10420,"Govt. Girls HSS, Thuraiyur",16,Female,95.7,65.4,6.1,No,High,0
+TR10421,"Govt. HSS, Lalgudi",14,Female,77.3,52.7,7.2,Yes,Medium,0
+TR10422,"Govt. ADW HSS, Thuvakudi",15,Male,67.2,54.6,10.6,No,Low,1
+TR10423,"Govt. Girls HSS, Thuraiyur",17,Female,90.9,67.1,8.7,Yes,Low,0
+TR10424,"Govt. ADW HSS, Thuvakudi",16,Male,77.4,58.2,11.1,Yes,Low,1
+TR10425,"Govt. Boys HSS, Manapparai",17,Male,100.0,99.7,5.5,Yes,High,0
+TR10426,"Govt. Syed Murthuza HSS, Town Hall",16,Male,78.7,23.8,1.6,Yes,Low,1
+TR10427,"Govt. Girls HSS, Mela Chinthamani",15,Female,67.3,41.7,1.0,Yes,Low,1
+TR10428,"Govt. ADW HSS, Thuvakudi",14,Male,60.3,40.7,14.3,Yes,Low,1
+TR10429,"Govt. ADW HSS, Thuvakudi",14,Male,55.3,51.3,9.6,Yes,Low,1
+TR10430,"Govt. HSS, Lalgudi",17,Male,98.8,80.6,2.1,Yes,Low,1
+TR10431,"Govt. HSS, Srirangam",17,Male,71.7,70.4,5.1,No,High,0
+TR10432,"Govt. HSS, Thottiyam",17,Female,73.8,43.6,2.7,Yes,Medium,0
+TR10433,"Govt. HSS, Lalgudi",16,Male,84.4,87.1,7.1,Yes,Low,0
+TR10434,"Govt. HSS, Srirangam",14,Female,79.1,63.2,4.5,Yes,Low,0
+TR10435,"Govt. Girls HSS, Mela Chinthamani",14,Male,94.5,67.6,4.0,Yes,Low,1
+TR10436,"Govt. ADW HSS, Thuvakudi",15,Female,65.6,59.5,13.4,Yes,Medium,0
+TR10437,"Govt. Boys HSS, Manapparai",15,Female,75.5,76.1,5.5,No,Low,0
+TR10438,"Govt. ADW HSS, Thuvakudi",16,Male,90.5,86.8,12.0,Yes,Low,1
+TR10439,"Govt. Girls HSS, Thuraiyur",16,Female,72.1,71.0,12.7,Yes,Low,1
+TR10440,"Govt. HSS, Thottiyam",17,Female,67.9,53.8,2.8,Yes,Low,0
+TR10441,"Govt. Syed Murthuza HSS, Town Hall",14,Female,75.5,67.0,4.6,Yes,Low,0
+TR10442,"Govt. ADW HSS, Thuvakudi",16,Male,60.0,51.4,15.0,Yes,Low,1
+TR10443,"Govt. HSS, Thottiyam",17,Male,68.4,51.0,10.2,Yes,Low,0
+TR10444,"Govt. Boys HSS, Manapparai",15,Male,71.3,57.7,12.5,Yes,Low,1
+TR10445,"Govt. Girls HSS, Mela Chinthamani",17,Female,82.0,69.4,2.7,Yes,Low,0
+TR10446,"Govt. HSS, Srirangam",17,Male,66.5,65.9,2.2,No,High,0
+TR10447,"Govt. HSS, Lalgudi",17,Male,73.7,79.3,9.7,Yes,Low,0
+TR10448,"Govt. Girls HSS, Thuraiyur",15,Female,52.9,51.3,12.6,No,High,1
+TR10449,"Govt. Boys HSS, Manapparai",16,Male,94.4,89.8,2.0,Yes,Medium,0
+TR10450,"Govt. ADW HSS, Thuvakudi",14,Male,70.5,40.1,9.2,Yes,Medium,1
+TR10451,"Govt. Girls HSS, Thuraiyur",16,Female,79.3,56.2,7.8,Yes,Low,0
+TR10452,"Govt. Syed Murthuza HSS, Town Hall",15,Male,100.0,63.5,5.2,No,Medium,0
+TR10453,"Govt. HSS, Srirangam",14,Male,89.1,51.8,5.3,No,Medium,1
+TR10454,"Govt. Boys HSS, Manapparai",17,Female,80.4,42.7,8.4,Yes,Medium,0
+TR10455,"Govt. HSS, Lalgudi",17,Male,82.3,83.9,3.1,Yes,Low,1
+TR10456,"Govt. Girls HSS, Mela Chinthamani",15,Male,100.0,50.9,5.6,Yes,Medium,0
+TR10457,"Govt. HSS, Thottiyam",16,Female,77.1,43.1,11.5,Yes,Low,0
+TR10458,"Govt. Boys HSS, Manapparai",17,Male,65.8,71.0,14.2,Yes,Low,0
+TR10459,"Govt. Girls HSS, Thuraiyur",15,Female,89.2,72.9,7.4,No,High,0
+TR10460,"Govt. Girls HSS, Mela Chinthamani",14,Female,80.0,54.2,3.1,Yes,Low,1
+TR10461,"Govt. ADW HSS, Thuvakudi",16,Male,84.6,73.3,7.7,Yes,Medium,0
+TR10462,"Govt. Girls HSS, Mela Chinthamani",14,Male,69.9,52.4,3.4,Yes,Low,0
+TR10463,"Govt. Boys HSS, Manapparai",15,Female,72.9,33.8,9.2,Yes,Low,0
+TR10464,"Govt. Girls HSS, Mela Chinthamani",17,Male,97.7,76.4,4.2,Yes,Medium,0
+TR10465,"Govt. Boys HSS, Manapparai",15,Female,58.5,88.3,9.6,Yes,Medium,0
+TR10466,"Govt. Girls HSS, Mela Chinthamani",15,Male,100.0,51.3,1.6,Yes,Medium,0
+TR10467,"Govt. Boys HSS, Manapparai",14,Female,88.9,60.6,10.7,Yes,Low,1
+TR10468,"Govt. Girls HSS, Thuraiyur",15,Female,77.9,43.6,2.3,Yes,Low,0
+TR10469,"Govt. Girls HSS, Thuraiyur",15,Male,74.7,66.1,12.7,Yes,Low,0
+TR10470,"Govt. Boys HSS, Manapparai",15,Male,78.7,66.2,7.8,Yes,Low,0
+TR10471,"Govt. Girls HSS, Mela Chinthamani",14,Female,84.5,44.1,0.8,No,Medium,0
+TR10472,"Govt. Girls HSS, Thuraiyur",16,Male,86.7,46.6,2.2,Yes,Low,0
+TR10473,"Govt. ADW HSS, Thuvakudi",17,Female,68.0,84.4,12.9,Yes,Low,0
+TR10474,"Govt. HSS, Srirangam",15,Male,53.2,71.9,1.1,No,High,1
+TR10475,"Govt. Syed Murthuza HSS, Town Hall",14,Female,59.2,30.0,1.4,Yes,Low,1
+TR10476,"Govt. ADW HSS, Thuvakudi",15,Male,68.8,51.9,11.5,No,Low,1
+TR10477,"Govt. HSS, Thottiyam",16,Female,78.0,48.8,8.4,Yes,Low,1
+TR10478,"Govt. ADW HSS, Thuvakudi",15,Female,61.6,55.2,9.1,Yes,High,1
+TR10479,"Govt. Girls HSS, Mela Chinthamani",16,Male,78.7,50.9,3.1,Yes,High,0
+TR10480,"Govt. ADW HSS, Thuvakudi",16,Male,100.0,72.3,10.9,No,High,1
+TR10481,"Govt. ADW HSS, Thuvakudi",15,Female,89.3,76.2,11.5,Yes,Low,0
+TR10482,"Govt. Syed Murthuza HSS, Town Hall",14,Female,97.4,96.7,5.4,Yes,Medium,0
+TR10483,"Govt. ADW HSS, Thuvakudi",17,Male,81.2,86.1,3.7,No,Low,0
+TR10484,"Govt. Girls HSS, Thuraiyur",17,Female,58.7,62.9,14.2,Yes,Low,1
+TR10485,"Govt. Girls HSS, Thuraiyur",17,Male,76.4,76.4,6.6,Yes,Medium,0
+TR10486,"Govt. Girls HSS, Thuraiyur",14,Female,79.1,60.6,8.7,Yes,Low,1
+TR10487,"Govt. Girls HSS, Mela Chinthamani",15,Male,75.6,63.8,3.2,Yes,Low,0
+TR10488,"Govt. Girls HSS, Thuraiyur",14,Male,69.3,54.7,2.8,Yes,Low,1
+TR10489,"Govt. Syed Murthuza HSS, Town Hall",17,Female,69.4,55.2,3.7,No,High,0
+TR10490,"Govt. ADW HSS, Thuvakudi",14,Male,73.9,81.1,6.3,Yes,Low,1
+TR10491,"Govt. Boys HSS, Manapparai",17,Male,63.6,34.5,3.1,Yes,Low,1
+TR10492,"Govt. HSS, Srirangam",14,Male,66.6,42.8,3.8,Yes,Low,0
+TR10493,"Govt. HSS, Lalgudi",16,Male,62.5,41.6,9.3,No,Medium,0
+TR10494,"Govt. HSS, Thottiyam",16,Female,75.3,42.2,2.7,Yes,Low,1
+TR10495,"Govt. Girls HSS, Thuraiyur",15,Female,77.1,71.9,7.3,No,Low,0
+TR10496,"Govt. ADW HSS, Thuvakudi",14,Male,79.1,71.8,4.0,Yes,Low,0
+TR10497,"Govt. ADW HSS, Thuvakudi",15,Male,86.7,45.2,10.4,Yes,Medium,1
+TR10498,"Govt. HSS, Thottiyam",17,Female,70.4,66.3,12.7,Yes,Medium,1
+TR10499,"Govt. Syed Murthuza HSS, Town Hall",14,Female,96.5,88.1,3.2,Yes,Low,0
+TR10500,"Govt. Girls HSS, Thuraiyur",14,Male,71.8,74.1,13.3,Yes,Medium,1
+TR10501,"Govt. Girls HSS, Thuraiyur",16,Female,80.2,83.0,6.1,No,Medium,0
+TR10502,"Govt. HSS, Thottiyam",16,Female,85.4,70.2,5.8,No,Medium,0
+TR10503,"Govt. ADW HSS, Thuvakudi",15,Male,77.1,58.3,2.7,Yes,Medium,0
+TR10504,"Govt. ADW HSS, Thuvakudi",15,Male,69.2,30.6,10.3,Yes,Low,1
+TR10505,"Govt. HSS, Lalgudi",16,Male,48.2,63.1,13.4,Yes,Medium,1
+TR10506,"Govt. Boys HSS, Manapparai",16,Male,83.5,71.9,13.2,Yes,Low,1
+TR10507,"Govt. Girls HSS, Thuraiyur",17,Female,81.6,66.0,6.5,Yes,Low,0
+TR10508,"Govt. Boys HSS, Manapparai",15,Female,81.1,81.9,7.2,Yes,Low,0
+TR10509,"Govt. HSS, Lalgudi",17,Female,61.6,68.7,10.4,Yes,Low,1
+TR10510,"Govt. Girls HSS, Mela Chinthamani",15,Female,75.4,100.0,2.2,No,High,0
+TR10511,"Govt. Girls HSS, Mela Chinthamani",16,Male,100.0,73.2,1.2,Yes,Low,1
+TR10512,"Govt. HSS, Srirangam",14,Female,94.2,59.8,0.9,No,Medium,0
+TR10513,"Govt. Syed Murthuza HSS, Town Hall",14,Female,70.2,61.7,4.9,Yes,Low,0
+TR10514,"Govt. Girls HSS, Thuraiyur",15,Male,73.0,76.6,2.4,Yes,Low,0
+TR10515,"Govt. HSS, Srirangam",15,Male,85.8,46.6,5.2,Yes,Low,0
+TR10516,"Govt. HSS, Thottiyam",17,Female,86.4,51.5,2.9,No,High,0
+TR10517,"Govt. HSS, Srirangam",16,Female,69.5,28.6,2.6,No,High,1
+TR10518,"Govt. Girls HSS, Thuraiyur",15,Female,87.9,75.8,11.2,No,High,0
+TR10519,"Govt. Syed Murthuza HSS, Town Hall",17,Female,85.3,55.6,5.5,Yes,Low,0
+TR10520,"Govt. ADW HSS, Thuvakudi",14,Male,76.1,59.4,3.8,Yes,Low,1
+TR10521,"Govt. ADW HSS, Thuvakudi",16,Male,95.1,51.7,4.6,Yes,Low,0
+TR10522,"Govt. Girls HSS, Thuraiyur",17,Male,77.7,79.1,11.1,Yes,Low,1
+TR10523,"Govt. Girls HSS, Mela Chinthamani",15,Male,73.6,59.8,2.6,Yes,Medium,1
+TR10524,"Govt. HSS, Lalgudi",16,Female,85.4,87.1,3.5,Yes,Medium,0
+TR10525,"Govt. ADW HSS, Thuvakudi",16,Male,100.0,92.7,4.5,No,Low,1
+TR10526,"Govt. Syed Murthuza HSS, Town Hall",14,Female,91.4,84.6,4.2,No,High,0
+TR10527,"Govt. ADW HSS, Thuvakudi",16,Male,88.8,54.6,5.9,No,Medium,0
+TR10528,"Govt. Syed Murthuza HSS, Town Hall",17,Female,54.0,59.7,3.1,Yes,Medium,1
+TR10529,"Govt. Girls HSS, Mela Chinthamani",14,Male,69.2,48.7,0.8,Yes,Medium,1
+TR10530,"Govt. HSS, Thottiyam",14,Male,93.6,63.0,5.0,Yes,Medium,0
+TR10531,"Govt. Boys HSS, Manapparai",17,Female,68.2,82.3,11.6,Yes,Low,1
+TR10532,"Govt. HSS, Thottiyam",17,Male,100.0,76.0,9.8,Yes,Low,0
+TR10533,"Govt. ADW HSS, Thuvakudi",16,Female,86.3,40.5,5.0,No,Medium,0
+TR10534,"Govt. Girls HSS, Mela Chinthamani",17,Male,77.8,37.7,1.5,No,High,0
+TR10535,"Govt. Girls HSS, Mela Chinthamani",16,Female,73.8,73.7,4.9,No,High,0
+TR10536,"Govt. Boys HSS, Manapparai",14,Male,67.6,94.8,2.3,Yes,Low,0
+TR10537,"Govt. Boys HSS, Manapparai",16,Female,100.0,52.5,4.7,Yes,Low,0
+TR10538,"Govt. HSS, Lalgudi",15,Male,77.5,72.0,10.0,Yes,Medium,0
+TR10539,"Govt. HSS, Lalgudi",17,Female,92.0,82.3,2.0,No,Low,0
+TR10540,"Govt. HSS, Srirangam",15,Female,94.4,78.8,5.2,No,High,0
+TR10541,"Govt. Boys HSS, Manapparai",15,Male,63.1,62.2,13.7,Yes,Low,1
+TR10542,"Govt. Girls HSS, Thuraiyur",17,Female,69.2,49.5,9.6,Yes,Low,0
+TR10543,"Govt. HSS, Lalgudi",16,Male,88.1,78.5,9.0,Yes,Medium,0
+TR10544,"Govt. HSS, Thottiyam",14,Male,95.8,74.9,6.0,Yes,Low,0
+TR10545,"Govt. Syed Murthuza HSS, Town Hall",17,Male,77.9,69.2,3.8,Yes,Low,0
+TR10546,"Govt. Girls HSS, Mela Chinthamani",17,Male,74.6,62.1,4.5,Yes,Low,1
+TR10547,"Govt. HSS, Srirangam",14,Female,67.2,56.7,1.6,Yes,High,0
+TR10548,"Govt. Boys HSS, Manapparai",15,Male,69.1,72.5,12.5,Yes,Low,0
+TR10549,"Govt. HSS, Lalgudi",17,Female,73.6,86.5,6.4,Yes,High,0
+TR10550,"Govt. Girls HSS, Mela Chinthamani",17,Female,61.6,16.3,2.4,Yes,Low,1
+TR10551,"Govt. HSS, Srirangam",17,Female,94.5,74.0,1.6,No,Medium,0
+TR10552,"Govt. Girls HSS, Mela Chinthamani",14,Female,88.0,70.1,2.8,Yes,Low,0
+TR10553,"Govt. HSS, Srirangam",16,Male,81.9,55.8,3.7,Yes,Medium,0
+TR10554,"Govt. Girls HSS, Mela Chinthamani",16,Female,63.1,58.7,6.0,No,High,0
+TR10555,"Govt. Boys HSS, Manapparai",16,Female,72.7,74.5,11.9,Yes,Low,0
+TR10556,"Govt. Boys HSS, Manapparai",15,Male,83.2,60.4,6.1,Yes,Low,0
+TR10557,"Govt. HSS, Lalgudi",15,Female,89.8,54.6,3.0,No,Medium,0
+TR10558,"Govt. HSS, Srirangam",14,Female,73.3,75.7,1.4,Yes,Medium,0
+TR10559,"Govt. Girls HSS, Thuraiyur",17,Female,66.4,55.8,10.8,Yes,Low,1
+TR10560,"Govt. Girls HSS, Mela Chinthamani",14,Male,99.0,71.6,6.0,Yes,Medium,0
+TR10561,"Govt. HSS, Srirangam",17,Female,90.2,83.0,5.0,Yes,High,0
+TR10562,"Govt. HSS, Thottiyam",16,Male,88.4,68.4,14.7,Yes,Low,0
+TR10563,"Govt. Girls HSS, Thuraiyur",17,Male,66.3,67.9,11.9,No,High,1
+TR10564,"Govt. ADW HSS, Thuvakudi",15,Male,83.4,61.1,4.6,No,High,0
+TR10565,"Govt. Syed Murthuza HSS, Town Hall",14,Male,78.7,81.5,1.5,No,High,0
+TR10566,"Govt. Syed Murthuza HSS, Town Hall",16,Male,70.9,45.9,1.8,No,Low,1
+TR10567,"Govt. ADW HSS, Thuvakudi",16,Female,63.0,81.8,9.6,Yes,Medium,1
+TR10568,"Govt. Syed Murthuza HSS, Town Hall",16,Male,83.5,61.3,3.7,No,Low,1
+TR10569,"Govt. ADW HSS, Thuvakudi",15,Male,77.6,69.5,13.8,Yes,Medium,0
+TR10570,"Govt. HSS, Thottiyam",15,Female,65.6,55.1,8.2,No,Medium,1
+TR10571,"Govt. HSS, Srirangam",16,Male,90.0,87.2,5.8,Yes,Medium,0
+TR10572,"Govt. Girls HSS, Mela Chinthamani",15,Female,82.6,56.2,3.3,No,Medium,0
+TR10573,"Govt. Girls HSS, Mela Chinthamani",15,Female,79.0,68.7,4.4,Yes,High,0
+TR10574,"Govt. HSS, Lalgudi",15,Male,75.8,43.8,3.0,Yes,Low,1
+TR10575,"Govt. Girls HSS, Mela Chinthamani",14,Male,93.7,46.2,4.7,No,High,0
+TR10576,"Govt. Boys HSS, Manapparai",14,Male,72.8,51.9,12.2,No,Low,1
+TR10577,"Govt. Girls HSS, Thuraiyur",15,Male,86.2,69.8,5.6,No,Low,1
+TR10578,"Govt. ADW HSS, Thuvakudi",14,Male,100.0,71.4,6.7,Yes,Low,0
+TR10579,"Govt. Syed Murthuza HSS, Town Hall",14,Male,77.2,58.8,5.0,Yes,High,0
+TR10580,"Govt. Girls HSS, Thuraiyur",15,Female,71.1,58.3,11.7,Yes,Low,1
+TR10581,"Govt. ADW HSS, Thuvakudi",17,Female,77.8,40.5,6.8,Yes,Medium,0
+TR10582,"Govt. Girls HSS, Thuraiyur",17,Female,95.2,57.7,6.4,Yes,Low,1
+TR10583,"Govt. ADW HSS, Thuvakudi",16,Female,63.2,57.7,10.4,Yes,Low,0
+TR10584,"Govt. Girls HSS, Thuraiyur",14,Male,66.7,82.3,5.2,No,Low,0
+TR10585,"Govt. Syed Murthuza HSS, Town Hall",15,Female,77.7,75.2,5.8,No,High,0
+TR10586,"Govt. Syed Murthuza HSS, Town Hall",17,Female,76.3,56.7,1.4,Yes,Low,1
+TR10587,"Govt. Girls HSS, Mela Chinthamani",14,Female,72.8,41.6,1.6,No,Low,0
+TR10588,"Govt. Girls HSS, Mela Chinthamani",14,Female,79.0,28.6,2.7,Yes,Low,0
+TR10589,"Govt. ADW HSS, Thuvakudi",15,Female,69.0,37.2,12.9,Yes,Low,1
+TR10590,"Govt. Girls HSS, Mela Chinthamani",16,Male,91.5,65.5,0.9,Yes,Medium,0
+TR10591,"Govt. ADW HSS, Thuvakudi",14,Female,66.1,62.5,11.2,Yes,Low,0
+TR10592,"Govt. ADW HSS, Thuvakudi",17,Male,79.3,40.1,5.9,Yes,Medium,1
+TR10593,"Govt. Boys HSS, Manapparai",14,Female,75.6,62.5,6.1,Yes,Low,0
+TR10594,"Govt. ADW HSS, Thuvakudi",16,Female,93.7,100.0,7.8,Yes,Low,0
+TR10595,"Govt. HSS, Thottiyam",14,Male,60.9,58.0,8.2,Yes,Low,1
+TR10596,"Govt. Girls HSS, Mela Chinthamani",16,Female,79.6,67.1,0.6,Yes,Medium,0
+TR10597,"Govt. HSS, Lalgudi",16,Female,48.8,58.3,11.2,Yes,Low,1
+TR10598,"Govt. HSS, Srirangam",14,Male,77.7,75.2,3.2,Yes,Medium,0
+TR10599,"Govt. Girls HSS, Thuraiyur",15,Male,90.4,71.4,11.0,Yes,Medium,0
+TR10600,"Govt. ADW HSS, Thuvakudi",14,Male,63.5,72.8,7.7,Yes,Low,1
+TR10601,"Govt. Girls HSS, Thuraiyur",14,Male,91.7,78.6,7.0,No,High,0
+TR10602,"Govt. Syed Murthuza HSS, Town Hall",17,Male,97.5,71.0,5.2,Yes,Low,0
+TR10603,"Govt. ADW HSS, Thuvakudi",16,Male,90.3,90.1,12.9,No,High,1
+TR10604,"Govt. Girls HSS, Thuraiyur",17,Male,75.0,60.7,12.0,Yes,Medium,0
+TR10605,"Govt. Syed Murthuza HSS, Town Hall",15,Female,77.0,67.4,3.1,No,High,0
+TR10606,"Govt. Boys HSS, Manapparai",17,Male,87.0,84.2,14.8,No,Medium,0
+TR10607,"Govt. Girls HSS, Thuraiyur",16,Female,78.2,62.2,2.5,Yes,Low,0
+TR10608,"Govt. HSS, Lalgudi",15,Female,63.2,26.3,11.6,Yes,Low,1
+TR10609,"Govt. Boys HSS, Manapparai",16,Male,86.8,39.3,11.9,Yes,Low,1
+TR10610,"Govt. Girls HSS, Thuraiyur",15,Female,72.2,42.4,11.8,No,Medium,1
+TR10611,"Govt. Boys HSS, Manapparai",17,Female,83.8,83.3,9.4,Yes,Medium,0
+TR10612,"Govt. Girls HSS, Mela Chinthamani",14,Male,93.1,76.3,1.9,No,High,0
+TR10613,"Govt. Girls HSS, Mela Chinthamani",14,Male,96.8,78.2,5.2,No,High,0
+TR10614,"Govt. Girls HSS, Mela Chinthamani",15,Female,92.8,71.3,4.1,No,High,0
+TR10615,"Govt. Syed Murthuza HSS, Town Hall",16,Male,79.2,77.6,4.4,Yes,Low,0
+TR10616,"Govt. Girls HSS, Thuraiyur",15,Male,62.2,68.7,14.7,Yes,Low,1
+TR10617,"Govt. Syed Murthuza HSS, Town Hall",16,Female,96.0,58.6,2.2,Yes,Medium,0
+TR10618,"Govt. ADW HSS, Thuvakudi",16,Male,69.1,67.7,5.4,Yes,Medium,1
+TR10619,"Govt. HSS, Lalgudi",14,Female,85.7,88.2,4.4,Yes,Low,1
+TR10620,"Govt. Boys HSS, Manapparai",17,Male,75.2,59.0,11.5,Yes,Medium,0
+TR10621,"Govt. HSS, Srirangam",16,Male,72.4,63.7,2.0,Yes,Low,0
+TR10622,"Govt. Boys HSS, Manapparai",14,Male,67.2,69.4,4.4,Yes,Low,0
+TR10623,"Govt. Girls HSS, Mela Chinthamani",17,Female,76.2,79.1,4.0,Yes,Medium,0
+TR10624,"Govt. Girls HSS, Mela Chinthamani",16,Male,92.7,70.3,5.7,Yes,Low,0
+TR10625,"Govt. Girls HSS, Mela Chinthamani",14,Male,72.9,53.4,2.6,Yes,Medium,0
+TR10626,"Govt. ADW HSS, Thuvakudi",15,Female,78.2,52.9,4.3,Yes,Low,1
+TR10627,"Govt. Girls HSS, Mela Chinthamani",17,Male,94.1,64.5,1.2,No,High,0
+TR10628,"Govt. HSS, Srirangam",14,Male,62.5,29.1,1.6,Yes,Low,1
+TR10629,"Govt. ADW HSS, Thuvakudi",16,Male,81.6,68.9,5.7,Yes,Low,0
+TR10630,"Govt. Girls HSS, Mela Chinthamani",14,Female,80.0,89.8,3.2,Yes,Low,0
+TR10631,"Govt. ADW HSS, Thuvakudi",15,Male,59.8,68.8,12.6,Yes,Low,1
+TR10632,"Govt. Girls HSS, Mela Chinthamani",16,Male,80.9,62.0,5.5,Yes,Low,0
+TR10633,"Govt. HSS, Lalgudi",17,Female,51.3,72.3,8.6,No,Low,1
+TR10634,"Govt. Girls HSS, Thuraiyur",16,Female,79.6,53.4,10.2,Yes,Low,0
+TR10635,"Govt. Syed Murthuza HSS, Town Hall",16,Female,90.2,79.7,5.0,Yes,Medium,0
+TR10636,"Govt. Girls HSS, Mela Chinthamani",14,Female,81.4,61.9,4.6,Yes,Low,0
+TR10637,"Govt. Syed Murthuza HSS, Town Hall",15,Female,100.0,84.6,5.5,No,High,0
+TR10638,"Govt. Girls HSS, Mela Chinthamani",14,Male,67.1,13.5,1.7,Yes,Low,0
+TR10639,"Govt. HSS, Thottiyam",16,Female,91.9,60.6,3.3,Yes,Medium,0
+TR10640,"Govt. Girls HSS, Mela Chinthamani",14,Male,81.1,64.3,5.6,Yes,High,0
+TR10641,"Govt. ADW HSS, Thuvakudi",16,Female,83.6,79.1,14.6,Yes,Low,0
+TR10642,"Govt. ADW HSS, Thuvakudi",17,Male,79.2,59.4,7.4,Yes,Low,0
+TR10643,"Govt. Girls HSS, Mela Chinthamani",15,Male,61.9,36.9,1.8,Yes,Low,1
+TR10644,"Govt. Boys HSS, Manapparai",16,Male,88.7,56.1,7.3,No,High,0
+TR10645,"Govt. Syed Murthuza HSS, Town Hall",14,Male,94.7,86.7,5.7,No,Medium,0
+TR10646,"Govt. HSS, Thottiyam",15,Female,90.9,71.1,4.8,Yes,Medium,0
+TR10647,"Govt. Girls HSS, Thuraiyur",14,Male,56.5,53.8,10.4,No,Low,0
+TR10648,"Govt. Girls HSS, Thuraiyur",14,Male,95.3,81.3,6.4,No,High,0
+TR10649,"Govt. Girls HSS, Mela Chinthamani",15,Male,89.4,74.1,1.3,Yes,Medium,0
+TR10650,"Govt. ADW HSS, Thuvakudi",16,Female,79.4,67.3,11.9,Yes,Low,0
+TR10651,"Govt. HSS, Thottiyam",15,Female,62.0,64.8,9.1,Yes,Low,1
+TR10652,"Govt. Girls HSS, Mela Chinthamani",16,Female,77.9,68.3,3.9,No,High,0
+TR10653,"Govt. Girls HSS, Mela Chinthamani",14,Female,71.1,42.8,5.3,Yes,Medium,0
+TR10654,"Govt. Girls HSS, Thuraiyur",14,Female,45.4,41.6,9.6,Yes,Low,1
+TR10655,"Govt. HSS, Lalgudi",16,Female,45.8,42.8,8.1,Yes,Low,1
+TR10656,"Govt. HSS, Lalgudi",15,Male,100.0,93.7,13.9,No,High,1
+TR10657,"Govt. Boys HSS, Manapparai",16,Male,76.3,32.4,2.5,Yes,Low,1
+TR10658,"Govt. Girls HSS, Mela Chinthamani",16,Female,91.4,56.8,2.0,Yes,Low,0
+TR10659,"Govt. HSS, Srirangam",15,Male,78.1,58.7,2.4,Yes,Medium,0
+TR10660,"Govt. Boys HSS, Manapparai",16,Female,81.7,39.7,7.6,Yes,Low,1
+TR10661,"Govt. Girls HSS, Thuraiyur",15,Male,81.0,79.4,6.9,No,High,0
+TR10662,"Govt. HSS, Thottiyam",17,Female,68.9,46.4,11.5,Yes,Low,1
+TR10663,"Govt. Boys HSS, Manapparai",16,Male,81.2,69.3,4.0,Yes,Low,1
+TR10664,"Govt. Girls HSS, Mela Chinthamani",17,Male,86.3,85.9,4.0,Yes,Medium,0
+TR10665,"Govt. ADW HSS, Thuvakudi",14,Female,79.7,72.8,4.2,Yes,Low,0
+TR10666,"Govt. HSS, Srirangam",16,Male,92.8,59.6,4.5,No,Medium,1
+TR10667,"Govt. Girls HSS, Thuraiyur",14,Male,79.8,56.9,5.3,Yes,Low,0
+TR10668,"Govt. Girls HSS, Mela Chinthamani",15,Female,99.6,61.0,0.6,No,High,0
+TR10669,"Govt. Boys HSS, Manapparai",17,Female,100.0,89.9,12.4,Yes,Medium,0
+TR10670,"Govt. Girls HSS, Thuraiyur",16,Male,72.6,75.9,10.3,No,Low,0
+TR10671,"Govt. ADW HSS, Thuvakudi",15,Female,70.8,56.6,7.2,Yes,Low,0
+TR10672,"Govt. HSS, Lalgudi",14,Male,65.9,31.9,5.5,Yes,Low,1
+TR10673,"Govt. HSS, Lalgudi",15,Female,91.3,83.1,14.8,Yes,Medium,0
+TR10674,"Govt. Girls HSS, Thuraiyur",16,Female,49.9,29.6,14.6,Yes,Low,1
+TR10675,"Govt. ADW HSS, Thuvakudi",15,Male,84.8,77.2,11.8,Yes,Medium,1
+TR10676,"Govt. ADW HSS, Thuvakudi",16,Male,74.8,60.8,5.7,Yes,Low,0
+TR10677,"Govt. HSS, Thottiyam",15,Male,79.0,64.5,13.1,No,Low,0
+TR10678,"Govt. ADW HSS, Thuvakudi",16,Female,70.1,89.9,13.7,No,High,0
+TR10679,"Govt. Boys HSS, Manapparai",17,Male,87.6,55.0,12.7,Yes,Low,0
+TR10680,"Govt. HSS, Lalgudi",14,Female,59.1,70.1,9.0,Yes,Low,1
+TR10681,"Govt. Boys HSS, Manapparai",16,Female,92.4,56.1,7.8,Yes,Low,0
+TR10682,"Govt. HSS, Thottiyam",15,Female,98.2,72.2,9.8,No,Medium,0
+TR10683,"Govt. HSS, Lalgudi",14,Female,56.5,98.5,10.4,Yes,Low,1
+TR10684,"Govt. Boys HSS, Manapparai",17,Female,67.7,66.4,10.7,Yes,Low,1
+TR10685,"Govt. HSS, Lalgudi",15,Female,74.9,35.5,11.7,Yes,Low,1
+TR10686,"Govt. HSS, Lalgudi",17,Male,74.1,77.5,10.3,No,Medium,0
+TR10687,"Govt. Girls HSS, Thuraiyur",17,Male,91.0,71.1,2.5,No,Low,0
+TR10688,"Govt. HSS, Lalgudi",14,Male,100.0,85.5,4.7,No,Medium,0
+TR10689,"Govt. HSS, Thottiyam",16,Male,69.4,70.7,12.8,Yes,Medium,0
+TR10690,"Govt. ADW HSS, Thuvakudi",15,Male,88.7,77.2,4.3,No,Medium,0
+TR10691,"Govt. Girls HSS, Thuraiyur",15,Female,80.1,64.8,3.1,Yes,Low,0
+TR10692,"Govt. Girls HSS, Thuraiyur",17,Female,86.1,69.4,7.7,Yes,Low,1
+TR10693,"Govt. Boys HSS, Manapparai",14,Male,97.2,69.0,14.2,Yes,Low,1
+TR10694,"Govt. Girls HSS, Mela Chinthamani",17,Female,91.6,65.9,4.8,No,Medium,0
+TR10695,"Govt. Syed Murthuza HSS, Town Hall",15,Male,74.5,86.1,5.7,Yes,Medium,0
+TR10696,"Govt. HSS, Thottiyam",14,Female,90.7,68.4,3.0,No,Medium,0
+TR10697,"Govt. HSS, Thottiyam",16,Female,88.3,68.9,2.4,Yes,Low,1
+TR10698,"Govt. Boys HSS, Manapparai",17,Female,100.0,74.7,2.6,Yes,Low,0
+TR10699,"Govt. HSS, Srirangam",15,Male,82.0,78.1,2.0,No,Medium,0
+TR10700,"Govt. HSS, Srirangam",16,Male,81.8,43.8,1.9,No,High,0
+TR10701,"Govt. HSS, Srirangam",14,Male,100.0,67.8,1.1,Yes,Medium,0
+TR10702,"Govt. ADW HSS, Thuvakudi",16,Female,76.2,67.8,3.5,Yes,Low,0
+TR10703,"Govt. Girls HSS, Thuraiyur",14,Male,70.3,50.4,14.6,Yes,Low,1
+TR10704,"Govt. Girls HSS, Mela Chinthamani",17,Male,64.5,64.2,0.7,Yes,Medium,1
+TR10705,"Govt. Syed Murthuza HSS, Town Hall",17,Female,82.4,73.4,4.9,Yes,Medium,0
+TR10706,"Govt. ADW HSS, Thuvakudi",15,Male,79.6,68.9,10.2,No,Low,1
+TR10707,"Govt. HSS, Thottiyam",14,Male,87.8,80.9,9.2,No,High,0
+TR10708,"Govt. Girls HSS, Thuraiyur",15,Male,79.9,33.5,10.1,No,High,0
+TR10709,"Govt. ADW HSS, Thuvakudi",14,Male,81.1,77.5,8.8,Yes,Low,0
+TR10710,"Govt. Girls HSS, Thuraiyur",15,Male,67.2,83.5,5.7,Yes,Medium,0
+TR10711,"Govt. HSS, Lalgudi",14,Female,86.9,75.4,7.0,Yes,Low,0
+TR10712,"Govt. HSS, Srirangam",17,Female,85.1,83.7,3.3,No,Medium,0
+TR10713,"Govt. HSS, Lalgudi",15,Male,63.0,71.9,12.3,Yes,Low,1
+TR10714,"Govt. HSS, Thottiyam",16,Female,100.0,44.8,2.4,No,Medium,0
+TR10715,"Govt. HSS, Srirangam",15,Female,100.0,63.4,5.7,Yes,Low,1
+TR10716,"Govt. Boys HSS, Manapparai",15,Female,64.4,42.6,10.6,Yes,Low,1
+TR10717,"Govt. Syed Murthuza HSS, Town Hall",17,Female,89.2,96.7,1.4,No,High,0
+TR10718,"Govt. HSS, Srirangam",16,Male,100.0,61.7,5.6,Yes,High,0
+TR10719,"Govt. Girls HSS, Thuraiyur",16,Male,58.9,67.6,8.4,Yes,Medium,0
+TR10720,"Govt. Girls HSS, Thuraiyur",14,Female,62.2,27.5,7.6,Yes,Low,1
+TR10721,"Govt. Boys HSS, Manapparai",15,Male,100.0,93.8,5.9,Yes,Low,0
+TR10722,"Govt. HSS, Thottiyam",17,Male,82.6,46.4,14.1,Yes,Low,0
+TR10723,"Govt. HSS, Lalgudi",17,Female,86.7,76.1,9.2,Yes,Low,0
+TR10724,"Govt. HSS, Lalgudi",14,Female,87.3,59.8,7.2,Yes,Low,0
+TR10725,"Govt. HSS, Thottiyam",17,Female,92.7,62.3,11.6,Yes,Medium,0
+TR10726,"Govt. Girls HSS, Thuraiyur",16,Female,72.2,73.6,5.0,Yes,Low,0
+TR10727,"Govt. Syed Murthuza HSS, Town Hall",14,Female,76.1,50.7,4.4,No,High,0
+TR10728,"Govt. Girls HSS, Thuraiyur",17,Male,93.8,77.4,9.7,No,Medium,0
+TR10729,"Govt. Girls HSS, Thuraiyur",17,Female,80.9,68.8,4.9,No,High,0
+TR10730,"Govt. Girls HSS, Mela Chinthamani",14,Male,86.9,86.4,2.9,Yes,Low,0
+TR10731,"Govt. Syed Murthuza HSS, Town Hall",17,Male,93.0,44.3,6.0,Yes,Medium,1
+TR10732,"Govt. Girls HSS, Thuraiyur",17,Male,71.3,59.8,4.3,No,Low,1
+TR10733,"Govt. Girls HSS, Mela Chinthamani",14,Female,100.0,69.8,5.5,No,High,0
+TR10734,"Govt. HSS, Srirangam",17,Female,94.6,46.8,0.8,No,Medium,0
+TR10735,"Govt. Girls HSS, Thuraiyur",17,Female,64.0,63.1,11.5,No,Medium,1
+TR10736,"Govt. HSS, Lalgudi",15,Female,69.5,46.9,3.6,Yes,Low,1
+TR10737,"Govt. HSS, Lalgudi",16,Female,90.9,51.8,12.4,Yes,Medium,0
+TR10738,"Govt. Boys HSS, Manapparai",16,Male,77.6,53.8,10.7,Yes,Medium,0
+TR10739,"Govt. HSS, Srirangam",15,Female,92.9,63.6,5.9,No,High,0
+TR10740,"Govt. HSS, Srirangam",14,Male,90.6,67.5,2.1,No,High,0
+TR10741,"Govt. ADW HSS, Thuvakudi",14,Male,57.8,33.9,14.6,Yes,High,1
+TR10742,"Govt. Boys HSS, Manapparai",17,Female,69.4,63.2,7.6,Yes,Low,0
+TR10743,"Govt. ADW HSS, Thuvakudi",17,Male,85.7,68.8,2.9,No,High,0
+TR10744,"Govt. HSS, Lalgudi",14,Female,99.4,67.1,6.0,Yes,Low,0
+TR10745,"Govt. HSS, Thottiyam",15,Female,70.7,49.7,4.5,Yes,Medium,1
+TR10746,"Govt. ADW HSS, Thuvakudi",15,Female,84.3,85.6,2.1,Yes,High,0
+TR10747,"Govt. HSS, Srirangam",16,Female,100.0,53.1,3.2,No,High,0
+TR10748,"Govt. HSS, Srirangam",17,Male,95.2,63.0,4.7,Yes,Medium,1
+TR10749,"Govt. HSS, Thottiyam",16,Female,77.1,74.9,4.8,Yes,Low,0
+TR10750,"Govt. Girls HSS, Thuraiyur",15,Female,73.6,77.3,13.3,Yes,Low,1
+TR10751,"Govt. HSS, Thottiyam",17,Female,98.6,44.6,6.2,Yes,Low,0
+TR10752,"Govt. Girls HSS, Mela Chinthamani",15,Female,92.8,66.1,2.2,Yes,Medium,0
+TR10753,"Govt. HSS, Thottiyam",15,Male,62.9,49.2,8.2,Yes,Low,1
+TR10754,"Govt. HSS, Lalgudi",14,Male,77.4,79.2,6.9,Yes,Low,0
+TR10755,"Govt. Girls HSS, Thuraiyur",16,Male,88.5,87.4,4.6,Yes,Medium,0
+TR10756,"Govt. Girls HSS, Thuraiyur",15,Male,100.0,76.1,6.6,Yes,Low,0
+TR10757,"Govt. HSS, Lalgudi",16,Male,58.3,50.7,8.1,Yes,Low,0
+TR10758,"Govt. Girls HSS, Mela Chinthamani",16,Male,93.7,54.1,3.0,No,Medium,0
+TR10759,"Govt. HSS, Thottiyam",14,Male,56.2,43.1,8.9,Yes,Low,0
+TR10760,"Govt. Girls HSS, Thuraiyur",15,Female,69.2,64.7,11.2,Yes,Low,0
+TR10761,"Govt. HSS, Lalgudi",17,Male,85.2,51.8,8.4,No,Low,0
+TR10762,"Govt. Girls HSS, Mela Chinthamani",17,Female,92.2,47.9,4.0,No,Medium,0
+TR10763,"Govt. Girls HSS, Thuraiyur",14,Male,72.1,76.9,11.5,Yes,Low,1
+TR10764,"Govt. ADW HSS, Thuvakudi",16,Male,100.0,48.8,5.5,Yes,Low,1
+TR10765,"Govt. Girls HSS, Thuraiyur",17,Female,44.2,47.1,12.1,Yes,Low,1
+TR10766,"Govt. ADW HSS, Thuvakudi",16,Male,87.7,60.0,2.2,No,Low,1
+TR10767,"Govt. HSS, Thottiyam",17,Female,92.3,48.3,7.6,Yes,Low,1
+TR10768,"Govt. HSS, Srirangam",14,Female,71.7,43.3,4.7,Yes,Medium,1
+TR10769,"Govt. Boys HSS, Manapparai",17,Female,96.9,70.6,4.6,No,High,0
+TR10770,"Govt. Girls HSS, Mela Chinthamani",15,Female,88.8,59.5,5.8,Yes,Medium,0
+TR10771,"Govt. Girls HSS, Thuraiyur",14,Male,65.8,59.3,11.0,No,Low,0
+TR10772,"Govt. Girls HSS, Mela Chinthamani",15,Female,86.4,57.8,4.7,Yes,Low,0
+TR10773,"Govt. Girls HSS, Thuraiyur",17,Female,87.3,56.5,11.6,No,Medium,0
+TR10774,"Govt. Syed Murthuza HSS, Town Hall",14,Female,90.1,74.1,3.6,Yes,Low,0
+TR10775,"Govt. ADW HSS, Thuvakudi",14,Female,77.1,64.7,14.5,Yes,Medium,0
+TR10776,"Govt. HSS, Srirangam",14,Male,45.3,47.3,4.6,Yes,Low,1
+TR10777,"Govt. Boys HSS, Manapparai",17,Female,96.8,94.1,5.1,Yes,Low,1
+TR10778,"Govt. Girls HSS, Mela Chinthamani",14,Female,80.2,53.1,4.1,Yes,Medium,0
+TR10779,"Govt. Girls HSS, Mela Chinthamani",14,Male,62.3,75.4,3.3,Yes,Medium,0
+TR10780,"Govt. Girls HSS, Thuraiyur",16,Male,90.9,56.8,5.4,Yes,Low,1
+TR10781,"Govt. Syed Murthuza HSS, Town Hall",14,Male,83.9,85.8,1.5,Yes,Low,0
+TR10782,"Govt. Syed Murthuza HSS, Town Hall",16,Female,90.3,70.8,0.9,No,High,0
+TR10783,"Govt. HSS, Srirangam",17,Male,52.3,48.7,5.2,No,Low,1
+TR10784,"Govt. HSS, Srirangam",15,Male,69.6,67.4,5.4,Yes,Low,0
+TR10785,"Govt. Boys HSS, Manapparai",16,Male,81.9,72.7,13.2,Yes,Low,1
+TR10786,"Govt. Boys HSS, Manapparai",14,Female,69.1,75.8,14.8,No,High,1
+TR10787,"Govt. Girls HSS, Thuraiyur",15,Male,94.9,51.9,4.5,Yes,Low,0
+TR10788,"Govt. Girls HSS, Mela Chinthamani",17,Male,98.1,68.2,0.7,Yes,Low,0
+TR10789,"Govt. Syed Murthuza HSS, Town Hall",14,Female,97.4,67.9,2.1,No,High,0
+TR10790,"Govt. Syed Murthuza HSS, Town Hall",14,Female,88.2,67.8,3.7,No,High,0
+TR10791,"Govt. HSS, Lalgudi",14,Male,99.3,89.1,2.5,No,High,0
+TR10792,"Govt. Boys HSS, Manapparai",15,Male,60.8,59.3,12.0,Yes,Low,1
+TR10793,"Govt. Boys HSS, Manapparai",14,Female,67.3,69.1,11.1,Yes,Low,1
+TR10794,"Govt. Boys HSS, Manapparai",16,Female,72.4,43.8,9.2,Yes,Low,1
+TR10795,"Govt. ADW HSS, Thuvakudi",15,Male,92.4,68.6,7.9,Yes,Low,1
+TR10796,"Govt. HSS, Srirangam",17,Female,86.7,55.9,5.9,Yes,Low,0
+TR10797,"Govt. HSS, Srirangam",17,Male,94.3,100.0,5.2,Yes,Medium,0
+TR10798,"Govt. HSS, Thottiyam",16,Female,59.4,41.3,8.7,Yes,Low,1
+TR10799,"Govt. Girls HSS, Thuraiyur",14,Male,67.4,86.2,7.6,No,Low,1
+TR10800,"Govt. Syed Murthuza HSS, Town Hall",15,Female,96.6,100.0,0.6,Yes,Low,1
+TR10801,"Govt. Girls HSS, Mela Chinthamani",15,Male,87.1,40.0,1.9,Yes,Low,1
+TR10802,"Govt. HSS, Srirangam",16,Female,78.4,51.5,3.2,Yes,Low,0
+TR10803,"Govt. HSS, Srirangam",15,Male,53.5,38.4,2.2,Yes,Low,1
+TR10804,"Govt. Girls HSS, Mela Chinthamani",17,Male,89.1,79.2,1.3,Yes,Medium,0
+TR10805,"Govt. ADW HSS, Thuvakudi",17,Male,65.6,48.0,13.7,Yes,Low,1
+TR10806,"Govt. HSS, Srirangam",14,Female,90.6,79.6,4.6,No,High,0
+TR10807,"Govt. Girls HSS, Mela Chinthamani",14,Female,80.8,44.5,2.0,No,Medium,0
+TR10808,"Govt. Syed Murthuza HSS, Town Hall",15,Female,92.8,73.9,3.9,No,Low,0
+TR10809,"Govt. Syed Murthuza HSS, Town Hall",14,Male,89.1,68.5,0.7,No,High,0
+TR10810,"Govt. Girls HSS, Mela Chinthamani",14,Male,75.3,65.8,0.5,Yes,Low,0
+TR10811,"Govt. HSS, Thottiyam",14,Female,87.1,43.8,9.8,Yes,Medium,0
+TR10812,"Govt. Girls HSS, Mela Chinthamani",17,Female,83.6,75.0,3.8,No,Medium,0
+TR10813,"Govt. Boys HSS, Manapparai",15,Female,72.1,71.1,14.3,Yes,Low,0
+TR10814,"Govt. HSS, Lalgudi",14,Male,84.2,37.3,14.5,Yes,Medium,1
+TR10815,"Govt. Girls HSS, Mela Chinthamani",14,Female,93.4,92.1,3.6,Yes,Medium,0
+TR10816,"Govt. HSS, Lalgudi",15,Male,78.3,46.7,5.5,Yes,Low,1
+TR10817,"Govt. HSS, Thottiyam",15,Male,79.9,67.0,7.1,Yes,Low,1
+TR10818,"Govt. Boys HSS, Manapparai",14,Female,87.0,54.7,5.1,No,High,0
+TR10819,"Govt. HSS, Lalgudi",14,Male,80.0,74.0,4.5,Yes,Low,0
+TR10820,"Govt. HSS, Thottiyam",16,Male,73.7,73.5,5.8,Yes,Low,0
+TR10821,"Govt. HSS, Thottiyam",15,Male,75.1,87.3,11.7,Yes,Low,0
+TR10822,"Govt. HSS, Srirangam",14,Female,83.8,95.1,2.5,No,Medium,0
+TR10823,"Govt. Syed Murthuza HSS, Town Hall",14,Female,78.4,78.3,1.6,No,High,0
+TR10824,"Govt. HSS, Lalgudi",16,Male,82.0,70.5,13.9,No,Medium,0
+TR10825,"Govt. HSS, Thottiyam",14,Female,95.1,89.7,7.2,Yes,Low,0
+TR10826,"Govt. Syed Murthuza HSS, Town Hall",14,Female,95.9,56.2,4.2,Yes,Low,0
+TR10827,"Govt. HSS, Lalgudi",16,Male,72.7,59.7,8.4,Yes,Medium,0
+TR10828,"Govt. Girls HSS, Thuraiyur",16,Female,62.7,47.4,13.6,Yes,High,1
+TR10829,"Govt. Syed Murthuza HSS, Town Hall",14,Female,95.4,85.0,3.8,Yes,Low,0
+TR10830,"Govt. HSS, Lalgudi",16,Male,79.1,77.0,4.0,No,Medium,1
+TR10831,"Govt. HSS, Lalgudi",15,Female,57.4,68.6,13.3,Yes,Low,1
+TR10832,"Govt. HSS, Thottiyam",17,Female,75.2,60.4,14.1,Yes,Low,0
+TR10833,"Govt. ADW HSS, Thuvakudi",14,Female,62.4,69.2,12.0,Yes,Medium,1
+TR10834,"Govt. Syed Murthuza HSS, Town Hall",16,Male,99.4,72.7,5.4,Yes,Medium,0
+TR10835,"Govt. HSS, Lalgudi",14,Female,77.8,64.7,10.4,Yes,Low,0
+TR10836,"Govt. ADW HSS, Thuvakudi",16,Male,87.3,44.2,3.2,Yes,Low,0
+TR10837,"Govt. ADW HSS, Thuvakudi",15,Female,77.2,61.2,14.1,Yes,Low,0
+TR10838,"Govt. ADW HSS, Thuvakudi",17,Female,95.0,67.2,4.3,No,High,0
+TR10839,"Govt. HSS, Thottiyam",15,Female,100.0,69.8,9.8,Yes,Low,0
+TR10840,"Govt. Syed Murthuza HSS, Town Hall",17,Female,100.0,71.6,0.6,Yes,High,0
+TR10841,"Govt. Boys HSS, Manapparai",15,Male,89.0,58.1,13.5,Yes,Medium,0
+TR10842,"Govt. HSS, Srirangam",14,Male,90.2,85.1,5.9,No,Medium,0
+TR10843,"Govt. HSS, Lalgudi",17,Male,55.1,53.0,6.3,Yes,Low,1
+TR10844,"Govt. Girls HSS, Mela Chinthamani",15,Female,75.7,39.0,2.1,Yes,Medium,0
+TR10845,"Govt. ADW HSS, Thuvakudi",16,Male,94.2,60.5,4.9,Yes,Low,1
+TR10846,"Govt. HSS, Thottiyam",14,Male,86.6,68.6,10.7,Yes,Low,0
+TR10847,"Govt. Girls HSS, Mela Chinthamani",14,Male,67.3,29.6,1.8,Yes,Medium,1
+TR10848,"Govt. Girls HSS, Thuraiyur",16,Female,73.9,42.4,9.2,No,Medium,1
+TR10849,"Govt. Girls HSS, Thuraiyur",17,Female,51.9,74.8,13.4,Yes,Low,1
+TR10850,"Govt. Boys HSS, Manapparai",14,Female,95.8,80.0,5.1,Yes,Medium,1
+TR10851,"Govt. HSS, Lalgudi",17,Male,80.7,64.7,5.9,No,Medium,0
+TR10852,"Govt. HSS, Thottiyam",16,Male,54.4,73.8,10.6,Yes,Medium,1
+TR10853,"Govt. HSS, Srirangam",16,Male,79.5,99.1,0.5,Yes,High,0
+TR10854,"Govt. HSS, Srirangam",15,Female,85.3,54.0,2.6,No,Medium,0
+TR10855,"Govt. Girls HSS, Thuraiyur",16,Female,100.0,96.3,6.1,Yes,Low,0
+TR10856,"Govt. Boys HSS, Manapparai",16,Female,56.2,29.2,13.7,No,High,1
+TR10857,"Govt. Girls HSS, Thuraiyur",17,Male,63.9,54.2,14.9,Yes,Low,0
+TR10858,"Govt. Boys HSS, Manapparai",16,Male,81.4,88.5,7.6,No,Medium,1
+TR10859,"Govt. Girls HSS, Thuraiyur",17,Male,75.0,72.4,4.3,No,Low,0
+TR10860,"Govt. Girls HSS, Thuraiyur",17,Male,73.2,59.5,3.2,Yes,Medium,1
+TR10861,"Govt. Syed Murthuza HSS, Town Hall",14,Female,95.1,70.2,1.3,No,Medium,0
+TR10862,"Govt. Girls HSS, Thuraiyur",15,Male,82.8,88.3,11.0,No,Medium,1
+TR10863,"Govt. Boys HSS, Manapparai",16,Male,86.8,80.6,4.1,No,High,0
+TR10864,"Govt. Girls HSS, Thuraiyur",14,Male,47.7,45.9,11.8,Yes,Low,1
+TR10865,"Govt. Girls HSS, Thuraiyur",14,Female,90.0,64.8,5.0,Yes,Low,0
+TR10866,"Govt. HSS, Srirangam",16,Male,82.5,53.2,4.4,Yes,Medium,0
+TR10867,"Govt. Boys HSS, Manapparai",17,Male,64.3,54.9,10.3,Yes,Low,1
+TR10868,"Govt. Girls HSS, Mela Chinthamani",17,Male,66.1,91.9,1.6,Yes,Low,1
+TR10869,"Govt. HSS, Lalgudi",17,Male,80.3,58.5,12.5,Yes,Low,0
+TR10870,"Govt. Boys HSS, Manapparai",16,Female,84.2,57.3,5.5,Yes,Medium,0
+TR10871,"Govt. Girls HSS, Thuraiyur",16,Male,66.6,72.9,13.3,Yes,Low,1
+TR10872,"Govt. Boys HSS, Manapparai",17,Female,69.9,44.7,10.4,Yes,Low,1
+TR10873,"Govt. Girls HSS, Mela Chinthamani",16,Male,83.2,36.9,2.3,Yes,Medium,0
+TR10874,"Govt. HSS, Lalgudi",16,Male,89.1,70.4,5.7,Yes,Low,0
+TR10875,"Govt. Girls HSS, Mela Chinthamani",17,Male,90.5,100.0,4.3,No,Medium,0
+TR10876,"Govt. ADW HSS, Thuvakudi",17,Male,68.3,52.1,13.9,Yes,Low,1
+TR10877,"Govt. ADW HSS, Thuvakudi",17,Female,80.4,77.8,9.9,Yes,Low,0
+TR10878,"Govt. HSS, Thottiyam",15,Male,69.6,76.5,2.2,Yes,Low,0
+TR10879,"Govt. Girls HSS, Thuraiyur",14,Male,99.3,85.7,3.5,Yes,Medium,0
+TR10880,"Govt. HSS, Lalgudi",15,Male,90.4,84.2,12.3,Yes,Low,1
+TR10881,"Govt. HSS, Lalgudi",16,Female,82.0,73.4,6.9,Yes,High,0
+TR10882,"Govt. Syed Murthuza HSS, Town Hall",16,Male,83.8,57.8,4.2,Yes,Low,1
+TR10883,"Govt. Boys HSS, Manapparai",17,Male,72.0,26.1,14.5,Yes,Low,1
+TR10884,"Govt. Girls HSS, Thuraiyur",16,Male,71.5,69.2,3.4,No,High,0
+TR10885,"Govt. Syed Murthuza HSS, Town Hall",17,Male,65.6,46.3,4.5,Yes,Low,1
+TR10886,"Govt. HSS, Lalgudi",14,Female,71.5,66.2,6.3,Yes,Low,0
+TR10887,"Govt. HSS, Lalgudi",14,Female,57.4,63.6,9.5,Yes,Low,1
+TR10888,"Govt. HSS, Lalgudi",15,Female,87.5,72.5,7.7,No,High,0
+TR10889,"Govt. Girls HSS, Mela Chinthamani",17,Male,85.9,64.3,2.2,Yes,Low,1
+TR10890,"Govt. ADW HSS, Thuvakudi",16,Male,74.7,84.8,4.2,No,Low,1
+TR10891,"Govt. HSS, Thottiyam",17,Male,80.7,72.4,11.1,No,Medium,0
+TR10892,"Govt. HSS, Thottiyam",15,Male,81.7,67.4,7.9,Yes,Medium,0
+TR10893,"Govt. Boys HSS, Manapparai",15,Female,66.2,77.1,10.1,Yes,Low,1
+TR10894,"Govt. Girls HSS, Thuraiyur",16,Female,91.8,93.7,13.7,Yes,Low,1
+TR10895,"Govt. Girls HSS, Mela Chinthamani",15,Male,84.0,68.0,0.9,Yes,Medium,0
+TR10896,"Govt. Syed Murthuza HSS, Town Hall",14,Male,90.1,79.1,1.5,Yes,Low,0
+TR10897,"Govt. Girls HSS, Mela Chinthamani",14,Female,88.3,77.8,3.3,No,High,0
+TR10898,"Govt. HSS, Thottiyam",15,Female,60.6,56.6,4.7,Yes,Low,0
+TR10899,"Govt. ADW HSS, Thuvakudi",16,Female,68.0,35.7,7.4,Yes,Low,1
+TR10900,"Govt. Girls HSS, Thuraiyur",14,Male,73.6,46.0,4.2,Yes,Low,1
+TR10901,"Govt. HSS, Lalgudi",17,Female,81.4,76.0,13.7,Yes,Medium,0
+TR10902,"Govt. HSS, Lalgudi",15,Female,92.7,47.1,7.2,Yes,Low,1
+TR10903,"Govt. HSS, Thottiyam",16,Female,80.2,64.6,14.6,No,Medium,0
+TR10904,"Govt. Boys HSS, Manapparai",17,Male,66.4,73.4,12.8,Yes,Low,1
+TR10905,"Govt. Syed Murthuza HSS, Town Hall",17,Female,91.7,94.8,1.2,Yes,Low,0
+TR10906,"Govt. HSS, Srirangam",14,Female,90.8,94.2,3.0,Yes,Low,0
+TR10907,"Govt. ADW HSS, Thuvakudi",16,Female,100.0,82.4,9.5,Yes,Low,0
+TR10908,"Govt. Boys HSS, Manapparai",16,Female,84.2,66.5,10.7,Yes,Medium,1
+TR10909,"Govt. HSS, Srirangam",15,Female,91.6,82.3,3.0,No,High,0
+TR10910,"Govt. Girls HSS, Mela Chinthamani",15,Male,59.5,59.5,5.1,No,High,1
+TR10911,"Govt. Syed Murthuza HSS, Town Hall",16,Female,88.6,58.7,3.6,Yes,Low,0
+TR10912,"Govt. HSS, Thottiyam",17,Male,84.7,41.2,2.4,Yes,Medium,0
+TR10913,"Govt. Girls HSS, Thuraiyur",16,Female,75.9,48.3,7.4,Yes,Low,1
+TR10914,"Govt. Boys HSS, Manapparai",14,Female,78.5,59.7,14.8,Yes,Low,0
+TR10915,"Govt. HSS, Thottiyam",17,Male,81.6,69.3,10.4,No,Low,0
+TR10916,"Govt. Syed Murthuza HSS, Town Hall",15,Male,95.9,49.5,4.0,Yes,High,0
+TR10917,"Govt. Girls HSS, Mela Chinthamani",14,Male,94.1,86.1,5.8,Yes,Low,1
+TR10918,"Govt. HSS, Lalgudi",14,Female,67.1,69.1,14.1,Yes,Low,1
+TR10919,"Govt. Syed Murthuza HSS, Town Hall",14,Male,57.9,65.6,2.8,Yes,Low,1
+TR10920,"Govt. HSS, Lalgudi",16,Female,81.8,49.3,7.9,Yes,Medium,0
+TR10921,"Govt. HSS, Lalgudi",16,Female,78.5,58.0,7.5,Yes,Low,0
+TR10922,"Govt. HSS, Srirangam",14,Male,67.7,33.4,3.9,Yes,High,1
+TR10923,"Govt. Boys HSS, Manapparai",17,Male,80.0,80.5,8.1,Yes,Medium,0
+TR10924,"Govt. Girls HSS, Thuraiyur",17,Female,75.6,68.4,12.6,No,Medium,0
+TR10925,"Govt. HSS, Srirangam",16,Male,81.9,78.1,5.1,Yes,Low,0
+TR10926,"Govt. Girls HSS, Thuraiyur",14,Female,71.1,69.6,8.3,Yes,Low,1
+TR10927,"Govt. Girls HSS, Mela Chinthamani",14,Female,73.9,60.6,4.2,Yes,Low,0
+TR10928,"Govt. Syed Murthuza HSS, Town Hall",17,Female,93.0,80.8,0.6,Yes,High,0
+TR10929,"Govt. Boys HSS, Manapparai",17,Female,81.6,33.9,13.8,Yes,Medium,1
+TR10930,"Govt. ADW HSS, Thuvakudi",16,Female,76.6,79.0,8.5,No,Medium,0
+TR10931,"Govt. Girls HSS, Mela Chinthamani",17,Male,87.5,65.0,2.8,No,High,0
+TR10932,"Govt. HSS, Srirangam",15,Male,88.3,86.3,3.3,Yes,Medium,0
+TR10933,"Govt. Girls HSS, Mela Chinthamani",16,Female,90.9,69.1,4.3,Yes,Medium,0
+TR10934,"Govt. ADW HSS, Thuvakudi",17,Male,56.5,30.6,14.3,Yes,Low,1
+TR10935,"Govt. Syed Murthuza HSS, Town Hall",15,Female,53.1,42.3,2.9,Yes,Low,1
+TR10936,"Govt. HSS, Srirangam",17,Female,82.3,79.0,1.1,Yes,Medium,0
+TR10937,"Govt. ADW HSS, Thuvakudi",16,Male,79.5,51.7,8.5,Yes,Low,1
+TR10938,"Govt. Boys HSS, Manapparai",16,Female,100.0,74.9,4.9,Yes,Low,0
+TR10939,"Govt. HSS, Lalgudi",14,Male,72.1,35.2,4.3,Yes,Medium,1
+TR10940,"Govt. HSS, Lalgudi",16,Female,58.5,19.2,8.8,Yes,Low,1
+TR10941,"Govt. Syed Murthuza HSS, Town Hall",15,Female,67.3,60.9,3.3,Yes,Medium,0
+TR10942,"Govt. HSS, Srirangam",15,Female,90.3,66.2,5.1,No,Medium,0
+TR10943,"Govt. HSS, Srirangam",14,Female,96.4,64.2,5.3,Yes,Medium,0
+TR10944,"Govt. HSS, Lalgudi",16,Female,70.1,32.9,12.5,No,Low,1
+TR10945,"Govt. Girls HSS, Thuraiyur",17,Male,78.3,79.3,7.4,Yes,Low,1
+TR10946,"Govt. ADW HSS, Thuvakudi",14,Male,84.2,57.3,14.1,No,Medium,0
+TR10947,"Govt. Boys HSS, Manapparai",17,Male,92.7,75.5,4.7,Yes,Low,0
+TR10948,"Govt. Girls HSS, Mela Chinthamani",16,Female,90.7,71.6,0.9,Yes,Low,1
+TR10949,"Govt. HSS, Thottiyam",16,Female,99.5,64.5,3.6,No,High,0
+TR10950,"Govt. HSS, Srirangam",17,Female,84.0,66.0,1.4,Yes,Medium,0
+TR10951,"Govt. Girls HSS, Mela Chinthamani",17,Female,84.0,50.8,2.9,Yes,Medium,0
+TR10952,"Govt. ADW HSS, Thuvakudi",17,Female,70.0,74.4,6.4,Yes,Low,1
+TR10953,"Govt. HSS, Thottiyam",14,Male,66.9,77.9,7.2,Yes,Medium,0
+TR10954,"Govt. HSS, Srirangam",16,Female,71.0,66.8,3.0,Yes,Low,0
+TR10955,"Govt. HSS, Thottiyam",14,Male,64.2,67.5,6.5,Yes,Low,1
+TR10956,"Govt. Girls HSS, Thuraiyur",14,Male,83.4,39.9,12.4,Yes,Medium,0
+TR10957,"Govt. Boys HSS, Manapparai",14,Female,82.2,50.1,2.6,No,High,0
+TR10958,"Govt. ADW HSS, Thuvakudi",16,Female,85.6,76.0,3.4,Yes,Low,0
+TR10959,"Govt. HSS, Thottiyam",16,Female,81.7,71.7,10.4,No,Low,1
+TR10960,"Govt. ADW HSS, Thuvakudi",15,Male,89.9,63.6,4.0,No,Medium,0
+TR10961,"Govt. HSS, Thottiyam",15,Female,82.2,77.6,11.1,Yes,Low,0
+TR10962,"Govt. HSS, Thottiyam",17,Male,72.5,71.7,9.8,Yes,Low,0
+TR10963,"Govt. HSS, Srirangam",17,Female,79.4,77.8,3.8,No,Medium,0
+TR10964,"Govt. Girls HSS, Mela Chinthamani",16,Female,82.0,69.5,0.7,Yes,High,0
+TR10965,"Govt. HSS, Srirangam",17,Male,89.0,74.2,0.7,No,Medium,0
+TR10966,"Govt. Boys HSS, Manapparai",14,Male,73.5,66.4,6.6,Yes,Low,0
+TR10967,"Govt. HSS, Thottiyam",14,Female,75.5,77.8,7.1,Yes,Low,0
+TR10968,"Govt. HSS, Thottiyam",14,Male,64.5,63.8,4.8,No,Medium,0
+TR10969,"Govt. Boys HSS, Manapparai",14,Male,80.7,81.1,6.2,No,Medium,0
+TR10970,"Govt. Girls HSS, Thuraiyur",16,Male,78.7,85.3,10.5,No,High,0
+TR10971,"Govt. HSS, Srirangam",14,Male,64.5,28.3,2.0,Yes,Low,1
+TR10972,"Govt. Girls HSS, Thuraiyur",17,Female,100.0,61.8,5.4,No,Medium,0
+TR10973,"Govt. HSS, Thottiyam",15,Male,61.0,50.9,9.6,Yes,Low,1
+TR10974,"Govt. HSS, Srirangam",14,Male,89.9,53.6,4.8,Yes,Low,0
+TR10975,"Govt. Syed Murthuza HSS, Town Hall",17,Male,98.7,63.9,3.2,Yes,Medium,0
+TR10976,"Govt. HSS, Lalgudi",15,Male,89.2,52.4,12.0,Yes,Medium,0
+TR10977,"Govt. ADW HSS, Thuvakudi",15,Male,82.4,85.9,7.0,Yes,Low,0
+TR10978,"Govt. Syed Murthuza HSS, Town Hall",14,Female,91.3,91.9,3.4,Yes,Low,0
+TR10979,"Govt. Syed Murthuza HSS, Town Hall",16,Female,64.4,77.2,2.7,No,Medium,0
+TR10980,"Govt. Girls HSS, Mela Chinthamani",15,Female,81.5,69.7,6.0,Yes,Low,0
+TR10981,"Govt. HSS, Thottiyam",17,Male,59.8,55.4,7.1,Yes,Low,1
+TR10982,"Govt. Syed Murthuza HSS, Town Hall",16,Female,96.8,80.4,2.0,Yes,Medium,0
+TR10983,"Govt. Syed Murthuza HSS, Town Hall",14,Male,100.0,63.3,2.4,Yes,Medium,0
+TR10984,"Govt. HSS, Lalgudi",15,Male,83.7,70.8,12.4,Yes,Low,0
+TR10985,"Govt. HSS, Thottiyam",16,Female,67.7,76.7,6.9,Yes,Low,1
+TR10986,"Govt. Girls HSS, Mela Chinthamani",17,Male,95.9,57.4,4.9,Yes,Medium,0
+TR10987,"Govt. ADW HSS, Thuvakudi",17,Female,85.6,99.1,9.8,No,High,0
+TR10988,"Govt. Syed Murthuza HSS, Town Hall",15,Male,100.0,80.3,4.5,No,Medium,0
+TR10989,"Govt. ADW HSS, Thuvakudi",15,Male,89.9,50.6,6.2,Yes,Low,0
+TR10990,"Govt. Girls HSS, Mela Chinthamani",14,Female,77.8,72.1,4.0,Yes,Medium,0
+TR10991,"Govt. HSS, Srirangam",16,Male,90.7,82.5,5.6,No,Medium,0
+TR10992,"Govt. ADW HSS, Thuvakudi",15,Female,54.7,59.6,4.8,Yes,Low,1
+TR10993,"Govt. HSS, Thottiyam",17,Female,72.5,71.7,3.0,Yes,Low,0
+TR10994,"Govt. HSS, Thottiyam",16,Male,74.4,92.0,4.5,Yes,Low,0
+TR10995,"Govt. Girls HSS, Mela Chinthamani",17,Male,95.2,73.9,5.1,Yes,Low,0
+TR10996,"Govt. Girls HSS, Thuraiyur",16,Male,71.3,55.8,3.6,Yes,Medium,0
+TR10997,"Govt. Boys HSS, Manapparai",14,Female,74.5,75.4,14.2,Yes,Low,0
+TR10998,"Govt. HSS, Lalgudi",17,Female,69.7,79.2,8.9,Yes,Low,1
+TR10999,"Govt. ADW HSS, Thuvakudi",14,Male,75.0,87.8,8.2,No,Low,0
+TR11000,"Govt. Boys HSS, Manapparai",17,Male,66.3,58.8,6.4,Yes,Low,1
+TR11001,"Govt. HSS, Lalgudi",14,Female,61.4,43.3,6.0,Yes,Low,0
+TR11002,"Govt. ADW HSS, Thuvakudi",15,Female,94.9,61.3,6.6,No,High,0
+TR11003,"Govt. Syed Murthuza HSS, Town Hall",17,Male,71.3,45.5,2.1,Yes,Low,0
+TR11004,"Govt. Girls HSS, Thuraiyur",17,Male,69.0,72.5,3.0,No,Medium,0
+TR11005,"Govt. HSS, Thottiyam",15,Male,77.6,43.2,11.5,No,Medium,0
+TR11006,"Govt. Boys HSS, Manapparai",16,Female,71.2,60.9,9.5,Yes,Low,1
+TR11007,"Govt. Syed Murthuza HSS, Town Hall",16,Male,86.0,61.8,5.2,No,Medium,0
+TR11008,"Govt. Syed Murthuza HSS, Town Hall",16,Male,90.7,72.2,2.0,Yes,Low,0
+TR11009,"Govt. HSS, Thottiyam",16,Male,100.0,57.1,11.4,Yes,Low,1
+TR11010,"Govt. Syed Murthuza HSS, Town Hall",17,Female,66.0,35.3,5.1,No,Low,1
+TR11011,"Govt. HSS, Lalgudi",14,Male,87.8,98.6,10.2,No,High,0
+TR11012,"Govt. Syed Murthuza HSS, Town Hall",14,Female,75.8,74.4,2.6,Yes,Low,0
+TR11013,"Govt. HSS, Thottiyam",16,Male,59.8,50.2,4.6,Yes,Low,0
+TR11014,"Govt. Syed Murthuza HSS, Town Hall",15,Male,91.5,78.7,1.1,No,Medium,0
+TR11015,"Govt. Girls HSS, Thuraiyur",17,Female,68.3,71.4,2.7,Yes,Medium,0
+TR11016,"Govt. Girls HSS, Mela Chinthamani",14,Female,89.6,92.2,0.7,No,Low,0
+TR11017,"Govt. HSS, Lalgudi",14,Female,84.5,67.0,15.0,Yes,Low,0
+TR11018,"Govt. HSS, Thottiyam",16,Female,81.6,57.3,4.3,Yes,Medium,0
+TR11019,"Govt. Boys HSS, Manapparai",14,Female,64.9,59.8,11.8,Yes,Low,1
+TR11020,"Govt. Boys HSS, Manapparai",15,Male,91.7,100.0,2.1,Yes,Low,0
+TR11021,"Govt. ADW HSS, Thuvakudi",14,Male,77.9,50.3,5.8,Yes,Low,1
+TR11022,"Govt. HSS, Thottiyam",17,Female,100.0,100.0,7.0,Yes,Medium,0
+TR11023,"Govt. HSS, Thottiyam",16,Female,74.5,67.8,13.2,Yes,Low,1
+TR11024,"Govt. Girls HSS, Mela Chinthamani",15,Male,95.5,58.0,3.0,Yes,Medium,0
+TR11025,"Govt. HSS, Thottiyam",15,Male,88.8,61.0,11.0,Yes,Medium,1
+TR11026,"Govt. HSS, Thottiyam",17,Female,86.6,25.9,2.1,Yes,Medium,0
+TR11027,"Govt. HSS, Lalgudi",15,Female,83.3,75.0,10.4,Yes,Low,1
+TR11028,"Govt. HSS, Lalgudi",16,Female,69.1,61.5,14.4,No,High,1
+TR11029,"Govt. HSS, Srirangam",15,Male,78.4,79.0,4.5,Yes,Medium,0
+TR11030,"Govt. ADW HSS, Thuvakudi",15,Male,74.4,46.3,6.7,No,Low,1
+TR11031,"Govt. Syed Murthuza HSS, Town Hall",16,Male,78.2,45.3,4.0,Yes,Medium,0
+TR11032,"Govt. Girls HSS, Thuraiyur",17,Female,64.4,24.1,4.1,Yes,Low,1
+TR11033,"Govt. Boys HSS, Manapparai",15,Male,87.2,79.7,12.7,Yes,Low,0
+TR11034,"Govt. HSS, Thottiyam",14,Male,84.7,63.8,5.2,No,Medium,0
+TR11035,"Govt. Syed Murthuza HSS, Town Hall",16,Male,94.7,91.1,0.8,Yes,Low,0
+TR11036,"Govt. Girls HSS, Mela Chinthamani",16,Female,76.5,61.3,5.7,Yes,Medium,0
+TR11037,"Govt. HSS, Lalgudi",15,Female,93.6,60.8,3.7,Yes,Medium,0
+TR11038,"Govt. Boys HSS, Manapparai",15,Female,77.0,74.0,4.4,No,High,0
+TR11039,"Govt. HSS, Srirangam",16,Female,83.1,72.1,1.6,No,Medium,0
+TR11040,"Govt. Syed Murthuza HSS, Town Hall",15,Male,78.3,75.8,4.4,Yes,Low,0
+TR11041,"Govt. HSS, Lalgudi",16,Female,58.6,52.4,6.3,Yes,Low,1
+TR11042,"Govt. HSS, Lalgudi",15,Male,100.0,81.4,5.8,No,High,0
+TR11043,"Govt. Girls HSS, Mela Chinthamani",17,Male,91.7,100.0,2.6,No,Medium,0
+TR11044,"Govt. Girls HSS, Thuraiyur",14,Female,69.5,70.0,14.4,Yes,Low,1
+TR11045,"Govt. HSS, Srirangam",16,Male,83.3,81.1,0.7,Yes,Low,0
+TR11046,"Govt. HSS, Lalgudi",16,Male,72.5,44.0,10.4,Yes,Low,1
+TR11047,"Govt. HSS, Lalgudi",14,Female,100.0,48.5,6.1,Yes,Medium,0
+TR11048,"Govt. ADW HSS, Thuvakudi",14,Female,93.2,60.5,5.6,Yes,Low,0
+TR11049,"Govt. ADW HSS, Thuvakudi",16,Male,75.7,76.2,12.5,Yes,Medium,0
+TR11050,"Govt. Boys HSS, Manapparai",17,Female,72.5,54.1,14.2,Yes,Medium,1
+TR11051,"Govt. Girls HSS, Mela Chinthamani",14,Female,100.0,89.1,1.7,Yes,Low,0
+TR11052,"Govt. Girls HSS, Mela Chinthamani",17,Male,100.0,97.9,1.9,Yes,Low,0
+TR11053,"Govt. Girls HSS, Thuraiyur",17,Female,64.0,72.5,12.2,No,Medium,1
+TR11054,"Govt. HSS, Srirangam",17,Female,100.0,57.4,3.3,No,High,0
+TR11055,"Govt. Girls HSS, Mela Chinthamani",17,Female,87.3,55.1,3.2,Yes,Medium,0
+TR11056,"Govt. HSS, Thottiyam",14,Male,87.1,81.3,14.2,Yes,Low,1
+TR11057,"Govt. HSS, Lalgudi",17,Male,79.1,60.1,4.3,Yes,Medium,0
+TR11058,"Govt. Girls HSS, Thuraiyur",15,Female,79.0,56.4,5.3,Yes,Low,1
+TR11059,"Govt. Syed Murthuza HSS, Town Hall",14,Male,100.0,76.5,1.9,Yes,Medium,0
+TR11060,"Govt. Syed Murthuza HSS, Town Hall",17,Male,57.2,48.7,2.3,Yes,Low,1
+TR11061,"Govt. HSS, Lalgudi",17,Female,64.3,69.3,8.9,Yes,Low,0
+TR11062,"Govt. Girls HSS, Thuraiyur",16,Female,95.8,86.1,2.3,Yes,Low,0
+TR11063,"Govt. HSS, Lalgudi",17,Male,85.5,53.1,8.2,Yes,Low,0
+TR11064,"Govt. Syed Murthuza HSS, Town Hall",14,Female,73.0,79.4,5.5,Yes,Low,0
+TR11065,"Govt. Girls HSS, Thuraiyur",17,Female,100.0,76.6,7.3,Yes,Medium,0
+TR11066,"Govt. Boys HSS, Manapparai",15,Male,76.4,79.7,11.6,No,Medium,0
+TR11067,"Govt. Syed Murthuza HSS, Town Hall",14,Female,79.7,56.6,5.6,No,High,0
+TR11068,"Govt. ADW HSS, Thuvakudi",15,Female,97.0,67.3,4.2,Yes,Low,0
+TR11069,"Govt. Boys HSS, Manapparai",16,Female,91.3,72.4,14.2,Yes,Low,1
+TR11070,"Govt. Girls HSS, Thuraiyur",17,Male,94.4,82.1,4.6,No,High,0
+TR11071,"Govt. Syed Murthuza HSS, Town Hall",14,Male,85.4,80.0,0.6,Yes,Low,0
+TR11072,"Govt. Girls HSS, Mela Chinthamani",14,Female,82.8,90.8,4.0,Yes,Medium,0
+TR11073,"Govt. HSS, Srirangam",16,Male,71.8,84.8,2.9,Yes,Low,1
+TR11074,"Govt. ADW HSS, Thuvakudi",17,Female,84.8,40.4,10.4,No,Medium,0
+TR11075,"Govt. Syed Murthuza HSS, Town Hall",14,Female,91.1,51.6,5.3,No,Medium,0
+TR11076,"Govt. HSS, Lalgudi",17,Female,72.7,73.0,13.9,Yes,Low,1
+TR11077,"Govt. ADW HSS, Thuvakudi",15,Female,70.2,83.0,11.8,Yes,Medium,1
+TR11078,"Govt. Girls HSS, Mela Chinthamani",17,Female,78.4,50.6,2.5,Yes,Medium,0
+TR11079,"Govt. Girls HSS, Thuraiyur",16,Male,57.4,32.5,7.8,Yes,Low,1
+TR11080,"Govt. HSS, Srirangam",15,Male,100.0,71.4,5.7,Yes,Medium,0
+TR11081,"Govt. Syed Murthuza HSS, Town Hall",15,Male,77.2,43.5,5.0,Yes,Low,0
+TR11082,"Govt. HSS, Srirangam",15,Male,89.9,67.4,5.5,No,Medium,0
+TR11083,"Govt. Boys HSS, Manapparai",17,Male,70.2,54.6,14.1,Yes,Low,1
+TR11084,"Govt. Girls HSS, Mela Chinthamani",16,Female,92.1,46.5,5.6,Yes,Medium,0
+TR11085,"Govt. ADW HSS, Thuvakudi",17,Female,66.9,53.7,13.6,Yes,Medium,0
+TR11086,"Govt. HSS, Thottiyam",15,Male,65.2,91.7,14.9,Yes,Low,1
+TR11087,"Govt. ADW HSS, Thuvakudi",17,Male,61.6,66.2,12.5,No,Low,1
+TR11088,"Govt. HSS, Lalgudi",15,Female,69.8,65.3,12.7,No,High,1
+TR11089,"Govt. HSS, Thottiyam",15,Female,82.0,44.8,11.8,Yes,Low,0
+TR11090,"Govt. Girls HSS, Thuraiyur",16,Female,87.6,55.2,10.2,Yes,Low,1
+TR11091,"Govt. Syed Murthuza HSS, Town Hall",15,Female,97.4,67.7,4.7,Yes,Low,0
+TR11092,"Govt. Boys HSS, Manapparai",17,Male,82.9,40.5,7.4,Yes,Low,0
+TR11093,"Govt. Boys HSS, Manapparai",15,Female,100.0,61.1,4.9,Yes,Low,0
+TR11094,"Govt. ADW HSS, Thuvakudi",15,Male,99.2,86.7,2.3,Yes,Medium,1
+TR11095,"Govt. Girls HSS, Thuraiyur",14,Female,93.5,80.9,8.4,No,Medium,0
+TR11096,"Govt. HSS, Srirangam",17,Female,82.8,60.3,3.9,No,High,0
+TR11097,"Govt. HSS, Lalgudi",14,Female,74.1,57.4,12.1,Yes,Medium,0
+TR11098,"Govt. Girls HSS, Thuraiyur",14,Female,63.1,36.4,8.4,Yes,Low,1
+TR11099,"Govt. HSS, Lalgudi",16,Female,69.7,56.6,8.2,No,Low,0
+TR11100,"Govt. HSS, Thottiyam",17,Female,49.0,37.0,8.0,Yes,Low,1
+TR11101,"Govt. ADW HSS, Thuvakudi",17,Female,90.5,47.0,11.5,Yes,Medium,0
+TR11102,"Govt. HSS, Srirangam",16,Male,100.0,78.3,1.0,Yes,Low,0
+TR11103,"Govt. HSS, Lalgudi",14,Male,69.8,51.9,4.6,Yes,Low,0
+TR11104,"Govt. HSS, Lalgudi",17,Male,86.8,17.0,11.4,No,Medium,0
+TR11105,"Govt. Boys HSS, Manapparai",14,Female,87.4,55.5,12.2,Yes,Medium,0
+TR11106,"Govt. ADW HSS, Thuvakudi",14,Female,100.0,70.2,13.4,No,Medium,0
+TR11107,"Govt. HSS, Lalgudi",14,Female,93.5,93.3,13.2,Yes,Low,1
+TR11108,"Govt. Syed Murthuza HSS, Town Hall",14,Male,94.8,59.0,2.5,Yes,Low,0
+TR11109,"Govt. ADW HSS, Thuvakudi",14,Male,85.4,66.1,2.3,Yes,Medium,0
+TR11110,"Govt. Girls HSS, Mela Chinthamani",16,Female,68.9,43.2,5.4,Yes,Low,0
+TR11111,"Govt. HSS, Srirangam",16,Female,81.5,33.2,3.1,Yes,Low,0
+TR11112,"Govt. HSS, Lalgudi",15,Male,73.5,53.7,8.5,Yes,Low,0
+TR11113,"Govt. Girls HSS, Thuraiyur",14,Female,87.8,55.6,12.8,Yes,Low,0
+TR11114,"Govt. Boys HSS, Manapparai",16,Male,89.9,62.6,10.5,Yes,Medium,1
+TR11115,"Govt. Boys HSS, Manapparai",16,Male,94.7,79.4,13.8,Yes,Medium,0
+TR11116,"Govt. Girls HSS, Thuraiyur",14,Female,74.7,43.9,7.4,No,Low,0
+TR11117,"Govt. HSS, Lalgudi",16,Male,88.0,59.5,4.5,Yes,Low,0
+TR11118,"Govt. HSS, Thottiyam",14,Male,55.7,35.0,9.2,Yes,Low,1
+TR11119,"Govt. Girls HSS, Mela Chinthamani",15,Male,96.3,65.5,1.3,No,Medium,0
+TR11120,"Govt. Boys HSS, Manapparai",16,Female,69.9,83.6,8.9,Yes,Low,0
+TR11121,"Govt. HSS, Thottiyam",15,Female,58.9,47.4,10.2,No,Medium,1
+TR11122,"Govt. HSS, Srirangam",14,Female,88.0,53.7,5.8,Yes,Medium,0
+TR11123,"Govt. ADW HSS, Thuvakudi",17,Female,78.8,59.7,12.3,Yes,Medium,0
+TR11124,"Govt. HSS, Srirangam",17,Female,92.8,70.8,1.9,No,Medium,0
+TR11125,"Govt. HSS, Thottiyam",17,Female,83.0,60.5,8.4,Yes,Low,0
+TR11126,"Govt. Girls HSS, Thuraiyur",15,Male,74.2,78.3,9.4,Yes,Low,0
+TR11127,"Govt. HSS, Srirangam",15,Male,77.6,96.3,2.8,Yes,Medium,0
+TR11128,"Govt. Syed Murthuza HSS, Town Hall",15,Female,67.3,45.2,2.4,No,Medium,1
+TR11129,"Govt. Girls HSS, Mela Chinthamani",16,Female,95.2,86.3,2.4,No,Medium,0
+TR11130,"Govt. HSS, Thottiyam",15,Male,87.6,63.4,2.6,Yes,Low,0
+TR11131,"Govt. Boys HSS, Manapparai",14,Female,68.1,65.9,2.3,Yes,Low,0
+TR11132,"Govt. Boys HSS, Manapparai",16,Male,70.9,51.1,14.2,Yes,Low,1
+TR11133,"Govt. Boys HSS, Manapparai",16,Female,84.6,34.1,7.7,Yes,Low,1
+TR11134,"Govt. ADW HSS, Thuvakudi",16,Male,81.7,86.0,7.4,Yes,Low,0
+TR11135,"Govt. ADW HSS, Thuvakudi",16,Female,87.6,84.2,8.9,Yes,Low,0
+TR11136,"Govt. Syed Murthuza HSS, Town Hall",15,Male,74.5,68.6,4.0,Yes,Low,1
+TR11137,"Govt. HSS, Lalgudi",17,Male,85.5,97.4,9.1,No,Medium,0
+TR11138,"Govt. ADW HSS, Thuvakudi",14,Female,85.3,73.7,12.7,Yes,Medium,0
+TR11139,"Govt. Girls HSS, Mela Chinthamani",17,Male,78.4,66.2,3.8,Yes,Medium,0
+TR11140,"Govt. Boys HSS, Manapparai",17,Male,93.7,52.6,2.9,Yes,Low,0
+TR11141,"Govt. Girls HSS, Thuraiyur",16,Female,100.0,76.0,7.2,Yes,Low,1
+TR11142,"Govt. Girls HSS, Mela Chinthamani",14,Female,81.6,65.9,3.6,Yes,Low,1
+TR11143,"Govt. Boys HSS, Manapparai",17,Female,94.9,83.3,10.2,Yes,Medium,0
+TR11144,"Govt. HSS, Thottiyam",17,Female,82.1,62.2,13.1,Yes,Low,0
+TR11145,"Govt. ADW HSS, Thuvakudi",17,Male,84.0,44.4,3.8,No,Medium,0
+TR11146,"Govt. ADW HSS, Thuvakudi",15,Female,68.0,63.7,4.4,Yes,Medium,0
+TR11147,"Govt. HSS, Thottiyam",15,Male,81.8,67.5,10.4,No,Medium,0
+TR11148,"Govt. ADW HSS, Thuvakudi",14,Male,76.9,74.8,9.7,Yes,Medium,0
+TR11149,"Govt. Syed Murthuza HSS, Town Hall",17,Female,80.7,89.8,3.4,Yes,Low,1
+TR11150,"Govt. HSS, Lalgudi",15,Female,88.4,80.9,13.0,No,Medium,0
+TR11151,"Govt. Syed Murthuza HSS, Town Hall",17,Female,65.6,64.4,1.7,Yes,Low,0
+TR11152,"Govt. Girls HSS, Thuraiyur",14,Male,56.1,57.8,8.5,Yes,Medium,0
+TR11153,"Govt. Syed Murthuza HSS, Town Hall",14,Female,91.3,62.0,2.9,Yes,Medium,0
+TR11154,"Govt. ADW HSS, Thuvakudi",17,Male,100.0,66.9,3.0,Yes,Low,0
+TR11155,"Govt. Syed Murthuza HSS, Town Hall",16,Male,86.1,62.0,1.9,Yes,Medium,0
+TR11156,"Govt. Girls HSS, Mela Chinthamani",17,Female,87.7,60.3,6.0,Yes,Low,0
+TR11157,"Govt. ADW HSS, Thuvakudi",16,Female,75.9,36.6,9.0,Yes,Medium,0
+TR11158,"Govt. Girls HSS, Mela Chinthamani",14,Female,57.6,70.2,1.8,No,Low,1
+TR11159,"Govt. HSS, Srirangam",15,Female,84.4,47.8,4.3,Yes,Low,0
+TR11160,"Govt. Syed Murthuza HSS, Town Hall",17,Male,79.3,82.0,3.8,Yes,Low,0
+TR11161,"Govt. HSS, Lalgudi",15,Male,76.6,96.5,12.1,Yes,Low,0
+TR11162,"Govt. Girls HSS, Thuraiyur",17,Male,86.0,54.1,8.7,Yes,Low,1
+TR11163,"Govt. HSS, Lalgudi",15,Male,75.0,87.0,6.4,Yes,Medium,0
+TR11164,"Govt. ADW HSS, Thuvakudi",17,Male,90.8,70.0,10.4,No,Low,0
+TR11165,"Govt. HSS, Srirangam",14,Female,70.5,63.8,1.6,No,High,0
+TR11166,"Govt. Girls HSS, Mela Chinthamani",15,Female,51.3,56.4,1.8,No,High,0
+TR11167,"Govt. Girls HSS, Mela Chinthamani",14,Female,69.5,55.7,2.7,Yes,Low,0
+TR11168,"Govt. HSS, Thottiyam",16,Female,70.8,47.5,9.7,Yes,Medium,1
+TR11169,"Govt. Syed Murthuza HSS, Town Hall",16,Male,87.6,73.8,5.1,Yes,Medium,0
+TR11170,"Govt. HSS, Srirangam",15,Female,91.2,86.5,1.2,Yes,Medium,0
+TR11171,"Govt. Boys HSS, Manapparai",14,Male,81.2,66.3,5.0,Yes,Low,0
+TR11172,"Govt. Girls HSS, Thuraiyur",16,Female,100.0,68.6,7.2,Yes,Medium,1
+TR11173,"Govt. HSS, Thottiyam",16,Male,91.7,35.5,13.6,Yes,High,0
+TR11174,"Govt. HSS, Thottiyam",14,Female,100.0,83.2,5.7,Yes,Low,0
+TR11175,"Govt. HSS, Thottiyam",14,Female,57.0,55.9,3.1,Yes,High,1
+TR11176,"Govt. Girls HSS, Mela Chinthamani",15,Female,74.5,74.7,6.0,No,High,0
+TR11177,"Govt. HSS, Lalgudi",16,Female,94.0,100.0,3.1,Yes,Low,1
+TR11178,"Govt. HSS, Srirangam",14,Female,90.3,77.3,4.5,Yes,Low,1
+TR11179,"Govt. Girls HSS, Mela Chinthamani",17,Female,60.3,75.4,1.2,Yes,Low,0
+TR11180,"Govt. Boys HSS, Manapparai",17,Male,81.1,60.2,4.1,No,Medium,0
+TR11181,"Govt. Boys HSS, Manapparai",15,Male,76.5,40.8,3.0,Yes,Low,0
+TR11182,"Govt. Boys HSS, Manapparai",15,Female,72.8,71.6,2.1,Yes,Low,1
+TR11183,"Govt. HSS, Lalgudi",16,Female,51.9,51.7,13.8,Yes,Low,1
+TR11184,"Govt. ADW HSS, Thuvakudi",16,Female,85.6,63.9,13.9,No,High,1
+TR11185,"Govt. Syed Murthuza HSS, Town Hall",16,Male,65.1,74.7,5.2,No,Medium,0
+TR11186,"Govt. ADW HSS, Thuvakudi",14,Female,80.1,57.8,13.7,No,High,0
+TR11187,"Govt. Syed Murthuza HSS, Town Hall",17,Female,72.8,56.9,4.6,No,Medium,0
+TR11188,"Govt. Boys HSS, Manapparai",15,Male,79.2,68.8,9.3,Yes,Low,0
+TR11189,"Govt. Boys HSS, Manapparai",14,Male,64.4,52.1,10.0,Yes,Medium,0
+TR11190,"Govt. Girls HSS, Thuraiyur",14,Male,76.7,100.0,13.6,No,Low,1
+TR11191,"Govt. Girls HSS, Thuraiyur",16,Female,54.0,55.4,10.8,Yes,Low,1
+TR11192,"Govt. Girls HSS, Mela Chinthamani",14,Male,81.7,60.0,3.4,Yes,Low,1
+TR11193,"Govt. HSS, Srirangam",14,Male,80.1,88.9,3.1,Yes,High,0
+TR11194,"Govt. HSS, Srirangam",15,Female,78.3,58.8,4.0,Yes,Medium,0
+TR11195,"Govt. HSS, Lalgudi",14,Female,88.2,74.7,7.3,Yes,Low,0
+TR11196,"Govt. Girls HSS, Thuraiyur",15,Female,70.0,55.9,7.8,Yes,Low,0
+TR11197,"Govt. Girls HSS, Thuraiyur",14,Male,68.9,100.0,3.2,Yes,Low,1
+TR11198,"Govt. HSS, Srirangam",17,Male,85.3,63.2,5.8,No,Medium,0
+TR11199,"Govt. ADW HSS, Thuvakudi",14,Male,93.5,83.9,7.0,No,Medium,0
+TR11200,"Govt. HSS, Srirangam",16,Female,67.4,56.5,4.3,No,Medium,0
+TR11201,"Govt. HSS, Lalgudi",15,Male,72.6,51.5,14.9,Yes,Low,0
+TR11202,"Govt. Girls HSS, Thuraiyur",14,Male,40.0,69.3,10.2,Yes,Low,0
+TR11203,"Govt. Syed Murthuza HSS, Town Hall",17,Female,81.6,57.8,4.6,No,Medium,0
+TR11204,"Govt. HSS, Lalgudi",16,Female,45.7,51.5,10.3,No,Medium,0
+TR11205,"Govt. Boys HSS, Manapparai",15,Male,87.2,78.8,4.1,Yes,Low,1
+TR11206,"Govt. HSS, Thottiyam",14,Female,74.9,68.3,4.1,Yes,Low,1
+TR11207,"Govt. HSS, Thottiyam",16,Male,91.3,53.1,14.3,Yes,Low,1
+TR11208,"Govt. HSS, Srirangam",16,Female,65.5,85.2,3.2,Yes,Low,0
+TR11209,"Govt. Boys HSS, Manapparai",15,Female,83.4,62.7,9.2,No,Medium,0
+TR11210,"Govt. Syed Murthuza HSS, Town Hall",17,Male,82.6,42.6,3.6,Yes,Low,0
+TR11211,"Govt. Boys HSS, Manapparai",17,Male,91.5,81.7,4.7,Yes,Medium,0
+TR11212,"Govt. Girls HSS, Mela Chinthamani",17,Male,84.7,64.6,3.3,No,Medium,0
+TR11213,"Govt. Boys HSS, Manapparai",14,Female,72.9,54.0,11.2,Yes,Medium,1
+TR11214,"Govt. HSS, Lalgudi",15,Female,71.8,46.6,14.1,Yes,Low,1
+TR11215,"Govt. HSS, Thottiyam",16,Female,91.1,57.3,5.5,Yes,Low,0
+TR11216,"Govt. ADW HSS, Thuvakudi",16,Male,100.0,75.9,8.0,Yes,Low,1
+TR11217,"Govt. Boys HSS, Manapparai",16,Male,65.6,83.9,6.6,Yes,Low,0
+TR11218,"Govt. HSS, Thottiyam",16,Male,67.7,76.4,13.7,Yes,Low,1
+TR11219,"Govt. HSS, Srirangam",16,Female,86.8,58.1,4.2,No,Low,1
+TR11220,"Govt. HSS, Srirangam",16,Female,90.4,58.0,1.9,No,High,0
+TR11221,"Govt. Girls HSS, Mela Chinthamani",16,Female,94.8,46.7,2.4,No,Medium,0
+TR11222,"Govt. ADW HSS, Thuvakudi",15,Male,70.5,35.0,5.3,Yes,Low,1
+TR11223,"Govt. HSS, Thottiyam",15,Male,76.1,69.6,2.3,No,Low,1
+TR11224,"Govt. HSS, Thottiyam",17,Male,86.0,79.0,5.9,Yes,Low,0
+TR11225,"Govt. HSS, Thottiyam",15,Male,76.5,61.1,9.5,Yes,Low,0
+TR11226,"Govt. ADW HSS, Thuvakudi",14,Female,91.0,73.8,2.9,Yes,Medium,0
+TR11227,"Govt. Girls HSS, Mela Chinthamani",16,Female,59.4,48.7,5.2,Yes,Medium,0
+TR11228,"Govt. HSS, Srirangam",16,Male,100.0,85.0,1.1,No,Medium,1
+TR11229,"Govt. Girls HSS, Thuraiyur",16,Male,64.2,51.2,14.0,Yes,Medium,0
+TR11230,"Govt. Boys HSS, Manapparai",16,Male,64.7,51.1,14.2,Yes,Low,1
+TR11231,"Govt. HSS, Lalgudi",15,Female,55.0,29.4,13.9,Yes,Low,1
+TR11232,"Govt. Girls HSS, Mela Chinthamani",16,Male,64.0,40.9,2.6,Yes,Low,0
+TR11233,"Govt. Girls HSS, Mela Chinthamani",16,Male,100.0,64.7,1.4,No,Medium,0
+TR11234,"Govt. ADW HSS, Thuvakudi",16,Female,99.4,70.7,7.8,No,Medium,0
+TR11235,"Govt. Syed Murthuza HSS, Town Hall",17,Female,100.0,72.3,1.2,Yes,Medium,0
+TR11236,"Govt. Girls HSS, Thuraiyur",14,Male,62.6,69.0,9.7,Yes,Low,1
+TR11237,"Govt. HSS, Thottiyam",14,Male,65.9,65.3,10.8,Yes,Low,0
+TR11238,"Govt. Girls HSS, Mela Chinthamani",14,Male,93.3,67.3,4.0,No,High,0
+TR11239,"Govt. Girls HSS, Thuraiyur",14,Female,100.0,71.0,2.2,Yes,Medium,0
+TR11240,"Govt. HSS, Thottiyam",15,Female,66.6,61.2,6.7,Yes,Low,0
+TR11241,"Govt. HSS, Srirangam",15,Male,87.1,75.4,0.7,Yes,Low,1
+TR11242,"Govt. ADW HSS, Thuvakudi",17,Male,73.9,61.5,12.7,Yes,Low,1
+TR11243,"Govt. HSS, Srirangam",17,Male,100.0,49.5,3.6,Yes,Medium,0
+TR11244,"Govt. HSS, Lalgudi",17,Male,72.4,65.9,11.4,No,Medium,0
+TR11245,"Govt. Girls HSS, Mela Chinthamani",15,Female,78.9,47.1,6.0,Yes,Low,0
+TR11246,"Govt. HSS, Thottiyam",15,Female,69.7,68.8,14.3,Yes,Low,1
+TR11247,"Govt. Girls HSS, Thuraiyur",17,Male,72.5,63.0,11.2,No,Medium,0
+TR11248,"Govt. HSS, Thottiyam",16,Female,69.5,77.4,9.5,No,High,0
+TR11249,"Govt. Girls HSS, Thuraiyur",17,Female,62.5,55.0,11.2,Yes,Medium,1
+TR11250,"Govt. Girls HSS, Mela Chinthamani",14,Female,100.0,83.1,0.7,Yes,Low,0
+TR11251,"Govt. Syed Murthuza HSS, Town Hall",16,Male,99.6,70.7,5.2,Yes,High,0
+TR11252,"Govt. Girls HSS, Mela Chinthamani",16,Female,65.0,63.2,0.8,Yes,Low,0
+TR11253,"Govt. Syed Murthuza HSS, Town Hall",17,Male,86.8,78.3,2.1,Yes,Medium,0
+TR11254,"Govt. Boys HSS, Manapparai",16,Female,72.9,87.1,8.5,Yes,Low,0
+TR11255,"Govt. ADW HSS, Thuvakudi",17,Female,62.8,66.9,8.1,Yes,Medium,0
+TR11256,"Govt. Girls HSS, Mela Chinthamani",15,Male,75.4,50.9,4.4,No,Low,0
+TR11257,"Govt. Syed Murthuza HSS, Town Hall",14,Male,76.8,60.2,1.4,Yes,Low,1
+TR11258,"Govt. Syed Murthuza HSS, Town Hall",17,Male,100.0,62.8,1.7,No,High,1
+TR11259,"Govt. HSS, Thottiyam",16,Female,73.2,29.5,3.5,Yes,Low,1
+TR11260,"Govt. Girls HSS, Mela Chinthamani",17,Female,92.5,82.6,0.9,Yes,Low,0
+TR11261,"Govt. Boys HSS, Manapparai",17,Female,95.9,88.7,3.3,Yes,Low,0
+TR11262,"Govt. Girls HSS, Mela Chinthamani",14,Female,96.0,70.2,2.9,Yes,Low,0
+TR11263,"Govt. Girls HSS, Mela Chinthamani",14,Female,53.1,59.2,4.8,Yes,Low,1
+TR11264,"Govt. Syed Murthuza HSS, Town Hall",14,Male,70.5,55.6,4.6,No,High,0
+TR11265,"Govt. HSS, Lalgudi",15,Female,68.4,58.4,5.1,Yes,Low,1
+TR11266,"Govt. Syed Murthuza HSS, Town Hall",14,Male,93.5,65.5,3.0,Yes,Medium,0
+TR11267,"Govt. Girls HSS, Mela Chinthamani",16,Male,100.0,90.9,1.3,No,Medium,0
+TR11268,"Govt. Boys HSS, Manapparai",15,Female,80.7,48.6,7.0,Yes,Low,0
+TR11269,"Govt. HSS, Srirangam",16,Female,90.8,79.6,3.6,Yes,Medium,0
+TR11270,"Govt. Boys HSS, Manapparai",16,Female,79.3,59.2,8.5,Yes,Low,0
+TR11271,"Govt. Boys HSS, Manapparai",16,Female,69.1,60.9,12.6,Yes,Low,0
+TR11272,"Govt. HSS, Srirangam",14,Male,77.6,60.1,3.7,No,High,0
+TR11273,"Govt. ADW HSS, Thuvakudi",14,Male,88.2,57.7,5.2,Yes,Low,0
+TR11274,"Govt. Girls HSS, Mela Chinthamani",15,Male,71.6,45.6,0.7,Yes,Low,0
+TR11275,"Govt. HSS, Srirangam",17,Female,88.3,67.3,2.9,No,Medium,0
+TR11276,"Govt. Girls HSS, Thuraiyur",16,Female,64.7,42.9,10.8,No,High,1
+TR11277,"Govt. HSS, Lalgudi",16,Male,83.6,60.1,2.7,Yes,Low,0
+TR11278,"Govt. Girls HSS, Mela Chinthamani",14,Female,83.2,53.7,2.4,Yes,Medium,0
+TR11279,"Govt. HSS, Lalgudi",14,Male,87.1,67.7,6.4,Yes,High,0
+TR11280,"Govt. Girls HSS, Mela Chinthamani",15,Female,97.3,79.7,5.1,No,Medium,0
+TR11281,"Govt. Syed Murthuza HSS, Town Hall",15,Male,81.8,75.0,4.2,Yes,High,0
+TR11282,"Govt. Girls HSS, Mela Chinthamani",17,Male,77.0,76.5,4.8,Yes,Medium,0
+TR11283,"Govt. HSS, Thottiyam",14,Male,77.1,64.2,12.3,Yes,Low,0
+TR11284,"Govt. HSS, Srirangam",17,Male,77.6,56.9,3.1,Yes,Medium,0
+TR11285,"Govt. HSS, Srirangam",15,Male,86.9,59.6,1.7,Yes,Low,0
+TR11286,"Govt. HSS, Srirangam",14,Female,76.4,61.8,4.0,Yes,Medium,0
+TR11287,"Govt. HSS, Srirangam",17,Male,88.8,94.7,4.3,Yes,Low,0
+TR11288,"Govt. HSS, Srirangam",17,Female,85.3,78.3,1.8,Yes,Low,1
+TR11289,"Govt. ADW HSS, Thuvakudi",16,Male,82.8,58.4,15.0,Yes,Low,1
+TR11290,"Govt. HSS, Srirangam",15,Female,88.4,85.2,4.6,Yes,Medium,0
+TR11291,"Govt. HSS, Thottiyam",16,Male,81.5,53.1,7.0,Yes,Low,0
+TR11292,"Govt. Boys HSS, Manapparai",17,Female,66.8,51.8,4.4,Yes,Low,1
+TR11293,"Govt. Boys HSS, Manapparai",15,Female,71.9,65.3,3.7,Yes,Low,0
+TR11294,"Govt. HSS, Srirangam",14,Female,83.1,50.8,2.5,Yes,Low,0
+TR11295,"Govt. HSS, Srirangam",17,Female,87.1,53.7,1.9,Yes,Medium,0
+TR11296,"Govt. ADW HSS, Thuvakudi",14,Female,86.8,84.3,7.2,Yes,Low,0
+TR11297,"Govt. Girls HSS, Thuraiyur",15,Male,100.0,69.3,4.3,No,Medium,0
+TR11298,"Govt. Syed Murthuza HSS, Town Hall",17,Female,100.0,76.9,5.4,No,Medium,0
+TR11299,"Govt. Syed Murthuza HSS, Town Hall",16,Male,92.5,68.8,0.9,Yes,High,0
+TR11300,"Govt. Girls HSS, Thuraiyur",14,Male,79.1,60.3,5.9,Yes,Low,0
+TR11301,"Govt. HSS, Thottiyam",14,Female,87.1,77.3,9.1,Yes,Medium,0
+TR11302,"Govt. Girls HSS, Mela Chinthamani",16,Female,85.8,63.4,4.0,No,Medium,0
+TR11303,"Govt. HSS, Thottiyam",15,Male,85.8,88.6,10.5,No,Medium,0
+TR11304,"Govt. Girls HSS, Mela Chinthamani",16,Female,77.5,59.9,3.7,Yes,Low,0
+TR11305,"Govt. HSS, Thottiyam",15,Male,79.3,79.3,6.2,Yes,Low,0
+TR11306,"Govt. Girls HSS, Mela Chinthamani",17,Male,56.0,63.5,4.2,Yes,Low,1
+TR11307,"Govt. Syed Murthuza HSS, Town Hall",14,Male,78.4,55.7,3.9,Yes,Medium,0
+TR11308,"Govt. Girls HSS, Mela Chinthamani",14,Male,78.3,57.6,2.4,Yes,Low,0
+TR11309,"Govt. Girls HSS, Mela Chinthamani",17,Female,73.4,66.6,2.1,Yes,Medium,0
+TR11310,"Govt. Girls HSS, Thuraiyur",15,Male,94.2,68.1,5.1,Yes,Low,0
+TR11311,"Govt. Syed Murthuza HSS, Town Hall",16,Male,93.4,100.0,2.3,No,High,0
+TR11312,"Govt. Girls HSS, Mela Chinthamani",15,Female,75.1,66.1,5.3,No,High,0
+TR11313,"Govt. HSS, Lalgudi",14,Male,98.7,68.7,10.4,Yes,Low,0
+TR11314,"Govt. HSS, Lalgudi",16,Male,87.7,38.5,2.9,Yes,Medium,0
+TR11315,"Govt. Girls HSS, Mela Chinthamani",14,Male,85.4,82.8,3.5,Yes,Low,0
+TR11316,"Govt. Syed Murthuza HSS, Town Hall",15,Female,93.2,77.2,1.1,Yes,Low,0
+TR11317,"Govt. Girls HSS, Thuraiyur",16,Male,64.7,24.4,3.4,Yes,Low,1
+TR11318,"Govt. ADW HSS, Thuvakudi",14,Male,86.7,67.8,10.3,Yes,Medium,1
+TR11319,"Govt. HSS, Lalgudi",17,Male,86.0,40.6,2.9,Yes,Low,1
+TR11320,"Govt. Girls HSS, Thuraiyur",16,Female,59.0,54.1,10.1,Yes,Low,1
+TR11321,"Govt. Boys HSS, Manapparai",15,Male,83.9,57.8,8.3,Yes,Medium,0
+TR11322,"Govt. Boys HSS, Manapparai",14,Female,99.3,95.9,5.0,Yes,Low,1
+TR11323,"Govt. Girls HSS, Thuraiyur",17,Female,79.2,62.2,13.1,Yes,High,0
+TR11324,"Govt. Syed Murthuza HSS, Town Hall",16,Male,67.0,76.3,1.7,Yes,Low,1
+TR11325,"Govt. Syed Murthuza HSS, Town Hall",17,Male,86.0,59.1,2.8,Yes,Medium,1
+TR11326,"Govt. Girls HSS, Mela Chinthamani",16,Female,86.1,69.7,4.1,Yes,Medium,0
+TR11327,"Govt. Girls HSS, Mela Chinthamani",16,Male,86.8,79.8,1.7,Yes,Medium,0
+TR11328,"Govt. Boys HSS, Manapparai",15,Male,69.5,63.9,13.5,Yes,Low,0
+TR11329,"Govt. HSS, Lalgudi",17,Male,70.1,56.4,9.7,Yes,Low,0
+TR11330,"Govt. Syed Murthuza HSS, Town Hall",17,Female,71.9,27.7,4.2,Yes,Low,1
+TR11331,"Govt. Girls HSS, Thuraiyur",16,Female,83.5,46.9,7.6,Yes,High,0
+TR11332,"Govt. Boys HSS, Manapparai",16,Female,87.9,76.7,11.1,Yes,Medium,1
+TR11333,"Govt. HSS, Lalgudi",14,Female,70.5,80.6,6.2,Yes,Low,1
+TR11334,"Govt. HSS, Srirangam",14,Male,88.1,46.4,0.8,No,High,0
+TR11335,"Govt. Boys HSS, Manapparai",17,Female,87.4,86.4,3.9,Yes,Low,1
+TR11336,"Govt. HSS, Thottiyam",17,Male,70.5,63.9,3.9,Yes,Medium,0
+TR11337,"Govt. Girls HSS, Thuraiyur",16,Female,81.3,44.3,9.5,Yes,Low,0
+TR11338,"Govt. HSS, Srirangam",17,Female,89.2,61.2,4.3,No,Medium,0
+TR11339,"Govt. HSS, Thottiyam",14,Male,60.6,18.2,9.0,Yes,Low,1
+TR11340,"Govt. HSS, Srirangam",16,Female,65.2,64.6,1.5,No,Medium,0
+TR11341,"Govt. HSS, Thottiyam",16,Female,57.4,52.9,9.5,Yes,Medium,1
+TR11342,"Govt. HSS, Lalgudi",17,Male,85.8,68.7,9.4,Yes,Low,1
+TR11343,"Govt. HSS, Lalgudi",15,Male,91.4,55.5,5.3,No,High,0
+TR11344,"Govt. Girls HSS, Mela Chinthamani",17,Female,83.1,49.3,3.3,Yes,Low,0
+TR11345,"Govt. Boys HSS, Manapparai",15,Female,43.7,44.2,12.6,Yes,Low,1
+TR11346,"Govt. ADW HSS, Thuvakudi",14,Male,72.8,83.0,14.0,No,Medium,0
+TR11347,"Govt. HSS, Srirangam",17,Male,97.9,92.3,4.4,Yes,Medium,0
+TR11348,"Govt. Syed Murthuza HSS, Town Hall",16,Male,66.6,36.2,0.8,No,Medium,1
+TR11349,"Govt. Boys HSS, Manapparai",16,Female,76.0,54.5,2.8,Yes,Low,0
+TR11350,"Govt. Boys HSS, Manapparai",17,Male,72.6,81.2,13.9,Yes,Low,1
+TR11351,"Govt. HSS, Lalgudi",16,Female,98.4,68.1,6.9,No,High,0
+TR11352,"Govt. Syed Murthuza HSS, Town Hall",16,Male,94.9,76.7,2.5,No,High,0
+TR11353,"Govt. HSS, Srirangam",16,Male,55.2,34.6,3.8,Yes,Low,1
+TR11354,"Govt. Syed Murthuza HSS, Town Hall",14,Female,87.0,47.8,3.6,Yes,Medium,0
+TR11355,"Govt. HSS, Srirangam",17,Female,89.0,86.0,1.9,Yes,Low,0
+TR11356,"Govt. HSS, Thottiyam",17,Male,83.6,45.5,8.8,No,Low,1
+TR11357,"Govt. ADW HSS, Thuvakudi",15,Female,89.8,89.6,5.2,No,Medium,0
+TR11358,"Govt. HSS, Lalgudi",14,Male,61.3,54.8,3.7,Yes,Medium,0
+TR11359,"Govt. HSS, Lalgudi",16,Female,80.2,67.6,7.0,Yes,Low,0
+TR11360,"Govt. ADW HSS, Thuvakudi",16,Female,63.1,67.4,10.2,Yes,Medium,1
+TR11361,"Govt. Girls HSS, Mela Chinthamani",15,Female,82.2,96.4,0.7,Yes,Medium,0
+TR11362,"Govt. HSS, Thottiyam",16,Female,100.0,86.1,7.0,Yes,Low,1
+TR11363,"Govt. Boys HSS, Manapparai",14,Female,73.2,82.3,13.8,Yes,Medium,0
+TR11364,"Govt. HSS, Srirangam",17,Male,100.0,67.2,2.8,Yes,Low,0
+TR11365,"Govt. HSS, Thottiyam",14,Female,71.9,73.6,9.0,Yes,Medium,0
+TR11366,"Govt. Syed Murthuza HSS, Town Hall",14,Female,73.2,65.4,5.9,Yes,Low,0
+TR11367,"Govt. HSS, Srirangam",14,Male,79.9,76.5,2.1,Yes,Medium,1
+TR11368,"Govt. Girls HSS, Mela Chinthamani",16,Female,100.0,38.6,2.7,No,Medium,0
+TR11369,"Govt. Girls HSS, Thuraiyur",14,Female,81.3,83.6,3.2,Yes,Low,0
+TR11370,"Govt. Boys HSS, Manapparai",17,Male,91.7,68.6,4.2,Yes,Low,0
+TR11371,"Govt. ADW HSS, Thuvakudi",15,Male,55.6,54.5,10.9,Yes,Low,1
+TR11372,"Govt. Girls HSS, Mela Chinthamani",17,Male,91.9,57.2,1.9,Yes,Low,1
+TR11373,"Govt. Boys HSS, Manapparai",15,Male,66.6,28.6,13.4,Yes,Low,1
+TR11374,"Govt. Boys HSS, Manapparai",16,Female,69.8,60.7,7.7,No,Low,1
+TR11375,"Govt. HSS, Srirangam",17,Male,98.3,78.1,4.3,No,High,0
+TR11376,"Govt. ADW HSS, Thuvakudi",17,Male,78.4,75.1,9.3,No,Medium,0
+TR11377,"Govt. Syed Murthuza HSS, Town Hall",14,Female,74.6,55.7,1.9,Yes,Low,1
+TR11378,"Govt. Girls HSS, Thuraiyur",14,Female,91.4,88.9,12.4,No,Medium,0
+TR11379,"Govt. HSS, Srirangam",16,Male,100.0,100.0,2.8,No,Medium,0
+TR11380,"Govt. Syed Murthuza HSS, Town Hall",16,Female,78.9,80.1,5.0,No,Medium,0
+TR11381,"Govt. Boys HSS, Manapparai",16,Male,70.4,54.2,8.3,No,Medium,0
+TR11382,"Govt. Girls HSS, Thuraiyur",14,Male,77.2,63.9,11.0,Yes,Low,0
+TR11383,"Govt. HSS, Lalgudi",16,Female,58.4,80.7,12.7,Yes,Low,1
+TR11384,"Govt. HSS, Lalgudi",15,Male,91.8,68.2,11.9,Yes,Low,0
+TR11385,"Govt. HSS, Lalgudi",14,Male,87.8,76.0,3.3,No,Medium,0
+TR11386,"Govt. Girls HSS, Thuraiyur",17,Male,74.7,55.7,5.8,No,Medium,1
+TR11387,"Govt. HSS, Srirangam",14,Male,100.0,84.4,2.6,Yes,Medium,0
+TR11388,"Govt. ADW HSS, Thuvakudi",14,Female,79.0,65.3,8.8,Yes,Low,0
+TR11389,"Govt. Boys HSS, Manapparai",14,Male,70.5,43.8,7.3,Yes,Medium,0
+TR11390,"Govt. ADW HSS, Thuvakudi",15,Male,95.3,62.7,10.5,No,Medium,0
+TR11391,"Govt. ADW HSS, Thuvakudi",14,Male,81.5,95.7,6.8,No,Low,0
+TR11392,"Govt. Girls HSS, Thuraiyur",15,Female,78.1,59.7,5.8,Yes,Low,1
+TR11393,"Govt. Syed Murthuza HSS, Town Hall",16,Male,76.9,50.9,3.3,No,Low,0
+TR11394,"Govt. HSS, Srirangam",16,Male,76.9,70.9,2.3,Yes,Low,0
+TR11395,"Govt. HSS, Thottiyam",15,Female,79.1,27.9,9.2,No,High,0
+TR11396,"Govt. Boys HSS, Manapparai",15,Male,75.1,66.6,10.9,No,Medium,1
+TR11397,"Govt. Girls HSS, Thuraiyur",16,Female,91.7,39.9,12.4,Yes,Low,1
+TR11398,"Govt. Boys HSS, Manapparai",17,Male,75.5,71.3,10.1,Yes,Low,1
+TR11399,"Govt. HSS, Srirangam",14,Male,92.3,69.5,3.4,Yes,Low,0
+TR11400,"Govt. HSS, Lalgudi",17,Female,86.1,92.9,7.8,Yes,Low,0
+TR11401,"Govt. HSS, Thottiyam",17,Male,100.0,99.3,4.6,Yes,Low,0
+TR11402,"Govt. Girls HSS, Thuraiyur",14,Male,100.0,87.6,3.5,Yes,Medium,0
+TR11403,"Govt. Syed Murthuza HSS, Town Hall",15,Male,72.4,57.8,1.5,Yes,Medium,0
+TR11404,"Govt. HSS, Srirangam",15,Male,95.1,75.0,1.1,Yes,Low,0
+TR11405,"Govt. ADW HSS, Thuvakudi",17,Female,72.1,55.5,6.8,Yes,Low,0
+TR11406,"Govt. HSS, Lalgudi",16,Female,68.8,47.0,7.4,Yes,Low,0
+TR11407,"Govt. Girls HSS, Thuraiyur",15,Female,75.2,54.4,9.1,Yes,Low,0
+TR11408,"Govt. Girls HSS, Mela Chinthamani",14,Male,90.5,57.8,3.1,Yes,Low,0
+TR11409,"Govt. HSS, Srirangam",16,Male,75.2,90.9,4.0,No,High,0
+TR11410,"Govt. Girls HSS, Mela Chinthamani",15,Female,57.5,64.5,4.1,No,Low,0
+TR11411,"Govt. HSS, Srirangam",16,Male,68.3,45.7,5.0,Yes,Low,0
+TR11412,"Govt. Girls HSS, Mela Chinthamani",14,Female,58.9,55.2,4.8,Yes,Low,0
+TR11413,"Govt. Girls HSS, Mela Chinthamani",17,Male,86.0,56.4,3.9,No,High,0
+TR11414,"Govt. Girls HSS, Thuraiyur",15,Female,78.5,85.9,12.7,Yes,Low,0
+TR11415,"Govt. ADW HSS, Thuvakudi",17,Male,66.7,56.0,13.8,Yes,High,0
+TR11416,"Govt. HSS, Srirangam",15,Female,99.5,78.3,5.0,Yes,Medium,0
+TR11417,"Govt. Syed Murthuza HSS, Town Hall",17,Female,75.4,57.3,3.4,Yes,Low,1
+TR11418,"Govt. Syed Murthuza HSS, Town Hall",16,Male,88.5,66.6,2.5,Yes,Low,0
+TR11419,"Govt. Girls HSS, Mela Chinthamani",15,Male,97.5,61.8,4.1,No,High,0
+TR11420,"Govt. Girls HSS, Thuraiyur",17,Female,78.6,67.6,8.6,Yes,Low,0
+TR11421,"Govt. Boys HSS, Manapparai",15,Female,90.9,100.0,2.8,Yes,Low,0
+TR11422,"Govt. Girls HSS, Mela Chinthamani",14,Male,86.5,58.7,4.9,No,Medium,0
+TR11423,"Govt. HSS, Lalgudi",17,Male,93.9,46.6,4.9,No,Medium,0
+TR11424,"Govt. Boys HSS, Manapparai",15,Female,70.8,57.4,9.4,No,Medium,0
+TR11425,"Govt. Boys HSS, Manapparai",16,Male,63.5,74.1,6.7,Yes,Low,0
+TR11426,"Govt. Girls HSS, Mela Chinthamani",14,Male,76.4,54.0,4.6,Yes,Low,0
+TR11427,"Govt. Boys HSS, Manapparai",15,Male,85.1,61.1,3.9,No,Medium,0
+TR11428,"Govt. Boys HSS, Manapparai",15,Female,89.4,85.3,4.7,No,Low,0
+TR11429,"Govt. Syed Murthuza HSS, Town Hall",17,Female,81.2,60.8,1.8,No,Medium,0
+TR11430,"Govt. Girls HSS, Mela Chinthamani",15,Female,64.2,69.8,4.5,Yes,Low,0
+TR11431,"Govt. HSS, Lalgudi",16,Female,76.4,45.6,3.9,No,Medium,1
+TR11432,"Govt. Syed Murthuza HSS, Town Hall",15,Male,92.6,68.4,3.3,No,Low,0
+TR11433,"Govt. HSS, Srirangam",16,Female,75.6,55.3,5.8,Yes,Low,0
+TR11434,"Govt. HSS, Thottiyam",16,Female,71.3,44.8,13.1,No,High,0
+TR11435,"Govt. HSS, Lalgudi",15,Female,46.7,51.2,13.4,Yes,Low,1
+TR11436,"Govt. HSS, Thottiyam",16,Female,98.0,68.2,2.8,No,Medium,0
+TR11437,"Govt. Boys HSS, Manapparai",15,Male,55.5,64.4,12.9,No,Medium,0
+TR11438,"Govt. HSS, Srirangam",14,Male,81.5,62.8,4.2,Yes,Medium,0
+TR11439,"Govt. Girls HSS, Mela Chinthamani",17,Female,77.8,93.7,4.2,Yes,Low,1
+TR11440,"Govt. ADW HSS, Thuvakudi",16,Male,90.5,90.1,10.5,Yes,Medium,0
+TR11441,"Govt. HSS, Thottiyam",14,Male,62.2,35.2,10.8,Yes,Low,1
+TR11442,"Govt. Girls HSS, Mela Chinthamani",15,Female,71.7,71.8,3.0,No,High,1
+TR11443,"Govt. Girls HSS, Mela Chinthamani",14,Male,96.1,56.7,2.5,Yes,Low,0
+TR11444,"Govt. HSS, Thottiyam",17,Male,85.5,70.4,9.7,Yes,Low,1
+TR11445,"Govt. Boys HSS, Manapparai",14,Male,64.8,50.2,11.9,Yes,Low,1
+TR11446,"Govt. ADW HSS, Thuvakudi",14,Female,67.6,79.3,13.4,No,Medium,0
+TR11447,"Govt. HSS, Srirangam",16,Male,59.2,36.4,3.5,Yes,Medium,1
+TR11448,"Govt. Girls HSS, Mela Chinthamani",17,Male,90.2,68.0,4.3,No,Medium,0
+TR11449,"Govt. HSS, Lalgudi",15,Male,86.9,73.5,8.0,No,Low,0
+TR11450,"Govt. HSS, Srirangam",14,Female,78.7,70.3,2.0,Yes,Medium,0
+TR11451,"Govt. HSS, Thottiyam",14,Male,67.8,57.4,5.8,Yes,Low,0
+TR11452,"Govt. Boys HSS, Manapparai",15,Male,92.8,91.5,7.1,Yes,Medium,0
+TR11453,"Govt. HSS, Srirangam",17,Male,100.0,93.0,3.8,Yes,High,0
+TR11454,"Govt. HSS, Thottiyam",17,Female,81.2,62.7,5.8,Yes,Low,0
+TR11455,"Govt. HSS, Srirangam",17,Female,69.2,37.4,1.8,Yes,Medium,1
+TR11456,"Govt. HSS, Thottiyam",14,Male,91.7,62.1,4.5,Yes,Medium,0
+TR11457,"Govt. Boys HSS, Manapparai",16,Male,84.7,64.1,10.9,Yes,Low,1
+TR11458,"Govt. HSS, Lalgudi",16,Male,67.7,71.1,2.4,Yes,Low,0
+TR11459,"Govt. Boys HSS, Manapparai",14,Female,77.1,61.4,9.2,Yes,Medium,0
+TR11460,"Govt. HSS, Lalgudi",17,Male,82.0,72.4,4.7,Yes,Low,0
+TR11461,"Govt. HSS, Thottiyam",17,Male,89.4,46.0,3.1,No,High,0
+TR11462,"Govt. HSS, Lalgudi",14,Female,89.3,74.5,7.1,Yes,Low,0
+TR11463,"Govt. Boys HSS, Manapparai",16,Female,84.8,76.9,6.5,Yes,Low,0
+TR11464,"Govt. HSS, Thottiyam",17,Male,90.7,78.6,10.0,Yes,Low,0
+TR11465,"Govt. Syed Murthuza HSS, Town Hall",15,Male,61.1,56.2,3.0,No,High,0
+TR11466,"Govt. ADW HSS, Thuvakudi",17,Male,95.1,77.1,3.3,No,High,0
+TR11467,"Govt. Girls HSS, Mela Chinthamani",14,Female,75.1,51.0,5.7,Yes,Low,0
+TR11468,"Govt. Boys HSS, Manapparai",16,Male,60.4,73.6,4.0,Yes,Low,1
+TR11469,"Govt. HSS, Thottiyam",14,Female,65.8,80.5,8.4,Yes,Low,1
+TR11470,"Govt. Syed Murthuza HSS, Town Hall",16,Female,68.6,48.9,2.1,No,Medium,0
+TR11471,"Govt. Girls HSS, Thuraiyur",17,Female,85.1,86.4,8.5,Yes,Low,0
+TR11472,"Govt. Girls HSS, Thuraiyur",17,Female,78.7,50.1,5.4,Yes,Low,0
+TR11473,"Govt. Boys HSS, Manapparai",15,Female,70.2,36.5,10.4,Yes,Low,1
+TR11474,"Govt. HSS, Lalgudi",17,Male,53.6,36.8,9.1,Yes,Low,1
+TR11475,"Govt. HSS, Srirangam",15,Female,91.1,79.0,3.1,No,High,0
+TR11476,"Govt. Boys HSS, Manapparai",16,Male,65.5,62.2,13.7,No,High,0
+TR11477,"Govt. Girls HSS, Mela Chinthamani",16,Male,86.8,59.9,5.2,No,High,0
+TR11478,"Govt. HSS, Lalgudi",17,Male,65.2,96.0,8.3,Yes,Medium,0
+TR11479,"Govt. HSS, Lalgudi",16,Male,76.8,11.6,14.3,No,Medium,1
+TR11480,"Govt. Girls HSS, Thuraiyur",16,Male,58.6,37.5,14.7,No,Low,1
+TR11481,"Govt. HSS, Srirangam",15,Male,72.1,50.7,1.0,No,Medium,0
+TR11482,"Govt. Boys HSS, Manapparai",17,Male,65.9,63.5,4.8,No,Medium,0
+TR11483,"Govt. ADW HSS, Thuvakudi",16,Male,81.1,69.1,4.1,Yes,Medium,0
+TR11484,"Govt. HSS, Thottiyam",16,Female,75.4,50.5,6.7,Yes,Low,0
+TR11485,"Govt. ADW HSS, Thuvakudi",15,Female,81.4,63.5,9.5,Yes,Low,1
+TR11486,"Govt. Girls HSS, Thuraiyur",14,Male,79.6,81.9,3.8,Yes,Low,0
+TR11487,"Govt. ADW HSS, Thuvakudi",17,Male,49.0,70.5,13.4,No,High,0
+TR11488,"Govt. ADW HSS, Thuvakudi",15,Female,95.2,68.3,5.3,Yes,Low,0
+TR11489,"Govt. Boys HSS, Manapparai",15,Female,82.6,65.9,12.5,Yes,Medium,0
+TR11490,"Govt. Girls HSS, Mela Chinthamani",16,Female,90.5,66.5,2.2,Yes,Medium,0
+TR11491,"Govt. Girls HSS, Thuraiyur",15,Female,66.4,57.2,5.4,Yes,Low,1
+TR11492,"Govt. HSS, Lalgudi",17,Female,76.4,58.1,4.8,Yes,Low,0
+TR11493,"Govt. Boys HSS, Manapparai",14,Male,93.2,97.0,10.1,No,High,1
+TR11494,"Govt. ADW HSS, Thuvakudi",16,Male,82.6,62.6,6.9,Yes,Low,0
+TR11495,"Govt. Syed Murthuza HSS, Town Hall",14,Female,69.2,34.5,0.9,No,High,1
+TR11496,"Govt. HSS, Thottiyam",15,Female,78.7,60.2,5.3,Yes,Low,0
+TR11497,"Govt. Girls HSS, Thuraiyur",16,Male,100.0,80.2,2.9,Yes,Low,0
+TR11498,"Govt. HSS, Srirangam",15,Female,83.3,49.2,4.2,No,Medium,0
+TR11499,"Govt. Syed Murthuza HSS, Town Hall",17,Female,80.4,59.9,3.5,Yes,Medium,0
+TR11500,"Govt. HSS, Lalgudi",17,Male,95.4,75.2,11.1,Yes,Low,0
+TR11501,"Govt. HSS, Lalgudi",16,Female,70.8,69.8,13.5,Yes,Low,0
+TR11502,"Govt. HSS, Thottiyam",16,Female,65.4,85.0,3.3,Yes,Low,1
+TR11503,"Govt. Girls HSS, Mela Chinthamani",15,Male,79.0,58.4,3.9,Yes,Low,0
+TR11504,"Govt. ADW HSS, Thuvakudi",14,Male,70.6,65.3,14.3,Yes,Low,0
+TR11505,"Govt. ADW HSS, Thuvakudi",17,Male,72.9,58.8,12.2,No,High,0
+TR11506,"Govt. Girls HSS, Mela Chinthamani",17,Male,68.6,91.4,2.5,No,Medium,0
+TR11507,"Govt. HSS, Lalgudi",14,Female,65.8,60.4,4.7,Yes,Low,1
+TR11508,"Govt. Boys HSS, Manapparai",16,Male,74.6,58.9,2.5,Yes,Medium,0
+TR11509,"Govt. Girls HSS, Thuraiyur",16,Male,94.7,74.8,5.7,Yes,Low,0
+TR11510,"Govt. HSS, Srirangam",14,Male,71.8,47.0,2.5,Yes,Low,1
+TR11511,"Govt. Girls HSS, Mela Chinthamani",16,Female,95.7,73.1,4.8,No,High,0
+TR11512,"Govt. HSS, Lalgudi",14,Male,79.0,50.8,11.6,Yes,Medium,0
+TR11513,"Govt. Girls HSS, Mela Chinthamani",15,Female,81.2,38.8,2.0,Yes,Low,0
+TR11514,"Govt. Syed Murthuza HSS, Town Hall",15,Male,75.5,36.3,3.8,Yes,Medium,1
+TR11515,"Govt. Girls HSS, Mela Chinthamani",14,Male,83.2,57.7,0.6,Yes,Low,0
+TR11516,"Govt. Girls HSS, Thuraiyur",14,Female,55.3,56.0,10.8,Yes,Low,1
+TR11517,"Govt. Syed Murthuza HSS, Town Hall",14,Female,80.7,21.1,5.9,No,Medium,0
+TR11518,"Govt. ADW HSS, Thuvakudi",15,Female,58.8,57.7,4.4,Yes,Low,1
+TR11519,"Govt. Syed Murthuza HSS, Town Hall",16,Female,92.1,51.3,3.8,Yes,Low,0
+TR11520,"Govt. Girls HSS, Thuraiyur",16,Female,60.7,58.1,11.5,Yes,Low,1
+TR11521,"Govt. HSS, Thottiyam",17,Female,88.2,79.0,11.3,No,Low,0
+TR11522,"Govt. HSS, Thottiyam",15,Female,66.6,65.8,4.0,Yes,Low,0
+TR11523,"Govt. HSS, Thottiyam",15,Female,56.9,54.3,5.7,Yes,Low,1
+TR11524,"Govt. HSS, Lalgudi",16,Male,67.3,55.4,3.7,No,High,0
+TR11525,"Govt. Boys HSS, Manapparai",15,Male,76.5,57.2,8.1,Yes,Medium,0
+TR11526,"Govt. HSS, Srirangam",16,Female,100.0,98.2,4.5,Yes,Medium,0
+TR11527,"Govt. HSS, Thottiyam",14,Female,78.6,72.1,10.3,Yes,Medium,0
+TR11528,"Govt. ADW HSS, Thuvakudi",16,Male,64.7,80.9,10.7,No,Medium,1
+TR11529,"Govt. Syed Murthuza HSS, Town Hall",16,Male,83.7,81.9,5.3,Yes,Low,0
+TR11530,"Govt. Girls HSS, Thuraiyur",17,Male,76.5,65.3,8.8,Yes,Medium,0
+TR11531,"Govt. HSS, Thottiyam",16,Female,81.8,65.6,5.9,Yes,Medium,0
+TR11532,"Govt. ADW HSS, Thuvakudi",16,Male,59.0,57.9,10.4,Yes,Medium,0
+TR11533,"Govt. Girls HSS, Thuraiyur",15,Female,58.6,63.9,10.4,Yes,Low,1
+TR11534,"Govt. ADW HSS, Thuvakudi",15,Female,50.8,69.1,9.3,No,Medium,0
+TR11535,"Govt. Girls HSS, Mela Chinthamani",15,Male,84.1,52.9,0.5,Yes,Low,0
+TR11536,"Govt. Girls HSS, Thuraiyur",14,Male,70.9,75.8,9.6,Yes,Low,1
+TR11537,"Govt. HSS, Srirangam",15,Male,90.8,89.9,4.6,No,Medium,0
+TR11538,"Govt. HSS, Thottiyam",17,Female,73.1,75.4,12.4,Yes,Low,1
+TR11539,"Govt. Girls HSS, Thuraiyur",16,Male,80.9,47.1,13.7,Yes,Low,1
+TR11540,"Govt. Syed Murthuza HSS, Town Hall",17,Male,75.4,51.4,3.3,No,Medium,0
+TR11541,"Govt. ADW HSS, Thuvakudi",15,Male,63.9,67.6,13.2,Yes,Medium,0
+TR11542,"Govt. HSS, Lalgudi",16,Male,69.8,44.7,12.1,Yes,Low,0
+TR11543,"Govt. ADW HSS, Thuvakudi",17,Female,45.9,72.6,4.7,Yes,Low,1
+TR11544,"Govt. HSS, Thottiyam",16,Male,75.7,56.8,11.0,No,High,0
+TR11545,"Govt. Syed Murthuza HSS, Town Hall",17,Male,75.2,58.1,2.5,Yes,Low,0
+TR11546,"Govt. Boys HSS, Manapparai",15,Male,92.0,88.7,8.0,Yes,Low,0
+TR11547,"Govt. HSS, Lalgudi",17,Female,87.6,58.0,3.7,Yes,Low,0
+TR11548,"Govt. HSS, Lalgudi",15,Female,84.6,84.7,7.8,Yes,Low,1
+TR11549,"Govt. ADW HSS, Thuvakudi",17,Male,77.4,69.4,12.0,No,High,0
+TR11550,"Govt. Girls HSS, Thuraiyur",15,Female,73.9,16.3,6.4,Yes,Low,1
+TR11551,"Govt. HSS, Lalgudi",16,Female,64.4,37.6,12.8,No,Medium,1
+TR11552,"Govt. ADW HSS, Thuvakudi",17,Female,74.4,62.8,9.4,Yes,Low,1
+TR11553,"Govt. Boys HSS, Manapparai",14,Female,56.9,55.1,12.3,Yes,Low,0
+TR11554,"Govt. HSS, Thottiyam",16,Female,63.9,55.7,11.4,Yes,Low,0
+TR11555,"Govt. ADW HSS, Thuvakudi",15,Male,73.1,57.9,14.4,Yes,Low,0
+TR11556,"Govt. HSS, Srirangam",14,Male,73.3,31.4,3.2,Yes,Low,1
+TR11557,"Govt. ADW HSS, Thuvakudi",17,Male,67.4,47.2,7.7,Yes,Medium,0
+TR11558,"Govt. Boys HSS, Manapparai",15,Male,85.1,50.1,5.6,No,High,0
+TR11559,"Govt. HSS, Srirangam",14,Female,85.4,56.7,1.6,Yes,Low,1
+TR11560,"Govt. ADW HSS, Thuvakudi",17,Male,72.7,63.4,13.1,No,Medium,0
+TR11561,"Govt. HSS, Lalgudi",15,Female,100.0,76.8,14.7,Yes,Low,1
+TR11562,"Govt. HSS, Srirangam",16,Male,81.9,60.0,5.9,No,High,0
+TR11563,"Govt. Girls HSS, Mela Chinthamani",16,Male,66.7,28.5,4.4,Yes,Low,1
+TR11564,"Govt. Girls HSS, Thuraiyur",15,Female,87.2,72.8,2.2,Yes,Low,1
+TR11565,"Govt. HSS, Srirangam",15,Female,89.5,68.5,1.4,Yes,Medium,0
+TR11566,"Govt. HSS, Lalgudi",17,Male,100.0,82.2,6.9,Yes,Low,0
+TR11567,"Govt. HSS, Lalgudi",16,Male,76.2,68.2,2.8,Yes,Low,0
+TR11568,"Govt. HSS, Lalgudi",15,Male,91.4,69.3,14.0,Yes,Medium,0
+TR11569,"Govt. ADW HSS, Thuvakudi",15,Female,47.1,57.4,10.5,Yes,Low,1
+TR11570,"Govt. Girls HSS, Mela Chinthamani",17,Female,94.2,70.0,3.5,Yes,Low,0
+TR11571,"Govt. HSS, Thottiyam",15,Female,94.1,53.3,14.8,No,Medium,0
+TR11572,"Govt. HSS, Srirangam",14,Female,80.9,60.4,2.4,Yes,Medium,0
+TR11573,"Govt. Boys HSS, Manapparai",16,Male,82.3,53.9,7.4,Yes,Medium,0
+TR11574,"Govt. HSS, Lalgudi",17,Female,73.0,57.7,13.4,No,Medium,1
+TR11575,"Govt. Syed Murthuza HSS, Town Hall",17,Male,75.9,69.0,1.0,Yes,Low,0
+TR11576,"Govt. Girls HSS, Thuraiyur",16,Female,66.5,66.6,8.8,Yes,Low,0
+TR11577,"Govt. HSS, Lalgudi",16,Male,79.8,46.6,13.6,Yes,Low,0
+TR11578,"Govt. Syed Murthuza HSS, Town Hall",14,Female,86.7,38.5,1.6,Yes,Medium,1
+TR11579,"Govt. HSS, Srirangam",15,Male,80.2,84.3,3.4,No,Medium,0
+TR11580,"Govt. HSS, Lalgudi",16,Female,80.9,61.2,10.3,Yes,Low,0
+TR11581,"Govt. HSS, Srirangam",15,Male,74.8,64.2,4.8,Yes,Low,1
+TR11582,"Govt. HSS, Thottiyam",17,Female,78.5,45.7,13.2,Yes,Low,0
+TR11583,"Govt. Syed Murthuza HSS, Town Hall",16,Male,72.4,64.3,3.4,Yes,Low,1
+TR11584,"Govt. ADW HSS, Thuvakudi",15,Female,72.8,44.9,10.8,No,Medium,0
+TR11585,"Govt. Boys HSS, Manapparai",14,Female,85.1,100.0,7.0,Yes,Low,0
+TR11586,"Govt. Syed Murthuza HSS, Town Hall",14,Female,81.1,70.4,1.9,Yes,Low,0
+TR11587,"Govt. HSS, Thottiyam",15,Male,94.9,89.6,14.1,Yes,Medium,0
+TR11588,"Govt. Girls HSS, Mela Chinthamani",15,Female,100.0,97.8,3.9,Yes,Low,0
+TR11589,"Govt. HSS, Lalgudi",17,Female,79.9,68.2,13.5,Yes,Medium,0
+TR11590,"Govt. Girls HSS, Mela Chinthamani",17,Female,65.7,82.9,5.2,No,High,1
+TR11591,"Govt. HSS, Srirangam",15,Female,84.7,68.2,3.3,No,Medium,0
+TR11592,"Govt. Boys HSS, Manapparai",16,Female,100.0,81.5,7.2,No,High,0
+TR11593,"Govt. Syed Murthuza HSS, Town Hall",15,Male,84.0,84.2,3.3,No,High,0
+TR11594,"Govt. ADW HSS, Thuvakudi",14,Male,100.0,100.0,7.0,Yes,Low,0
+TR11595,"Govt. HSS, Srirangam",16,Female,62.4,50.6,1.7,No,High,0
+TR11596,"Govt. Syed Murthuza HSS, Town Hall",14,Female,73.5,66.4,3.9,Yes,Medium,1
+TR11597,"Govt. ADW HSS, Thuvakudi",16,Male,66.1,27.1,5.1,Yes,Low,1
+TR11598,"Govt. HSS, Srirangam",17,Female,79.0,73.0,5.0,No,High,0
+TR11599,"Govt. Syed Murthuza HSS, Town Hall",14,Male,53.0,77.5,3.0,No,Medium,0
+TR11600,"Govt. ADW HSS, Thuvakudi",16,Female,86.4,88.4,11.6,Yes,Low,0
+TR11601,"Govt. HSS, Lalgudi",14,Female,54.8,60.1,14.9,Yes,Low,1
+TR11602,"Govt. Syed Murthuza HSS, Town Hall",17,Female,97.7,70.2,3.3,Yes,Medium,0
+TR11603,"Govt. HSS, Lalgudi",14,Female,56.3,38.2,11.5,Yes,Low,1
+TR11604,"Govt. HSS, Thottiyam",14,Male,86.2,60.8,5.3,Yes,Low,0
+TR11605,"Govt. Syed Murthuza HSS, Town Hall",17,Male,84.5,81.3,1.6,Yes,Medium,0
+TR11606,"Govt. HSS, Thottiyam",17,Male,79.6,52.8,4.6,Yes,Low,0
+TR11607,"Govt. HSS, Thottiyam",15,Female,60.3,65.1,3.8,Yes,Low,0
+TR11608,"Govt. HSS, Thottiyam",14,Female,78.5,68.2,5.6,Yes,Low,0
+TR11609,"Govt. Syed Murthuza HSS, Town Hall",14,Male,91.6,77.0,2.5,Yes,Medium,0
+TR11610,"Govt. HSS, Thottiyam",16,Female,63.0,44.3,9.4,Yes,Low,1
+TR11611,"Govt. Boys HSS, Manapparai",15,Female,97.5,67.6,2.9,No,High,0
+TR11612,"Govt. ADW HSS, Thuvakudi",16,Male,100.0,78.1,14.4,No,High,0
+TR11613,"Govt. HSS, Srirangam",16,Male,64.5,34.0,2.3,No,Medium,1
+TR11614,"Govt. HSS, Thottiyam",17,Male,90.6,70.4,14.2,Yes,Medium,1
+TR11615,"Govt. Girls HSS, Thuraiyur",16,Male,85.5,92.8,4.7,Yes,Low,1
+TR11616,"Govt. Boys HSS, Manapparai",14,Male,100.0,85.5,6.3,Yes,Low,0
+TR11617,"Govt. HSS, Thottiyam",16,Female,80.9,57.3,13.1,No,High,0
+TR11618,"Govt. ADW HSS, Thuvakudi",15,Male,100.0,69.2,2.6,Yes,Medium,0
+TR11619,"Govt. Syed Murthuza HSS, Town Hall",14,Male,83.8,83.4,0.9,No,Low,0
+TR11620,"Govt. ADW HSS, Thuvakudi",14,Male,63.4,49.8,10.3,No,High,1
+TR11621,"Govt. HSS, Srirangam",17,Female,90.3,88.6,2.5,No,Medium,0
+TR11622,"Govt. HSS, Thottiyam",16,Male,84.0,52.6,13.4,No,High,0
+TR11623,"Govt. ADW HSS, Thuvakudi",16,Female,68.1,58.0,13.3,Yes,Medium,0
+TR11624,"Govt. ADW HSS, Thuvakudi",17,Male,68.5,46.9,13.3,Yes,Low,0
+TR11625,"Govt. HSS, Thottiyam",14,Male,76.1,58.1,10.0,No,Low,0
+TR11626,"Govt. Boys HSS, Manapparai",16,Female,87.2,83.3,4.3,Yes,High,0
+TR11627,"Govt. Boys HSS, Manapparai",15,Female,85.2,50.0,12.5,Yes,Low,0
+TR11628,"Govt. Boys HSS, Manapparai",15,Female,76.8,57.0,8.3,No,Low,1
+TR11629,"Govt. Girls HSS, Thuraiyur",17,Male,66.6,66.9,3.9,No,Medium,0
+TR11630,"Govt. Girls HSS, Mela Chinthamani",15,Male,78.2,49.5,2.3,Yes,Low,0
+TR11631,"Govt. Girls HSS, Mela Chinthamani",16,Male,72.3,47.0,5.2,Yes,Low,0
+TR11632,"Govt. Girls HSS, Mela Chinthamani",14,Female,72.4,72.1,1.2,Yes,High,0
+TR11633,"Govt. Girls HSS, Mela Chinthamani",14,Male,82.6,75.0,1.7,No,Medium,0
+TR11634,"Govt. Boys HSS, Manapparai",14,Male,84.2,51.1,6.1,Yes,Medium,0
+TR11635,"Govt. Syed Murthuza HSS, Town Hall",15,Male,96.5,76.8,1.4,Yes,Low,0
+TR11636,"Govt. HSS, Thottiyam",16,Female,65.8,46.0,12.0,Yes,Low,1
+TR11637,"Govt. HSS, Thottiyam",16,Male,74.1,47.6,8.6,Yes,Low,1
+TR11638,"Govt. Syed Murthuza HSS, Town Hall",16,Female,79.4,60.9,3.6,Yes,Low,0
+TR11639,"Govt. Girls HSS, Thuraiyur",14,Male,74.5,79.4,3.7,No,Low,1
+TR11640,"Govt. HSS, Lalgudi",15,Female,88.8,61.7,4.7,Yes,Low,0
+TR11641,"Govt. Girls HSS, Mela Chinthamani",17,Female,100.0,81.8,0.8,Yes,Low,0
+TR11642,"Govt. ADW HSS, Thuvakudi",17,Female,74.6,76.1,14.7,No,High,1
+TR11643,"Govt. Syed Murthuza HSS, Town Hall",15,Female,100.0,53.9,4.9,Yes,Low,0
+TR11644,"Govt. HSS, Lalgudi",15,Female,59.5,57.5,10.7,No,Low,1
+TR11645,"Govt. HSS, Thottiyam",16,Male,79.8,63.0,5.9,Yes,Low,1
+TR11646,"Govt. ADW HSS, Thuvakudi",15,Male,59.4,60.3,13.9,Yes,Low,1
+TR11647,"Govt. Girls HSS, Mela Chinthamani",16,Male,79.3,77.6,5.6,Yes,Medium,0
+TR11648,"Govt. Girls HSS, Thuraiyur",14,Male,94.5,56.3,6.5,Yes,Medium,0
+TR11649,"Govt. HSS, Srirangam",14,Male,79.4,74.8,2.6,Yes,Medium,0
+TR11650,"Govt. Girls HSS, Mela Chinthamani",17,Male,68.4,44.0,3.5,Yes,Low,0
+TR11651,"Govt. Syed Murthuza HSS, Town Hall",17,Female,64.2,87.6,0.8,No,High,1
+TR11652,"Govt. Syed Murthuza HSS, Town Hall",15,Male,84.1,80.0,2.3,Yes,Medium,1
+TR11653,"Govt. HSS, Thottiyam",16,Male,76.1,74.9,3.0,Yes,Medium,0
+TR11654,"Govt. HSS, Thottiyam",15,Male,61.7,61.9,10.2,Yes,Low,1
+TR11655,"Govt. Syed Murthuza HSS, Town Hall",15,Male,82.0,64.3,5.4,Yes,Low,0
+TR11656,"Govt. HSS, Lalgudi",16,Female,57.8,78.8,12.3,Yes,Low,1
+TR11657,"Govt. ADW HSS, Thuvakudi",14,Male,78.4,66.7,6.2,Yes,Low,1
+TR11658,"Govt. HSS, Srirangam",15,Female,74.8,55.9,2.6,Yes,Medium,0
+TR11659,"Govt. Girls HSS, Mela Chinthamani",17,Male,90.2,73.2,3.4,No,Medium,0
+TR11660,"Govt. Girls HSS, Thuraiyur",17,Male,59.1,61.8,7.7,Yes,Medium,1
+TR11661,"Govt. ADW HSS, Thuvakudi",16,Male,80.5,82.9,7.2,Yes,Low,0
+TR11662,"Govt. HSS, Lalgudi",16,Female,79.7,68.7,10.0,Yes,Low,0
+TR11663,"Govt. HSS, Lalgudi",14,Male,79.4,65.5,7.8,Yes,Low,0
+TR11664,"Govt. HSS, Thottiyam",16,Male,85.0,70.8,6.2,No,High,0
+TR11665,"Govt. Girls HSS, Mela Chinthamani",14,Female,88.2,75.2,0.6,Yes,Medium,0
+TR11666,"Govt. Girls HSS, Thuraiyur",14,Male,86.4,71.4,11.8,No,High,1
+TR11667,"Govt. HSS, Srirangam",16,Female,96.9,82.5,3.3,Yes,Low,1
+TR11668,"Govt. Girls HSS, Mela Chinthamani",17,Male,85.4,37.6,2.6,Yes,Low,0
+TR11669,"Govt. Girls HSS, Thuraiyur",14,Female,89.9,64.4,7.3,Yes,Low,1
+TR11670,"Govt. Girls HSS, Thuraiyur",16,Male,76.4,75.9,5.1,Yes,Low,0
+TR11671,"Govt. ADW HSS, Thuvakudi",14,Female,93.1,67.5,5.8,No,Medium,1
+TR11672,"Govt. HSS, Thottiyam",15,Male,79.0,77.7,12.6,No,Low,0
+TR11673,"Govt. Girls HSS, Thuraiyur",16,Female,80.4,72.0,8.7,Yes,Low,0
+TR11674,"Govt. HSS, Thottiyam",16,Female,68.5,97.3,14.9,Yes,Low,0
+TR11675,"Govt. Boys HSS, Manapparai",17,Male,100.0,65.6,2.3,Yes,Medium,0
+TR11676,"Govt. Syed Murthuza HSS, Town Hall",17,Female,73.0,70.3,3.1,Yes,Low,1
+TR11677,"Govt. Syed Murthuza HSS, Town Hall",15,Female,61.7,53.4,1.8,Yes,Medium,0
+TR11678,"Govt. Girls HSS, Thuraiyur",17,Male,84.5,53.1,7.8,No,Medium,0
+TR11679,"Govt. Syed Murthuza HSS, Town Hall",15,Male,77.2,49.7,1.6,Yes,Medium,0
+TR11680,"Govt. Syed Murthuza HSS, Town Hall",15,Male,67.7,55.8,3.8,Yes,Low,0
+TR11681,"Govt. Girls HSS, Mela Chinthamani",15,Male,64.2,44.5,5.8,No,Medium,0
+TR11682,"Govt. Girls HSS, Thuraiyur",14,Male,87.1,96.8,8.2,No,High,0
+TR11683,"Govt. Girls HSS, Mela Chinthamani",16,Male,100.0,70.9,2.9,No,High,0
+TR11684,"Govt. ADW HSS, Thuvakudi",15,Male,55.2,51.7,10.1,Yes,Low,1
+TR11685,"Govt. ADW HSS, Thuvakudi",15,Male,79.3,60.1,11.8,Yes,Low,1
+TR11686,"Govt. Girls HSS, Thuraiyur",16,Male,71.5,59.3,9.8,Yes,Medium,1
+TR11687,"Govt. Boys HSS, Manapparai",16,Male,90.8,48.2,7.1,No,High,0
+TR11688,"Govt. HSS, Thottiyam",17,Female,89.2,54.5,7.8,Yes,Medium,0
+TR11689,"Govt. Syed Murthuza HSS, Town Hall",15,Female,84.2,78.3,5.0,No,High,0
+TR11690,"Govt. HSS, Lalgudi",17,Female,79.7,69.7,4.6,Yes,Low,0
+TR11691,"Govt. HSS, Thottiyam",16,Female,88.9,66.0,4.3,Yes,Medium,0
+TR11692,"Govt. HSS, Thottiyam",15,Male,66.6,61.4,9.1,Yes,Low,0
+TR11693,"Govt. HSS, Thottiyam",14,Female,88.5,89.3,2.6,Yes,Low,0
+TR11694,"Govt. Boys HSS, Manapparai",16,Male,83.0,54.2,13.4,Yes,Low,0
+TR11695,"Govt. Girls HSS, Mela Chinthamani",15,Female,81.2,45.6,5.6,Yes,Low,0
+TR11696,"Govt. Girls HSS, Thuraiyur",15,Male,92.3,88.8,6.5,Yes,Low,0
+TR11697,"Govt. ADW HSS, Thuvakudi",15,Male,84.0,52.7,2.5,Yes,Low,0
+TR11698,"Govt. ADW HSS, Thuvakudi",17,Male,59.6,74.7,10.5,Yes,Low,1
+TR11699,"Govt. Boys HSS, Manapparai",16,Female,86.3,57.7,10.2,Yes,Medium,0
+TR11700,"Govt. Syed Murthuza HSS, Town Hall",14,Male,84.2,44.5,5.5,Yes,Low,1
+TR11701,"Govt. Girls HSS, Mela Chinthamani",15,Male,93.4,59.8,2.7,Yes,Medium,0
+TR11702,"Govt. Syed Murthuza HSS, Town Hall",16,Female,67.6,69.4,3.5,No,Low,0
+TR11703,"Govt. Syed Murthuza HSS, Town Hall",14,Female,83.6,34.3,3.2,Yes,Low,1
+TR11704,"Govt. HSS, Srirangam",17,Male,69.8,78.9,1.5,Yes,Low,0
+TR11705,"Govt. Girls HSS, Thuraiyur",15,Female,75.5,68.0,14.2,Yes,Low,1
+TR11706,"Govt. ADW HSS, Thuvakudi",17,Female,79.4,61.9,9.6,Yes,Medium,0
+TR11707,"Govt. ADW HSS, Thuvakudi",16,Male,71.9,63.7,13.7,No,Low,0
+TR11708,"Govt. Girls HSS, Thuraiyur",17,Female,100.0,95.5,6.4,Yes,Low,0
+TR11709,"Govt. Girls HSS, Thuraiyur",17,Female,82.9,66.4,5.8,Yes,Medium,0
+TR11710,"Govt. Girls HSS, Mela Chinthamani",17,Female,80.1,72.0,4.9,Yes,Low,0
+TR11711,"Govt. HSS, Srirangam",17,Female,78.2,34.3,1.4,Yes,Low,1
+TR11712,"Govt. HSS, Lalgudi",15,Male,66.5,43.4,8.4,Yes,Low,1
+TR11713,"Govt. HSS, Lalgudi",14,Male,100.0,58.2,7.2,No,Medium,0
+TR11714,"Govt. Girls HSS, Mela Chinthamani",17,Female,70.2,48.0,1.3,Yes,Low,1
+TR11715,"Govt. HSS, Srirangam",14,Male,92.0,89.8,5.1,Yes,Medium,0
+TR11716,"Govt. HSS, Thottiyam",14,Male,67.4,43.6,5.8,Yes,Low,1
+TR11717,"Govt. Syed Murthuza HSS, Town Hall",14,Male,57.8,61.9,0.7,Yes,Low,1
+TR11718,"Govt. HSS, Thottiyam",14,Male,74.9,51.9,3.5,Yes,Low,0
+TR11719,"Govt. Girls HSS, Mela Chinthamani",15,Male,85.2,31.9,4.2,Yes,Low,0
+TR11720,"Govt. Girls HSS, Mela Chinthamani",17,Female,77.3,70.6,2.6,Yes,Low,0
+TR11721,"Govt. Syed Murthuza HSS, Town Hall",15,Male,82.7,35.6,5.3,No,High,0
+TR11722,"Govt. Boys HSS, Manapparai",14,Female,87.9,69.7,8.8,Yes,Low,0
+TR11723,"Govt. Girls HSS, Thuraiyur",16,Female,100.0,72.8,2.1,Yes,Low,0
+TR11724,"Govt. Boys HSS, Manapparai",15,Female,72.5,34.1,13.1,No,Medium,0
+TR11725,"Govt. Boys HSS, Manapparai",14,Male,66.2,55.9,14.6,Yes,Low,0
+TR11726,"Govt. Girls HSS, Mela Chinthamani",15,Female,78.6,53.6,4.1,Yes,Low,0
+TR11727,"Govt. HSS, Srirangam",16,Female,85.7,62.4,3.7,Yes,Low,0
+TR11728,"Govt. ADW HSS, Thuvakudi",16,Male,77.9,80.6,5.3,No,Medium,0
+TR11729,"Govt. HSS, Thottiyam",15,Female,74.3,69.7,5.7,Yes,Low,0
+TR11730,"Govt. Girls HSS, Mela Chinthamani",16,Female,95.3,69.9,2.4,No,Medium,0
+TR11731,"Govt. HSS, Lalgudi",14,Male,73.1,66.8,11.8,Yes,Medium,0
+TR11732,"Govt. Girls HSS, Mela Chinthamani",16,Male,78.5,90.9,5.3,Yes,Medium,0
+TR11733,"Govt. Girls HSS, Thuraiyur",17,Male,74.3,51.9,2.6,Yes,Low,1
+TR11734,"Govt. HSS, Thottiyam",15,Male,79.1,57.0,11.4,Yes,Medium,0
+TR11735,"Govt. HSS, Lalgudi",14,Male,52.6,34.7,5.9,Yes,Low,1
+TR11736,"Govt. HSS, Thottiyam",16,Female,66.1,51.7,9.2,Yes,Low,0
+TR11737,"Govt. Girls HSS, Mela Chinthamani",15,Male,96.4,52.8,3.1,No,Medium,0
+TR11738,"Govt. Girls HSS, Mela Chinthamani",16,Female,86.5,50.0,1.2,No,High,0
+TR11739,"Govt. HSS, Lalgudi",15,Male,85.6,91.9,5.3,Yes,Low,0
+TR11740,"Govt. Girls HSS, Mela Chinthamani",16,Male,82.2,87.1,4.0,Yes,Low,0
+TR11741,"Govt. HSS, Lalgudi",14,Female,69.1,41.8,5.7,Yes,Low,0
+TR11742,"Govt. HSS, Srirangam",15,Female,77.9,58.5,4.9,No,High,0
+TR11743,"Govt. HSS, Lalgudi",14,Female,72.3,88.4,14.1,No,Medium,1
+TR11744,"Govt. Syed Murthuza HSS, Town Hall",15,Male,86.9,53.2,3.7,No,High,0
+TR11745,"Govt. ADW HSS, Thuvakudi",17,Female,71.0,18.8,6.4,Yes,High,1
+TR11746,"Govt. Girls HSS, Thuraiyur",16,Female,90.7,93.1,3.6,No,Low,0
+TR11747,"Govt. HSS, Lalgudi",14,Female,88.5,64.2,3.9,Yes,High,0
+TR11748,"Govt. Syed Murthuza HSS, Town Hall",15,Male,91.2,91.4,5.0,Yes,Low,0
+TR11749,"Govt. Boys HSS, Manapparai",17,Male,84.8,53.0,10.7,Yes,Medium,0
+TR11750,"Govt. HSS, Lalgudi",15,Male,85.5,55.5,11.0,Yes,Low,0
+TR11751,"Govt. Girls HSS, Thuraiyur",14,Female,67.8,85.3,4.4,No,Medium,0
+TR11752,"Govt. Boys HSS, Manapparai",15,Female,73.1,64.4,9.4,No,High,0
+TR11753,"Govt. Boys HSS, Manapparai",17,Male,77.7,71.3,12.3,Yes,Medium,0
+TR11754,"Govt. Girls HSS, Mela Chinthamani",16,Female,90.4,81.6,4.4,Yes,Low,1
+TR11755,"Govt. Syed Murthuza HSS, Town Hall",16,Female,82.7,46.1,3.3,Yes,Medium,0
+TR11756,"Govt. HSS, Srirangam",14,Male,96.7,69.2,1.7,Yes,Low,0
+TR11757,"Govt. HSS, Thottiyam",14,Female,48.2,46.2,11.5,Yes,Low,1
+TR11758,"Govt. HSS, Srirangam",15,Female,89.2,71.2,4.4,Yes,Low,0
+TR11759,"Govt. Girls HSS, Mela Chinthamani",17,Female,69.7,73.4,3.5,Yes,Low,0
+TR11760,"Govt. Boys HSS, Manapparai",15,Male,76.5,59.9,8.1,Yes,Medium,0
+TR11761,"Govt. HSS, Srirangam",17,Female,100.0,89.7,5.9,Yes,Low,0
+TR11762,"Govt. Syed Murthuza HSS, Town Hall",15,Female,96.3,68.5,2.5,No,Medium,1
+TR11763,"Govt. HSS, Srirangam",17,Male,80.3,58.3,2.8,Yes,Medium,0
+TR11764,"Govt. HSS, Lalgudi",15,Male,80.8,48.8,7.6,Yes,Low,1
+TR11765,"Govt. ADW HSS, Thuvakudi",14,Female,100.0,58.0,2.2,Yes,Low,0
+TR11766,"Govt. Boys HSS, Manapparai",17,Female,100.0,62.0,5.7,No,High,0
+TR11767,"Govt. HSS, Lalgudi",15,Female,72.2,80.8,8.5,No,High,0
+TR11768,"Govt. Syed Murthuza HSS, Town Hall",15,Male,100.0,66.5,4.1,No,High,0
+TR11769,"Govt. Boys HSS, Manapparai",16,Female,79.8,96.7,10.9,Yes,Low,0
+TR11770,"Govt. Girls HSS, Thuraiyur",15,Male,81.2,68.6,7.9,Yes,Low,0
+TR11771,"Govt. Girls HSS, Mela Chinthamani",14,Male,82.6,83.0,1.0,No,High,0
+TR11772,"Govt. Girls HSS, Thuraiyur",17,Female,56.1,65.5,11.3,No,Low,1
+TR11773,"Govt. HSS, Srirangam",15,Male,100.0,61.4,0.9,Yes,Medium,0
+TR11774,"Govt. HSS, Thottiyam",16,Female,75.2,79.9,12.0,Yes,Low,0
+TR11775,"Govt. HSS, Srirangam",16,Female,96.8,77.7,0.7,Yes,Medium,0
+TR11776,"Govt. HSS, Srirangam",17,Male,93.9,45.9,0.9,No,Medium,0
+TR11777,"Govt. HSS, Thottiyam",15,Female,76.8,44.6,13.5,Yes,Low,1
+TR11778,"Govt. HSS, Srirangam",16,Female,100.0,97.3,5.6,Yes,Medium,0
+TR11779,"Govt. Girls HSS, Thuraiyur",15,Male,59.2,62.6,8.3,No,High,0
+TR11780,"Govt. HSS, Srirangam",16,Male,88.1,57.5,3.4,No,Medium,0
+TR11781,"Govt. Boys HSS, Manapparai",17,Male,90.0,69.3,7.0,No,Medium,0
+TR11782,"Govt. Boys HSS, Manapparai",17,Female,55.9,57.7,6.8,Yes,Low,1
+TR11783,"Govt. Girls HSS, Mela Chinthamani",14,Male,80.7,85.5,5.7,Yes,Low,0
+TR11784,"Govt. ADW HSS, Thuvakudi",14,Male,85.7,57.5,3.4,Yes,Low,0
+TR11785,"Govt. ADW HSS, Thuvakudi",15,Male,65.2,63.6,13.1,Yes,Low,1
+TR11786,"Govt. Boys HSS, Manapparai",14,Male,84.3,82.4,3.3,Yes,Low,0
+TR11787,"Govt. ADW HSS, Thuvakudi",14,Female,73.7,83.8,10.5,Yes,Low,0
+TR11788,"Govt. Girls HSS, Thuraiyur",16,Male,86.8,49.8,4.7,Yes,Low,0
+TR11789,"Govt. HSS, Thottiyam",15,Female,65.4,29.9,8.8,Yes,Low,1
+TR11790,"Govt. Syed Murthuza HSS, Town Hall",17,Female,72.1,54.2,4.2,Yes,Low,1
+TR11791,"Govt. HSS, Thottiyam",14,Female,51.6,47.0,9.4,Yes,Low,1
+TR11792,"Govt. Girls HSS, Thuraiyur",17,Female,77.2,74.4,12.3,Yes,Low,1
+TR11793,"Govt. Boys HSS, Manapparai",17,Female,74.5,71.4,6.7,Yes,Low,0
+TR11794,"Govt. Girls HSS, Mela Chinthamani",16,Female,89.7,86.3,4.3,Yes,Medium,0
+TR11795,"Govt. Girls HSS, Mela Chinthamani",15,Female,99.9,84.7,4.5,Yes,Low,0
+TR11796,"Govt. Boys HSS, Manapparai",15,Female,75.8,63.4,11.8,Yes,Low,0
+TR11797,"Govt. HSS, Lalgudi",16,Male,74.8,47.9,9.5,Yes,Low,0
+TR11798,"Govt. HSS, Thottiyam",16,Female,75.4,72.9,4.5,Yes,Low,0
+TR11799,"Govt. ADW HSS, Thuvakudi",14,Male,64.0,58.1,11.6,No,Low,1
+TR11800,"Govt. HSS, Lalgudi",16,Female,76.0,74.7,12.4,Yes,Medium,0
+TR11801,"Govt. ADW HSS, Thuvakudi",15,Female,66.5,70.0,6.9,No,Medium,1
+TR11802,"Govt. Syed Murthuza HSS, Town Hall",17,Female,76.5,73.1,3.3,Yes,Low,0
+TR11803,"Govt. HSS, Lalgudi",14,Female,69.3,60.7,12.8,Yes,Low,0
+TR11804,"Govt. Girls HSS, Thuraiyur",14,Male,82.6,70.3,7.7,Yes,Low,0
+TR11805,"Govt. Girls HSS, Thuraiyur",16,Male,55.8,68.6,10.2,Yes,Low,1
+TR11806,"Govt. HSS, Thottiyam",17,Female,92.8,61.6,7.7,Yes,Low,0
+TR11807,"Govt. ADW HSS, Thuvakudi",17,Male,98.3,97.6,10.4,Yes,Medium,0
+TR11808,"Govt. HSS, Srirangam",15,Female,74.4,45.7,2.7,Yes,Low,1
+TR11809,"Govt. Boys HSS, Manapparai",16,Male,53.1,37.9,14.4,Yes,Low,1
+TR11810,"Govt. Girls HSS, Thuraiyur",16,Female,82.3,57.9,6.0,Yes,Low,0
+TR11811,"Govt. HSS, Thottiyam",14,Male,60.9,64.6,11.4,Yes,Low,1
+TR11812,"Govt. Syed Murthuza HSS, Town Hall",14,Male,76.6,87.7,2.7,Yes,Medium,0
+TR11813,"Govt. Girls HSS, Mela Chinthamani",17,Female,82.8,68.2,0.9,Yes,Medium,0
+TR11814,"Govt. HSS, Srirangam",17,Female,75.1,65.5,4.8,No,High,0
+TR11815,"Govt. HSS, Lalgudi",17,Female,65.1,72.7,12.7,No,Medium,0
+TR11816,"Govt. Boys HSS, Manapparai",14,Female,82.6,74.1,14.3,Yes,Low,1
+TR11817,"Govt. Syed Murthuza HSS, Town Hall",16,Male,82.8,59.1,2.1,Yes,Medium,0
+TR11818,"Govt. Syed Murthuza HSS, Town Hall",17,Male,78.2,60.0,4.4,Yes,Low,0
+TR11819,"Govt. ADW HSS, Thuvakudi",17,Female,83.5,67.2,3.2,Yes,Low,0
+TR11820,"Govt. HSS, Srirangam",14,Male,90.3,75.5,4.7,Yes,Low,0
+TR11821,"Govt. HSS, Thottiyam",15,Male,79.1,61.7,12.8,No,Medium,0
+TR11822,"Govt. HSS, Srirangam",14,Male,97.6,72.5,2.5,Yes,Medium,0
+TR11823,"Govt. HSS, Thottiyam",16,Female,80.8,69.8,2.5,Yes,Low,0
+TR11824,"Govt. HSS, Thottiyam",16,Female,95.7,74.1,13.6,Yes,Low,1
+TR11825,"Govt. Syed Murthuza HSS, Town Hall",17,Female,68.0,46.6,0.7,Yes,Low,0
+TR11826,"Govt. ADW HSS, Thuvakudi",14,Male,76.5,55.6,14.6,No,Low,0
+TR11827,"Govt. HSS, Lalgudi",14,Male,77.1,44.9,14.5,Yes,Low,1
+TR11828,"Govt. Boys HSS, Manapparai",16,Male,59.1,50.4,8.5,Yes,Medium,1
+TR11829,"Govt. HSS, Srirangam",17,Male,67.3,64.2,3.1,Yes,Low,1
+TR11830,"Govt. ADW HSS, Thuvakudi",14,Male,68.3,64.7,8.4,Yes,Low,0
+TR11831,"Govt. HSS, Lalgudi",17,Female,73.7,100.0,5.9,Yes,Low,1
+TR11832,"Govt. HSS, Srirangam",17,Female,88.7,48.0,4.1,No,High,0
+TR11833,"Govt. Girls HSS, Thuraiyur",16,Female,83.7,69.3,13.3,Yes,Low,0
+TR11834,"Govt. ADW HSS, Thuvakudi",14,Male,58.3,75.4,14.7,Yes,Low,1
+TR11835,"Govt. Boys HSS, Manapparai",14,Male,76.5,76.0,8.1,Yes,Low,0
+TR11836,"Govt. HSS, Lalgudi",16,Female,82.7,74.7,9.1,Yes,Medium,0
+TR11837,"Govt. Syed Murthuza HSS, Town Hall",15,Male,84.2,69.3,3.4,Yes,Low,0
+TR11838,"Govt. Boys HSS, Manapparai",15,Male,86.1,79.3,5.7,Yes,Medium,0
+TR11839,"Govt. HSS, Lalgudi",14,Female,67.3,69.2,11.4,Yes,Low,1
+TR11840,"Govt. ADW HSS, Thuvakudi",14,Male,81.6,71.3,9.5,No,High,0
+TR11841,"Govt. ADW HSS, Thuvakudi",17,Male,87.8,90.5,13.9,Yes,Low,0
+TR11842,"Govt. Boys HSS, Manapparai",14,Female,51.7,41.7,12.7,No,Low,1
+TR11843,"Govt. Syed Murthuza HSS, Town Hall",14,Male,81.8,71.6,2.3,Yes,Low,0
+TR11844,"Govt. HSS, Srirangam",16,Female,77.0,53.0,3.0,Yes,Low,0
+TR11845,"Govt. ADW HSS, Thuvakudi",14,Male,77.3,37.6,7.2,Yes,Low,1
+TR11846,"Govt. HSS, Lalgudi",14,Female,59.7,72.6,14.9,Yes,Low,1
+TR11847,"Govt. HSS, Lalgudi",17,Female,49.3,50.9,10.0,No,Low,0
+TR11848,"Govt. HSS, Lalgudi",14,Male,85.8,66.4,12.8,Yes,High,0
+TR11849,"Govt. HSS, Lalgudi",15,Female,70.9,50.8,3.9,Yes,Low,0
+TR11850,"Govt. Girls HSS, Thuraiyur",17,Male,67.6,64.5,4.3,Yes,Low,1
+TR11851,"Govt. HSS, Lalgudi",16,Male,65.1,49.1,7.6,Yes,Low,1
+TR11852,"Govt. Girls HSS, Mela Chinthamani",14,Female,77.8,70.1,3.1,Yes,Low,0
+TR11853,"Govt. HSS, Thottiyam",17,Female,62.1,51.6,11.3,Yes,Low,1
+TR11854,"Govt. Girls HSS, Mela Chinthamani",17,Female,87.1,50.1,5.4,No,High,0
+TR11855,"Govt. HSS, Lalgudi",14,Male,78.5,69.4,11.6,No,Medium,1
+TR11856,"Govt. ADW HSS, Thuvakudi",16,Male,75.5,49.6,2.0,Yes,Medium,0
+TR11857,"Govt. HSS, Thottiyam",15,Male,72.7,48.0,3.8,Yes,Low,0
+TR11858,"Govt. HSS, Thottiyam",14,Male,77.2,89.1,11.1,Yes,Low,1
+TR11859,"Govt. Boys HSS, Manapparai",15,Male,79.1,73.6,8.6,Yes,Medium,0
+TR11860,"Govt. Girls HSS, Thuraiyur",15,Female,70.1,69.6,3.3,Yes,Low,1
+TR11861,"Govt. Girls HSS, Thuraiyur",14,Male,70.0,66.6,7.1,Yes,Medium,0
+TR11862,"Govt. HSS, Thottiyam",17,Female,68.7,56.2,9.6,Yes,Medium,0
+TR11863,"Govt. Syed Murthuza HSS, Town Hall",15,Male,74.2,52.6,2.6,Yes,Low,1
+TR11864,"Govt. ADW HSS, Thuvakudi",17,Male,60.5,64.4,8.4,No,High,0
+TR11865,"Govt. HSS, Lalgudi",17,Male,75.1,85.9,12.6,No,Medium,0
+TR11866,"Govt. HSS, Srirangam",17,Female,89.6,65.3,2.1,Yes,Low,0
+TR11867,"Govt. HSS, Srirangam",16,Female,76.1,75.8,3.3,Yes,Medium,0
+TR11868,"Govt. Girls HSS, Mela Chinthamani",14,Male,77.3,95.0,3.9,Yes,Low,0
+TR11869,"Govt. Girls HSS, Thuraiyur",17,Male,45.6,61.4,13.8,No,Low,1
+TR11870,"Govt. Syed Murthuza HSS, Town Hall",15,Female,76.7,100.0,3.8,Yes,Low,0
+TR11871,"Govt. HSS, Srirangam",17,Male,85.8,77.9,2.0,Yes,Low,0
+TR11872,"Govt. Boys HSS, Manapparai",15,Male,61.2,68.1,8.3,Yes,Low,1
+TR11873,"Govt. Boys HSS, Manapparai",15,Female,66.6,72.5,12.6,Yes,Low,1
+TR11874,"Govt. Girls HSS, Mela Chinthamani",15,Male,87.3,55.9,4.7,Yes,Low,1
+TR11875,"Govt. HSS, Srirangam",17,Male,63.7,41.4,2.7,No,High,0
+TR11876,"Govt. Syed Murthuza HSS, Town Hall",15,Male,76.1,63.0,3.0,Yes,Medium,0
+TR11877,"Govt. ADW HSS, Thuvakudi",15,Male,63.5,21.1,5.0,No,Low,1
+TR11878,"Govt. Boys HSS, Manapparai",17,Female,69.2,76.7,3.8,Yes,Low,0
+TR11879,"Govt. HSS, Lalgudi",15,Male,77.2,25.7,14.0,No,High,0
+TR11880,"Govt. Boys HSS, Manapparai",16,Female,49.6,12.0,8.3,No,Medium,1
+TR11881,"Govt. Girls HSS, Thuraiyur",15,Male,76.7,49.5,7.5,Yes,High,0
+TR11882,"Govt. Girls HSS, Mela Chinthamani",14,Male,85.4,100.0,1.6,No,High,0
+TR11883,"Govt. ADW HSS, Thuvakudi",17,Male,75.6,81.6,7.5,No,Low,0
+TR11884,"Govt. Boys HSS, Manapparai",17,Male,81.7,40.6,8.8,Yes,Low,0
+TR11885,"Govt. Girls HSS, Thuraiyur",17,Female,75.3,84.9,3.9,Yes,Medium,0
+TR11886,"Govt. HSS, Thottiyam",15,Female,84.3,86.4,3.1,Yes,Low,0
+TR11887,"Govt. Syed Murthuza HSS, Town Hall",15,Female,100.0,75.9,5.6,Yes,Low,0
+TR11888,"Govt. HSS, Thottiyam",17,Male,74.3,47.7,3.3,No,High,0
+TR11889,"Govt. ADW HSS, Thuvakudi",14,Male,92.4,88.5,8.2,Yes,Low,0
+TR11890,"Govt. Girls HSS, Mela Chinthamani",16,Male,93.2,85.5,4.5,No,High,0
+TR11891,"Govt. HSS, Srirangam",14,Female,69.5,64.3,1.3,No,High,0
+TR11892,"Govt. HSS, Thottiyam",15,Male,66.1,36.2,3.2,Yes,Low,1
+TR11893,"Govt. HSS, Lalgudi",15,Male,100.0,76.7,5.3,Yes,Low,0
+TR11894,"Govt. Syed Murthuza HSS, Town Hall",15,Male,92.1,86.1,5.7,Yes,Medium,0
+TR11895,"Govt. Girls HSS, Mela Chinthamani",17,Female,73.3,61.8,0.7,Yes,Low,1
+TR11896,"Govt. Syed Murthuza HSS, Town Hall",17,Male,92.3,64.8,4.5,No,Medium,0
+TR11897,"Govt. HSS, Srirangam",15,Female,84.2,84.7,1.1,No,High,0
+TR11898,"Govt. Girls HSS, Mela Chinthamani",15,Female,85.5,71.3,1.8,Yes,Medium,0
+TR11899,"Govt. Syed Murthuza HSS, Town Hall",14,Female,96.9,82.6,4.4,Yes,Low,1
+TR11900,"Govt. HSS, Thottiyam",14,Female,87.7,53.0,14.1,No,High,0
+TR11901,"Govt. HSS, Thottiyam",16,Male,73.3,31.7,8.5,Yes,Low,1
+TR11902,"Govt. Girls HSS, Mela Chinthamani",15,Female,74.5,52.1,5.2,Yes,Low,1
+TR11903,"Govt. HSS, Srirangam",17,Male,80.5,71.2,2.4,No,High,0
+TR11904,"Govt. Syed Murthuza HSS, Town Hall",17,Female,76.8,67.8,5.9,Yes,Low,0
+TR11905,"Govt. ADW HSS, Thuvakudi",14,Male,85.5,58.3,9.4,Yes,Low,0
+TR11906,"Govt. HSS, Srirangam",14,Female,79.6,73.3,5.3,Yes,Low,0
+TR11907,"Govt. Girls HSS, Thuraiyur",17,Female,69.8,48.8,4.0,No,Medium,1
+TR11908,"Govt. HSS, Lalgudi",15,Male,73.6,67.7,12.5,No,Low,0
+TR11909,"Govt. HSS, Srirangam",15,Female,83.5,73.2,4.8,No,Medium,0
+TR11910,"Govt. Boys HSS, Manapparai",15,Female,75.8,71.2,7.7,Yes,Low,1
+TR11911,"Govt. HSS, Lalgudi",16,Male,96.8,67.2,4.2,Yes,Low,0
+TR11912,"Govt. ADW HSS, Thuvakudi",15,Male,86.8,94.2,7.2,Yes,Low,0
+TR11913,"Govt. Girls HSS, Mela Chinthamani",15,Female,94.3,67.4,5.1,Yes,Low,0
+TR11914,"Govt. HSS, Srirangam",14,Male,59.4,35.7,2.2,Yes,Low,1
+TR11915,"Govt. HSS, Srirangam",15,Female,90.3,62.4,1.4,Yes,Low,0
+TR11916,"Govt. HSS, Lalgudi",14,Male,100.0,78.7,7.7,Yes,Medium,0
+TR11917,"Govt. Syed Murthuza HSS, Town Hall",17,Male,66.3,46.4,3.6,Yes,Medium,1
+TR11918,"Govt. Girls HSS, Thuraiyur",16,Female,78.3,61.7,4.9,Yes,Low,0
+TR11919,"Govt. ADW HSS, Thuvakudi",17,Female,62.8,34.8,14.6,No,High,1
+TR11920,"Govt. Syed Murthuza HSS, Town Hall",15,Female,84.1,72.6,4.9,No,High,0
+TR11921,"Govt. Syed Murthuza HSS, Town Hall",14,Male,76.9,68.6,1.8,Yes,Medium,0
+TR11922,"Govt. Syed Murthuza HSS, Town Hall",16,Female,74.4,61.6,2.5,Yes,Low,1
+TR11923,"Govt. Syed Murthuza HSS, Town Hall",15,Male,94.5,69.4,4.8,No,Medium,0
+TR11924,"Govt. HSS, Thottiyam",14,Female,74.8,38.8,10.2,Yes,Low,1
+TR11925,"Govt. Girls HSS, Mela Chinthamani",16,Male,65.2,54.1,1.4,Yes,Low,0
+TR11926,"Govt. HSS, Lalgudi",17,Male,77.7,43.3,7.1,Yes,Low,0
+TR11927,"Govt. Girls HSS, Thuraiyur",14,Female,89.0,92.1,4.5,Yes,Low,0
+TR11928,"Govt. HSS, Srirangam",17,Male,94.2,74.1,1.9,No,Medium,0
+TR11929,"Govt. ADW HSS, Thuvakudi",15,Female,69.4,71.2,7.0,Yes,High,0
+TR11930,"Govt. Boys HSS, Manapparai",15,Male,67.8,46.9,3.6,No,Low,0
+TR11931,"Govt. HSS, Thottiyam",16,Female,100.0,56.9,2.7,No,High,0
+TR11932,"Govt. Girls HSS, Thuraiyur",15,Male,74.8,79.8,2.8,Yes,Low,1
+TR11933,"Govt. HSS, Thottiyam",14,Female,77.3,44.2,8.1,No,High,0
+TR11934,"Govt. Boys HSS, Manapparai",17,Male,78.1,70.5,13.6,No,Medium,0
+TR11935,"Govt. Syed Murthuza HSS, Town Hall",14,Male,98.1,73.7,2.3,Yes,High,0
+TR11936,"Govt. HSS, Srirangam",17,Female,76.0,53.0,0.9,No,Low,0
+TR11937,"Govt. Girls HSS, Thuraiyur",17,Male,97.1,56.0,4.4,Yes,Low,0
+TR11938,"Govt. Syed Murthuza HSS, Town Hall",17,Male,72.7,57.4,1.3,Yes,Low,1
+TR11939,"Govt. ADW HSS, Thuvakudi",15,Female,57.3,67.7,11.5,No,Medium,0
+TR11940,"Govt. HSS, Thottiyam",17,Male,82.0,65.1,2.1,No,Low,0
+TR11941,"Govt. HSS, Thottiyam",15,Male,72.5,66.5,14.9,No,Medium,0
+TR11942,"Govt. Syed Murthuza HSS, Town Hall",17,Female,70.0,46.1,5.4,Yes,Low,1
+TR11943,"Govt. HSS, Srirangam",17,Female,89.6,69.1,4.4,Yes,Low,0
+TR11944,"Govt. HSS, Lalgudi",15,Female,90.1,67.7,4.6,Yes,Medium,0
+TR11945,"Govt. HSS, Thottiyam",16,Female,100.0,54.3,10.7,Yes,Medium,0
+TR11946,"Govt. Syed Murthuza HSS, Town Hall",15,Male,94.9,82.4,1.7,No,High,0
+TR11947,"Govt. Boys HSS, Manapparai",16,Female,69.0,64.6,13.3,Yes,Medium,1
+TR11948,"Govt. ADW HSS, Thuvakudi",14,Male,89.9,67.5,6.9,Yes,Low,0
+TR11949,"Govt. HSS, Lalgudi",17,Male,63.8,82.2,9.5,Yes,Low,1
+TR11950,"Govt. HSS, Lalgudi",17,Male,83.7,94.1,6.1,Yes,Low,0
+TR11951,"Govt. Girls HSS, Thuraiyur",15,Male,47.6,24.1,8.6,Yes,Low,1
+TR11952,"Govt. Boys HSS, Manapparai",16,Female,98.9,90.6,13.2,Yes,Medium,1
+TR11953,"Govt. HSS, Lalgudi",17,Male,41.6,47.8,11.4,Yes,Low,1
+TR11954,"Govt. Girls HSS, Thuraiyur",14,Female,81.7,55.7,2.8,No,High,0
+TR11955,"Govt. HSS, Thottiyam",17,Female,76.1,60.7,10.2,No,Medium,1
+TR11956,"Govt. Girls HSS, Thuraiyur",14,Female,72.0,86.7,3.4,Yes,Low,1
+TR11957,"Govt. Boys HSS, Manapparai",15,Female,95.4,63.0,7.7,No,High,0
+TR11958,"Govt. Syed Murthuza HSS, Town Hall",16,Female,91.2,78.9,4.3,Yes,Medium,0
+TR11959,"Govt. HSS, Srirangam",15,Male,82.2,56.3,0.7,Yes,Low,0
+TR11960,"Govt. Girls HSS, Thuraiyur",17,Male,100.0,67.3,4.1,No,Medium,0
+TR11961,"Govt. Girls HSS, Mela Chinthamani",17,Female,82.5,64.7,3.9,No,High,0
+TR11962,"Govt. HSS, Srirangam",16,Female,92.8,80.4,2.5,Yes,Low,1
+TR11963,"Govt. Boys HSS, Manapparai",15,Male,79.1,79.0,3.3,Yes,Medium,0
+TR11964,"Govt. HSS, Thottiyam",16,Male,57.6,44.0,10.8,Yes,Low,1
+TR11965,"Govt. HSS, Srirangam",14,Female,83.7,81.4,2.2,Yes,Medium,0
+TR11966,"Govt. Girls HSS, Thuraiyur",17,Male,89.5,77.9,4.6,No,Low,0
+TR11967,"Govt. Girls HSS, Mela Chinthamani",17,Female,66.3,50.8,4.7,Yes,Low,0
+TR11968,"Govt. Boys HSS, Manapparai",14,Male,71.0,61.8,9.3,No,Low,0
+TR11969,"Govt. ADW HSS, Thuvakudi",16,Male,56.4,52.4,10.7,Yes,Low,0
+TR11970,"Govt. ADW HSS, Thuvakudi",17,Male,72.8,53.1,12.7,Yes,Low,1
+TR11971,"Govt. HSS, Thottiyam",15,Female,74.5,73.3,2.8,Yes,High,1
+TR11972,"Govt. ADW HSS, Thuvakudi",16,Female,80.5,80.3,5.2,Yes,Low,0
+TR11973,"Govt. ADW HSS, Thuvakudi",14,Female,97.6,60.9,4.8,No,High,0
+TR11974,"Govt. HSS, Lalgudi",15,Female,76.7,69.3,4.9,Yes,Low,0
+TR11975,"Govt. HSS, Thottiyam",17,Male,73.2,54.1,6.7,Yes,Low,0
+TR11976,"Govt. HSS, Lalgudi",17,Female,83.5,57.1,12.5,No,Low,1
+TR11977,"Govt. ADW HSS, Thuvakudi",14,Male,94.5,72.4,14.0,Yes,Low,1
+TR11978,"Govt. HSS, Lalgudi",14,Male,66.5,59.9,10.7,No,Low,0
+TR11979,"Govt. Boys HSS, Manapparai",14,Male,71.4,86.9,10.4,No,Medium,0
+TR11980,"Govt. HSS, Srirangam",17,Male,76.2,76.7,1.0,Yes,Medium,0
+TR11981,"Govt. HSS, Lalgudi",17,Female,79.9,42.6,8.0,Yes,Low,0
+TR11982,"Govt. Boys HSS, Manapparai",17,Female,74.4,79.1,10.5,Yes,Low,1
+TR11983,"Govt. ADW HSS, Thuvakudi",17,Male,89.4,68.5,8.4,No,High,0
+TR11984,"Govt. Boys HSS, Manapparai",17,Female,73.2,68.8,11.9,No,Medium,0
+TR11985,"Govt. HSS, Lalgudi",15,Female,70.3,80.0,11.8,Yes,Low,0
+TR11986,"Govt. ADW HSS, Thuvakudi",17,Female,69.0,68.3,11.9,Yes,Low,1
+TR11987,"Govt. HSS, Srirangam",14,Female,96.3,64.8,1.4,No,Medium,0
+TR11988,"Govt. ADW HSS, Thuvakudi",15,Female,83.4,63.2,11.0,Yes,Medium,0
+TR11989,"Govt. HSS, Lalgudi",15,Male,78.4,39.9,7.6,No,High,0
+TR11990,"Govt. Syed Murthuza HSS, Town Hall",17,Male,77.8,77.8,4.4,No,High,0
+TR11991,"Govt. Girls HSS, Mela Chinthamani",16,Male,90.2,75.9,5.9,Yes,Low,0
+TR11992,"Govt. HSS, Srirangam",14,Male,66.3,69.3,5.2,Yes,Low,1
+TR11993,"Govt. HSS, Srirangam",17,Female,85.0,57.0,2.6,Yes,Medium,0
+TR11994,"Govt. Girls HSS, Thuraiyur",15,Female,89.7,77.8,9.7,No,Medium,0
+TR11995,"Govt. HSS, Thottiyam",16,Female,72.1,74.1,4.1,Yes,Medium,0
+TR11996,"Govt. Girls HSS, Mela Chinthamani",17,Female,75.7,64.8,4.4,No,Low,0
+TR11997,"Govt. Girls HSS, Mela Chinthamani",16,Female,76.1,66.3,3.2,No,Low,0
+TR11998,"Govt. HSS, Thottiyam",17,Male,93.3,72.1,11.4,No,Medium,0
+TR11999,"Govt. Girls HSS, Mela Chinthamani",16,Male,92.5,59.9,1.3,Yes,Low,0
